@@ -63,5 +63,21 @@ These items all fire some sort of projectile!
 
 
 # Bombs
+These explosive items all share the function of being able to destroy weak blocks and enemies
 
+## Bomb Flowers
+* These are found only when breaking Bomb Flowers crops, either the wild or farmed variant
+* The wild variant has a 30% chance to drop a Bomb Flower
+* The farmed variant is guaranteed to drop one when fully grown
+* The explosion radius is the second smallest of the bomb types
+* If thrown in the nether they instantly detonate 
 
+## Bombs
+* These can be found in most structures as loot, but are also able to be crafted with 4 Iron and a Bomb Flower
+* The explosion radius is the largest of the bomb types
+* If thrown in the nether they instantly detonate 
+
+## Water Bomb
+* These can be crafted with 4 nautilus shells and a regular bomb
+* On land the explosion radius is incredibly pitiful, definitely not worth using
+* In water however they have the same radius as a regular bomb and are the only bombs to function in water
