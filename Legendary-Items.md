@@ -1,3 +1,8 @@
+# Legendary Items
+This contains info on what all of the items do and some tips on how to use them
+
+
+
 # Projectile Items
 _These items all fire some sort of projectile!_ 
 
@@ -12,6 +17,10 @@ _These items all fire some sort of projectile!_
 * An upgraded Slingshot that can shoot three seeds at once
 * To upgrade the Slingshot combine it with a Slime Block and Master Upgrade Template at a smithing table
 * This can only be obtained via upgrading the Slingshot
+
+### Deku Nuts
+* A low damage projectile that causes slowness on any enemies it hits
+* When fired by a slingshot it deals the most damage
 
 ## Boomerang
 * A returning projectile that deals 1 heart of damage and is able to pick up items
@@ -60,12 +69,11 @@ _These items all fire some sort of projectile!_
 
 
 # Tools
-_These items function more as useful traversal tools than anything more_
+_These items function more as useful tools for interacting with the world_
 
 ## Deku Leaf
 * Glide with style while holding right click in the air
-* Right click on the ground to shoot a gust of wind, this can remove plants, sand, and leaves
-*
+* Right click on the ground to shoot a gust of wind that can remove plants, sand, and leaves
 
 ## Hookshot
 * A grappling hook that can only grab onto wooden objects and Hookshot targets
@@ -78,6 +86,34 @@ _These items function more as useful traversal tools than anything more_
 * This can be made with a Chain Extender, Hookshot, and a Master Upgrade Template in a Smithing Table
 
 ## Clawshot
+* A side grade of the Hookshot that is only able to grab claw-able objects and Clawshot Targets
+* Same effective range as the Hookshot
+* Can grab iron bars, ladders, vines, scaffolding, pumpkins, barrels, wooden trapdoors, mangrove roots, hay blocks, spore blossoms, and any of the nether vines
+* This can be made with a Claw Upgrade, Hookshot, and a Master Upgrade Template in a Smithing Table
+
+## Goddess Clawshot
+* An upgraded Clawshot that has double the effective range
+* The effective range is 30 blocks
+* This can be made with a Chain Extender, Clawshot, and a Master Upgrade Template in a Smithing Table
+
+## Deku Stick
+* A large stick that can be used to bludgeon enemies 
+* If you right click the stick on a fire block or campfire you can set it on fire!
+* If the stick is on fire you can right click to instantly burn up cobwebs
+
+
+## Lens of Truth
+* A magical lens that allows the user to see invisible enemies while right clicking
+
+## Digging Mitts
+* A pair of mitts that can be used to mine stone and dirt with the same speed as a stone equivalent
+
+## Mogma Mitts
+* An upgraded pair of Digging Mitts that are the equivalent of an iron tool, they do however have a quick digging speed
+
+## Wooden Hammer
+* Let's be real, this is a gigantic hammer
+* It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone
 
 
 # Bombs
