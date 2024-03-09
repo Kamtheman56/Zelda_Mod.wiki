@@ -1,5 +1,5 @@
 # Projectile Items
-These items all fire some sort of projectile! 
+_These items all fire some sort of projectile!_ 
 
 ## Slingshot
 * An item that can shoot various seeds!
@@ -33,17 +33,17 @@ These items all fire some sort of projectile!
 
 ### Fire Arrows
 * These magical arrows are able to light enemies on fire, blocks, and melt through ice
-* They deal 1 1/2 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
+* They deal 1.5 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
 
 ### Ice Arrows
 * These magical arrows are able to generate platforms of ice if shot into water. These platforms will not stay long and will disappear after a while
-* They deal 1 1/2 hearts of damage and give enemies the frozen status (_same as being in powdered snow_) for 2 seconds
+* They deal 1.5 hearts of damage and give enemies the frozen status (_same as being in powdered snow_) for 2 seconds
 * These deal the most damage to snow golems
 
 ### Lightning Arrows
 * These arrows function best if fired when raining or if the target is in the water. If so they will deal increased electrical damage
 * If fired during a thunderstorm they will call down a bolt of lightning onto whatever they hit
-* They deal 1 1/2 hearts of damage unless striking an enemy in the water in which case they will deal around 5
+* They deal 1.5 hearts of damage unless striking an enemy in the water in which case they will deal around 5
 
 ### Bomb Arrows
 * Able to be crafted with any Bomb type, these arrows cause an explosion wherever they strike
@@ -51,7 +51,7 @@ These items all fire some sort of projectile!
 
 ### Light Arrows
 * The second most rare arrow type, these are able to pierce enemies and deal immense damage to anything undead
-* They deal 3 1/2 hearts of damage
+* They deal 3.5 hearts of damage
 * Not even armor or shields can stop these arrows
 
 ### Ancient Arrows
@@ -59,7 +59,25 @@ These items all fire some sort of projectile!
 * They still do about 1/5 of the Wither and Enderdragon's health bar!
 
 
+# Tools
+_These items function more as useful traversal tools than anything more_
 
+## Deku Leaf
+* Glide with style while holding right click in the air
+* Right click on the ground to shoot a gust of wind, this can remove plants, sand, and leaves
+*
+
+## Hookshot
+* A grappling hook that can only grab onto wooden objects and Hookshot targets
+* It deals minimal damage at 2.5 hearts and is an impractical weapon but can get the job done
+* The effective range is 15 blocks
+
+## Longshot
+* An upgraded Hookshot that has double the effective range
+* The effective range is 30 blocks
+* This can be made with a Chain Extender, Hookshot, and a Master Upgrade Template in a Smithing Table
+
+## Clawshot
 
 
 # Bombs
@@ -95,7 +113,6 @@ These explosive items all share the function of being able to destroy weak block
 ## Mirror Shield
 * A magical shield that is able to reflect projectiles!
 * It however takes extra damage from any physical attacks you may block
-* 
 * You are able to craft this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template
 
 
