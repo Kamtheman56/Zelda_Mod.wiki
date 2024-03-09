@@ -81,3 +81,22 @@ These explosive items all share the function of being able to destroy weak block
 * These can be crafted with 4 nautilus shells and a regular bomb
 * On land the explosion radius is incredibly pitiful, definitely not worth using
 * In water however they have the same radius as a regular bomb and are the only bombs to function in water
+
+# Shields
+
+## Deku Shield
+* A relatively weak shield that can be found in Villages
+
+## Hylian Shield
+* A powerful shield that has a lot of durability
+* It can be found rarely in strongholds or dungeons
+* You are able to craft this shield with Master Ore, A Shield, and a Master Upgrade Template
+
+## Mirror Shield
+* A magical shield that is able to reflect projectiles!
+* It however takes extra damage from any physical attacks you may block
+* 
+* You are able to craft this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template
+
+
+
