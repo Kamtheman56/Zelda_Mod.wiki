@@ -1,0 +1,58 @@
+# Projectile Items
+These items all fire some sort of projectile! 
+
+## Slingshot
+* An item that can shoot various seeds!
+* Bomb Flower Seeds work as makeshift explosives
+* Deku Nuts deal the most damage when shot, but are a bit heavier
+* All vanilla seeds behave the same, they're all ammo
+* The seeds are able to activate all button types
+
+### Scattershot
+* An upgraded Slingshot that can shoot three seeds at once
+* To upgrade the Slingshot combine it with a Slime Block and Master Upgrade Template at a smithing table
+* This can only be obtained via upgrading the Slingshot
+
+## Boomerang
+* A returning projectile that deals 1 heart of damage and is able to pick up items
+* The regular boomerang has a cooldown of 35 seconds to prevent it from being spammed
+* Functioning more as a tool, it is able to flick levers and activate buttons
+
+### Magic Boomerang
+* A Boomerang that has been enhanced by an Allay's magic, it deals 2x the damage and is able to fly through the water
+* This item can only be obtained via upgrading a regular Boomerang
+
+### Gale Boomerang
+* A windy Boomerang that is able to pick up mobs and items to bring them closer, it's a bit of a double edged sword in that regard
+* This item is only obtained via using a Boomerang, Deku Leaf, and a Master Upgrade Template in a Smithing Table
+
+## Hero's Bow
+* A masterclass bow that is able to fire off magical arrows
+* This item is the only way to be able to use magical arrows in the mod
+* When combined with the Hawkeye any arrows fired from this Bow are perfectly straight with no randomness
+
+### Fire Arrows
+* These magical arrows are able to light enemies on fire, blocks, and melt through ice
+* They deal 1 1/2 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
+
+### Ice Arrows
+* These magical arrows are able to generate platforms of ice if shot into water. These platforms will not stay long and will disappear after a while
+* They deal 1 1/2 hearts of damage and give enemies the frozen status (same as being in powdered snow) for 2 seconds
+* These deal the most damage to snow golems
+
+### Lightning Arrows
+* These arrows function best if fired when raining or if the target is in the water. If so they will deal increased electrical damage
+* If fired during a thunderstorm they will call down a bolt of lightning onto whatever they hit
+* They deal 1 1/2 hearts of damage unless striking an enemy in the water in which case they will deal around 5
+
+### Bomb Arrows
+* Able to be crafted with any Bomb type, these arrows cause an explosion wherever they strike
+* The actual explosion is enough to deal 6 hearts to anyone close to the explosion! _Try not to get hit by one_
+
+
+
+
+
+# Bombs
+
+
