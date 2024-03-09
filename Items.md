@@ -37,7 +37,7 @@ These items all fire some sort of projectile!
 
 ### Ice Arrows
 * These magical arrows are able to generate platforms of ice if shot into water. These platforms will not stay long and will disappear after a while
-* They deal 1 1/2 hearts of damage and give enemies the frozen status (same as being in powdered snow) for 2 seconds
+* They deal 1 1/2 hearts of damage and give enemies the frozen status (_same as being in powdered snow_) for 2 seconds
 * These deal the most damage to snow golems
 
 ### Lightning Arrows
@@ -48,6 +48,15 @@ These items all fire some sort of projectile!
 ### Bomb Arrows
 * Able to be crafted with any Bomb type, these arrows cause an explosion wherever they strike
 * The actual explosion is enough to deal 6 hearts to anyone close to the explosion! _Try not to get hit by one_
+
+### Light Arrows
+* The second most rare arrow type, these are able to pierce enemies and deal immense damage to anything undead
+* They deal 3 1/2 hearts of damage
+* Not even armor or shields can stop these arrows
+
+### Ancient Arrows
+* The _rarest_ arrow type, these are able to one shot any non-boss entity
+* They still do about 1/5 of the Wither and Enderdragon's health bar!
 
 
 
