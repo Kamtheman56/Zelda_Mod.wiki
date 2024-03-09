@@ -1,5 +1,5 @@
 # Legendary Items
-This contains info on what all of the items do and some tips on how to use them
+_This contains info on what all of the items do and some tips on how to use them_
 
 
 
