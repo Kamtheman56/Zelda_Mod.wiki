@@ -1,4 +1,4 @@
-`_These are all the miscellaneous items located in the mod, from treasures to potions._`
+`These are all the miscellaneous items located in the mod, from treasures to potions.`
 
 # Treasures
 Wonderous and rare treasures that can be found throughout the world
