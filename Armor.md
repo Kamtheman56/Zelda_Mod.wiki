@@ -5,11 +5,55 @@ This contains info on what all of the armors do and some tips on how to use them
 * The essential outfit for any adventurer!
 * Complete with boots, hat, and pants
 * This armor can be repaired with green wool in an anvil
+* Slightly weaker than Chainmail but stronger than Leather
 
-Zora Armor
+## Zora Armor
 * While wearing the tunic this armor grants you water breathing
 * Comes complete with a matching hat! The hat is only an aesthetic choice
+* This armor can be repaired with nautilus shells in an anvil
+* Slightly weaker than Chainmail but stronger than Leather
 
-Goron Armor
+## Goron Armor
 * While wearing the tunic this armor grants you fire resistance, be careful as it takes damage whilst in lava or on fire
 * Also has a matching hat! Again this is only an aesthetical choice
+* This armor can be repaired with magma cream in an anvil
+* Slightly weaker than Chainmail but stronger than Leather
+
+## Champion's Tunic
+* A stronger armor fit for any proper knight, comparable to iron armor
+* Can be crafted with Nightshade flowers surrounded by a Kokiri Tunic
+* Slightly weaker than Iron but stronger than Chainmail
+
+## Champion's Leathers
+* An upgraded Champion Tunic
+* Can only be obtained via upgrading a Champion's Tunic with a Courage Pearl and Master Upgrade Template in a Smithing Table
+* Slightly weaker than Diamond but stronger than Iron
+
+Roc's Cape
+* A cape that grants you jump boost while worn and the ability to fly for a few seconds like an Elytra
+* Can only be obtained via upgrading a Leather Chestplate with a Roc's Feather lvl 2 and a Master Upgrade Template in a Smithing Table
+
+# Boots
+Equipment specifically for your feet that grants a unique ability
+
+## Heavy Boots
+* Incredibly heavy boots that make you unable to swim when they're being worn
+* Although you can't swim you can sprint under water!
+* Allows you to crack through fragile blocks while being worn. Those being Ice, Glass, and Secret Stone
+
+## Hover Boots
+* Lightweight boots that allow the user to sprint over the air for 3 seconds, this timer is reset when touching the ground
+* They reduce the users friction while being worn
+* Are able to walk over Powdered Snow without falling in
+
+Pegasus Boots
+* A pair of boots that allow the user to sprint with the speed of a Pegasus
+* Gain Speed III while worn
+* Allow the user to automatically step up one tall blocks while sprinting
+* Pairs very well with the Roc's Feathers items
+
+Flippers
+* These aquatic boots allow you to swim incredibly fast whilst being worn
+* Pairs nicely with the Zora Tunic
+
+
