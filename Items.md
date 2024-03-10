@@ -18,6 +18,7 @@ Wonderous and rare treasures that can be found throughout the world
 ## Master Ore*
 * A refined clump of Master Shards that can be used for upgrading items within the mod
 * Can only be made with 4 Master Shards and 5 Diamonds in a Crafting Table
+* _Not to be confused with the actual block, this is an item_
 
 ## Refined Master Ore
 * Further refined Master Ore that is used for upgrading only the top quality items
@@ -70,4 +71,6 @@ _Pearls proving your Courage, Wisdom, and Power_
 * Can be used to upgrade the Goron Tunic into the Fire Shield Earrings
 
 # Potions
-S
+Special drinks that can grant unique abilities
+
+`L`
