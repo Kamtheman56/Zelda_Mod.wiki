@@ -122,7 +122,7 @@ _Strange looking items that seem to be from another world_
 * Jump about 8 blocks tall while under the effects of this mushroom
 * You're immune to fall damage while under it's effects
 
-Super Leaf
+## Super Leaf
 * A strange leaf that when right clicked grants you up to three jumps in the air
 * Currently unobtainable in survival for now
 
