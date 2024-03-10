@@ -39,7 +39,7 @@ _This contains info on what all of the armors do and some tips on how to use the
 * You can walk over lava for a total of 4 seconds before falling in
 * If you're on fire you'll automatically be put out after a short period of time
 
-Roc's Cape
+## Roc's Cape
 * A cape that grants you jump boost while worn and the ability to fly for a few seconds like an Elytra
 * Can only be obtained via upgrading a Leather Chestplate with a Roc's Feather _lvl 2_ and a Master Upgrade Template in a Smithing Table
 
