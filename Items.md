@@ -103,8 +103,8 @@ _Pearls proving your Courage, Wisdom, and Power_
 * Currently unobtainable via survival, it can be consumed to restore 4 hearts
 * Can also be used to repair any shield!
 
-# Mushrooms
-_Strange looking mushrooms that can only be found via wearing the Mask of Scents_
+# Mystery Items
+_Strange looking items that seem to be from another world_
 
 ## Super Mushroom
 * A delicious looking mushroom that heals 5 hearts when consumed
@@ -121,3 +121,8 @@ _Strange looking mushrooms that can only be found via wearing the Mask of Scents
 * A sour mushroom that does not heal, but grants 8 seconds of low gravity
 * Jump about 8 blocks tall while under the effects of this mushroom
 * You're immune to fall damage while under it's effects
+
+Super Leaf
+* A strange leaf that when right clicked grants you up to three jumps in the air
+* Currently unobtainable in survival for now
+
