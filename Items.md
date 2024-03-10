@@ -73,3 +73,32 @@ _Pearls proving your Courage, Wisdom, and Power_
 # Potions
 `Special drinks that can grant unique abilities`
 
+## Heart Potion
+* A red potion that heals 5 hearts when consumed
+* Can be crafted with 4 Heart Flowers and a Glass Bottle in a Crafting Table
+
+## Stamina Potion
+* A green potion that fully restores hunger when consumed
+* Can be crafted with 4 Stamina Fruit and a Glass bottle in a Crafting Table
+
+## Blue Potion
+* A very rare blue potion that fully restores hearts and hunger when consumed
+* Can be crafted via combining a Stamina and Heart Potion together
+
+## Pumpkin Soup
+* While not a potion this delicious soup can restore 5 hunger shanks when consumed
+* Can be crafted with a glass bottle, raw salmon, and a pumpkin
+
+## Bottle of Milk
+* This fancy drink contains two servings per bottle!
+* The first drink will remove negative potion effects, heal two hearts, and restores a singular hunger shank when consumed
+* The second drink does the same except it restores one and a half hunger shanks 
+* Has half the consumption time compared to other potions in the game
+
+## Chateau Romani
+* A very rare drink that can only be obtained via special means
+* This fully restores your hunger shanks and gives you 30 saturation points (_nearly double a golden carrot_)
+
+## Revitalizing Potion
+* Currently unobtainable via survival, it can be consumed to restore 4 hearts
+* Can also be used to repair any shield!
