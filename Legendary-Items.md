@@ -1,4 +1,3 @@
-# Legendary Items
 _This contains info on what all of the items do and some tips on how to use them._
 _Most items cannot be crafted and instead need to be found somewhere within the world!_
 
