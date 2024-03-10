@@ -1,0 +1,73 @@
+_These are all the miscellaneous items located in the mod, from treasures to potions._
+
+# Treasures
+Wonderous and rare treasures that can be found throughout the world
+
+## Blue Emerald
+* Currently unobtainable in survival
+* Can be used to craft Blue Emerald Blocks and will have a use in the future
+
+## Red Emerald
+* Currently unobtainable in survival
+* Can be used to craft Red Emerald Blocks and will have a use in the future
+
+## Master Shard
+* A fragment of Master Ore that can only be obtained via mining Master Ore in the world
+* Can be used to duplicate Master Upgrade Templates
+
+## Master Ore*
+* A refined clump of Master Shards that can be used for upgrading items within the mod
+* Can only be made with 4 Master Shards and 5 Diamonds in a Crafting Table
+
+## Refined Master Ore
+* Further refined Master Ore that is used for upgrading only the top quality items
+* Can only be crafted with three Master Shards, Master Ore, three Netherite Scraps, and a Netherite Ingot
+
+## Gold Dust
+* A refined gilded dust that can only be found via archaeology
+* This can be used to upgrade the Razor Sword into the Gilded Sword
+
+## Chain Extender
+* Can be used to upgrade the Hookshot into the Longshot 
+* Can be used to upgrade the Clawshot into the Goddess Clawshot
+* Can be found via fishing or rarely from slaying Pillagers
+
+## Claw Upgrade
+* Can be used to upgrade the Hookshot into the Clawshot
+* Can be found via fishing, archaeology, or rarely from slaying Pillagers
+
+## Deity Shard
+* A fragment of the Fierce Deity Sword it can only be found in Ancient Cities with a 1% chance
+* Can use 8 surrounding the True Master Sword to craft the Fierce Deity Sword
+
+## Bomb Flower Seeds
+* A odd seed that can be planted to grow Bomb Flowers
+* These work just like any crop and must be planted near water to grow
+* Can be found from breaking Wild Bomb Flowers or rarely from fishing
+
+## Master Upgrade Templates
+* The only way to upgrade items in the mod! 
+* Can be found rarely from fishing or from archaeology
+* Can be duplicated with one Cobblestone and seven Master Shards in a Crafting Table
+
+
+# Goddess Pearls
+_Pearls proving your Courage, Wisdom, and Power_
+
+## Farore's Pearl
+* An orb proving your Courage, it is needed for unlocking the Master Sword Pedestal
+* Can be used to create a Courage Block, this can be used for beacons!
+* Can be used to upgrade the Kokiri Tunic into the Champion's Tunic
+
+## Nayru's Pearl
+* An orb proving your Wisdom, it is needed for unlocking the Master Sword Pedestal
+* Can be used to create a Wisdom Block, this can be used for beacons!
+* Can be used to upgrade the Zora Tunic into the Water Dragon's Scale
+
+## Din's Pearl
+* An orb proving your Power, it is needed for unlocking the Master Sword Pedestal
+* Can be used to create a Power Block, this can be used for beacons!
+* Can be used to upgrade the Goron Tunic into the Fire Shield Earrings
+
+# Potions
+S
