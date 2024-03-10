@@ -46,13 +46,13 @@ Equipment specifically for your feet that grants a unique ability
 * They reduce the users friction while being worn
 * Are able to walk over Powdered Snow without falling in
 
-Pegasus Boots
+## Pegasus Boots
 * A pair of boots that allow the user to sprint with the speed of a Pegasus
 * Gain Speed III while worn
 * Allow the user to automatically step up one tall blocks while sprinting
 * Pairs very well with the Roc's Feathers items
 
-Flippers
+## Flippers
 * These aquatic boots allow you to swim incredibly fast whilst being worn
 * Pairs nicely with the Zora Tunic
 
