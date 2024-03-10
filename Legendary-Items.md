@@ -118,7 +118,7 @@ _These items function more as useful tools for interacting with the world_
 
 ## Megaton Hammer
 * Let's be real, this is a gigantic metal hammer
-* It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone
+* It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone this is controlled via 
 * It deals 5 hearts with a very slow attack speed, be sure to attack carefully
 * Virtually the same as the Wooden Hammer for now
 
@@ -158,11 +158,13 @@ _Each rod loses 7 durability when meleeing an entity._
 * Right click to shoot a long range sniper esc ice shot
 * This shot can freeze water and enemies alike
 * Enemies hit will take 2 seconds of the Freeze Status effect (_same as being in powdered snow_)
+* Has a special interaction when right clicking the corresponding Sacred Flame
 
 ## Tornado Rod
 * Right click whilst on the ground to shoot upwards about 8 blocks, this gives you a small amount of slow fall at the peak!
 * Right click whilst in the air to safely descend downwards
 * Shift Right Click on the ground to blast a gust of air infront of you
+* Has a special interaction when right clicking the corresponding Sacred Flame
 
 ## Sand Rod
 * Shoots a line of sand of about 7 blocks infront of you!
