@@ -26,12 +26,22 @@ _This contains info on what all of the armors do and some tips on how to use the
 
 ## Champion's Leathers
 * An upgraded Champion Tunic
-* Can only be obtained via upgrading a Champion's Tunic with a Courage Pearl and Master Upgrade Template in a Smithing Table
+* Can only be obtained via upgrading a Champion's Tunic with Farore's Pearl and Master Upgrade Template in a Smithing Table
 * Slightly weaker than Diamond but stronger than Iron
+
+## Water Dragon's Scale
+* A sidegrade for the Zora Tunic, this scale allows you to crouch to get a boost while swimming underwater
+* Boosting consumes oxygen whilst underwater
+* Can only be obtained via upgrading a Zora Tunic with Nayru's Pearl and Master Upgrade Template in a Smithing Table
+
+## Fire Shield Earrings
+* A sidegrade for the Goron Tunic, these earrings allow you to walk over lava for a short period of time
+* You can walk over lava for a total of 4 seconds before falling in
+* If you're on fire you'll automatically be put out after a short period of time
 
 Roc's Cape
 * A cape that grants you jump boost while worn and the ability to fly for a few seconds like an Elytra
-* Can only be obtained via upgrading a Leather Chestplate with a Roc's Feather lvl 2 and a Master Upgrade Template in a Smithing Table
+* Can only be obtained via upgrading a Leather Chestplate with a Roc's Feather _lvl 2_ and a Master Upgrade Template in a Smithing Table
 
 # Boots
 _Equipment specifically for your feet that grants a unique ability_
