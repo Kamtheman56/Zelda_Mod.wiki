@@ -114,6 +114,8 @@ _These items function more as useful tools for interacting with the world_
 ## Wooden Hammer
 * Let's be real, this is a gigantic hammer
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone
+* It deals 4.5 hearts with a very slow attack speed, be sure to attack carefully
+* 
 
 
 # Bombs
