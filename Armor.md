@@ -1,4 +1,4 @@
-This contains info on what all of the armors do and some tips on how to use them. Most armors cannot be crafted and instead need to be found somewhere within the world!
+_This contains info on what all of the armors do and some tips on how to use them. Most armors cannot be crafted and instead need to be found somewhere within the world!_
 
 
 ## Kokiri Armor
@@ -34,7 +34,7 @@ Roc's Cape
 * Can only be obtained via upgrading a Leather Chestplate with a Roc's Feather lvl 2 and a Master Upgrade Template in a Smithing Table
 
 # Boots
-Equipment specifically for your feet that grants a unique ability
+_Equipment specifically for your feet that grants a unique ability_
 
 ## Heavy Boots
 * Incredibly heavy boots that make you unable to swim when they're being worn
