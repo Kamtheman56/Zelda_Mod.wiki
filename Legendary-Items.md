@@ -227,7 +227,7 @@ _These items are all about directly helping you in combat_
 * This sword deals 5 hearts and has a very long cooldown
 
 ## Biggoron Sword
-* a super large sword that is super durable!
+* A super large sword that is super durable!
 * This can be obtained by upgrading a Biggoron Knife, Refined Master Ore, and a Master Upgrade Template with a Smithing Table
 
 ## Master Sword
