@@ -1,4 +1,4 @@
-`These are all the miscellaneous items located in the mod, from treasures to potions.`
+_These are all the miscellaneous items located in the mod, from treasures to potions._
 
 # Treasures
 Wonderous and rare treasures that can be found throughout the world
@@ -102,3 +102,22 @@ _Pearls proving your Courage, Wisdom, and Power_
 ## Revitalizing Potion
 * Currently unobtainable via survival, it can be consumed to restore 4 hearts
 * Can also be used to repair any shield!
+
+# Mushrooms
+_Strange looking mushrooms that can only be found via wearing the Mask of Scents_
+
+Super Mushroom
+* A delicious looking mushroom that heals 5 hearts when consumed
+* Can be eaten very quickly, but does not have much nutritional value
+* Only restores half a hunger shank
+
+1-UP Mushroom
+* A minty mushroom that heals one heart when consumed
+* Grants two hearts of Absorption
+* Grants two minutes of Resistance
+* Comparable to a Golden Apple, but can be consumed much quicker
+
+Mini Mushroom
+* A sour mushroom that does not heal, but grants 8 seconds of low gravity
+* Jump about 8 blocks tall while under the effects of this mushroom
+* You're immune to fall damage while under it's effects
