@@ -1,6 +1,6 @@
 # Legendary Items
-_This contains info on what all of the items do and some tips on how to use them_
-
+_This contains info on what all of the items do and some tips on how to use them._
+_Most items cannot be crafted and instead need to be found somewhere within the world!_
 
 
 # Projectile Items
@@ -115,8 +115,16 @@ _These items function more as useful tools for interacting with the world_
 * Let's be real, this is a gigantic hammer
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone
 * It deals 4.5 hearts with a very slow attack speed, be sure to attack carefully
-* 
 
+## Megaton Hammer
+* Let's be real, this is a gigantic metal hammer
+* It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone
+* It deals 5 hearts with a very slow attack speed, be sure to attack carefully
+* Virtually the same as the Wooden Hammer for now
+
+## Paraglider
+* A glider that can be used whilst in midair to slow your fall
+* This item is a W.I.P. and is currently unobtainable at the moment, one of the few items to have this fate :(
 
 # Bombs
 These explosive items all share the function of being able to destroy weak blocks and enemies
@@ -138,7 +146,52 @@ These explosive items all share the function of being able to destroy weak block
 * On land the explosion radius is incredibly pitiful, definitely not worth using
 * In water however they have the same radius as a regular bomb and are the only bombs to function in water
 
-# Shields
+# Magical Rods
+_Rods with unique effects, they vary from being a weapon to a tool. Either way they're very fragile and ill equipped for close quarters._
+_Each rod loses 7 durability when meleeing an entity._
+
+## Fire Rod
+* A Zelda staple, it shoots a shotgun of fire infront of the user when right clicked
+* Has a special interaction when right clicking the corresponding Sacred Flame
+
+## Ice Rod
+* Right click to shoot a long range sniper esc ice shot
+* This shot can freeze water and enemies alike
+* Enemies hit will take 2 seconds of the Freeze Status effect (_same as being in powdered snow_)
+
+## Tornado Rod
+* Right click whilst on the ground to shoot upwards about 8 blocks, this gives you a small amount of slow fall at the peak!
+* Right click whilst in the air to safely descend downwards
+* Shift Right Click on the ground to blast a gust of air infront of you
+
+## Sand Rod
+* Shoots a line of sand of about 7 blocks infront of you!
+* Very great at digging up sand type blocks
+
+# Held Items
+_These items all have a function when held in your hand or offhand_
+
+## Roc's Feather Level 1
+* This handy feather allows you to a block higher when held!
+* Right click in the air to use a small double jump, this jump is only about a half block
+* Hold whilst wearing the Pegasus Boots to jump even higher than before
+
+Roc's Feather Level 2
+* An upgraded version of the Roc's Feather that gives you a floaty jump whilst being held
+* You can jump even higher whilst holding this in either hand
+* Right click to gain a double jump, if you time it with another feather you can almost fly
+* This can only be made by combining a Mini Mushroom, Roc's Feather, and a Master Upgrade Template at a Smithing Table
+
+## Silver Scale
+* A silvery scale that when held above the water's surface gives you 3 seconds of water breathing
+* If right clicked under water it gives you a speed boost similar to a Riptide Trident
+
+## Golden Scale
+* A gilded scale that when held above the water's surface gives you 8 seconds of water breathing
+* If right clicked under water it gives you a large speed boost similar to a Riptide Trident!
+
+
+# Combat
 
 ## Deku Shield
 * A relatively weak shield that can be found in Villages
