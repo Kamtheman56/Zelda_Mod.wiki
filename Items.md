@@ -71,5 +71,5 @@ _Pearls proving your Courage, Wisdom, and Power_
 * Can be used to upgrade the Goron Tunic into the Fire Shield Earrings
 
 # Potions
-`_Special drinks that can grant unique abilities_`
+`Special drinks that can grant unique abilities`
 
