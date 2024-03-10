@@ -1,4 +1,4 @@
-_These are all the miscellaneous items located in the mod, from treasures to potions._
+`_These are all the miscellaneous items located in the mod, from treasures to potions._`
 
 # Treasures
 Wonderous and rare treasures that can be found throughout the world
@@ -71,6 +71,5 @@ _Pearls proving your Courage, Wisdom, and Power_
 * Can be used to upgrade the Goron Tunic into the Fire Shield Earrings
 
 # Potions
-Special drinks that can grant unique abilities
+`_Special drinks that can grant unique abilities_`
 
-`L`
