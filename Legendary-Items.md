@@ -87,6 +87,7 @@ _These items function more as useful tools for interacting with the world_
 
 ## Clawshot
 * A side grade of the Hookshot that is only able to grab claw-able objects and Clawshot Targets
+* Instead of firing directly, it instead has a "charge up" time
 * Same effective range as the Hookshot
 * Can grab iron bars, ladders, vines, scaffolding, pumpkins, barrels, wooden trapdoors, mangrove roots, hay blocks, spore blossoms, and any of the nether vines
 * This can be made with a Claw Upgrade, Hookshot, and a Master Upgrade Template in a Smithing Table
@@ -176,7 +177,7 @@ _These items all have a function when held in your hand or offhand_
 * Right click in the air to use a small double jump, this jump is only about a half block
 * Hold whilst wearing the Pegasus Boots to jump even higher than before
 
-Roc's Feather Level 2
+## Roc's Feather Level 2
 * An upgraded version of the Roc's Feather that gives you a floaty jump whilst being held
 * You can jump even higher whilst holding this in either hand
 * Right click to gain a double jump, if you time it with another feather you can almost fly
@@ -190,8 +191,58 @@ Roc's Feather Level 2
 * A gilded scale that when held above the water's surface gives you 8 seconds of water breathing
 * If right clicked under water it gives you a large speed boost similar to a Riptide Trident!
 
+## Red Ring
+* A ring that when held halves any physical damage you take
+
+## Blue Ring
+* A ring that when held halves any magical damage you take
+
+## Purple Ring
+* A ring that when held halves all damage you take
+* This can be obtained via combining a Red and Blue ring together
 
 # Combat
+_These items are all about directly helping you in combat_
+
+## Kokiri Sword
+* A perfect sword for a beginner 
+* Comes in OoT and MM styles, but they have no differences just visual!
+* Can be bought from Weaponsmith Villagers
+
+## Razor Sword
+* An upgraded Kokiri Sword
+* Has a 2.2 attack speed which is much higher than the regular swords
+* This sword only has 200 durability and when broken will revert to the Kokiri Sword
+* This can be upgraded with an Iron Block, Kokiri Sword (MM), and a Master Upgrade Template at a Smithing Table
+* You can obtain this also from Weaponsmith Villagers as a level 2 trade, by trading the Kokiri Sword with some emeralds
+
+## Gilded Sword
+* An upgraded Razor Sword that deals more damage and has an impressive 1,000 durability
+* This can only be obtained by upgrading with a Razor Sword, Golden Dust, and a Master Upgrade Template at a Smithing Table
+* This sword is very enchantable
+
+## Biggoron Knife
+* A super large sword that is very fragile
+* This sword deals 5 hearts and has a very long cooldown
+
+## Biggoron Sword
+* a super large sword that is super durable!
+* This can be obtained by upgrading a Biggoron Knife, Refined Master Ore, and a Master Upgrade Template with a Smithing Table
+
+## Master Sword
+* The legendary sword that while at full health and Shift Right Clicking is able to shoot out a sword beam
+* Able to easily clear out Sculk and Sculk related blocks
+* This sword cannot be enchanted through normal means
+
+## Tempered Master Sword
+* Can only be obtained via upgrading the Master Sword, Master Ore, and a Master Upgrade Template with a Smithing Table
+
+## Golden Master Sword
+* Can only be obtained via upgrading the Tempered Master Sword, Refined Master Ore, and a Master Upgrade Template with a Smithing Table
+
+## True Master Sword
+* The true form of the Master Sword! It's power shines and is completely unbreakable
+* This can only be obtained via going on an epic quest! See the spoilers section for details
 
 ## Deku Shield
 * A relatively weak shield that can be found in Villages
