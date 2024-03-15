@@ -167,21 +167,21 @@ _Each rod loses 7 durability when meleeing an entity._
 ## Fire Rod
 * A Zelda staple, it shoots a shotgun of fire infront of the user when right clicked
 * Has a special interaction when right clicking the corresponding Sacred Flame
-* Can be found in Bastions, Nether Fortresses, and rarely from Dungeons
+* Can be found in Bastions and rarely Nether Fortresses
 
 ## Ice Rod
 * Right click to shoot a long range sniper esc ice shot
 * This shot can freeze water and enemies alike
 * Enemies hit will take 2 seconds of the Freeze Status effect (_same as being in powdered snow_)
 * Has a special interaction when right clicking the corresponding Sacred Flame
-* Found in Igloos, Ancient Cities, and rarely from Dungeons
+* Found in Igloos and rarely Ancient Cities
 
 ## Tornado Rod
 * Right click whilst on the ground to shoot upwards about 8 blocks, this gives you a small amount of slow fall at the peak!
 * Right click whilst in the air to safely descend downwards
 * Shift Right Click on the ground to blast a gust of air infront of you
 * Has a special interaction when right clicking the corresponding Sacred Flame
-* Found in Dungeons and Mineshafts
+* Found in Pillager Towers and rarely Mineshafts
 
 ## Sand Rod
 * Shoots a line of sand of about 7 blocks infront of you!
