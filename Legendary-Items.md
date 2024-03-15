@@ -11,6 +11,7 @@ _These items all fire some sort of projectile!_
 * Deku Nuts deal the most damage when shot, but are a bit heavier
 * All vanilla seeds behave the same, they're all ammo
 * The seeds are able to activate all button types
+* Can be found in dungeon chests or from Fletcher Villagers as a low level trade
 
 ### Scattershot
 * An upgraded Slingshot that can shoot three seeds at once
@@ -25,6 +26,7 @@ _These items all fire some sort of projectile!_
 * A returning projectile that deals 1 heart of damage and is able to pick up items
 * The regular boomerang has a cooldown of 35 seconds to prevent it from being spammed
 * Functioning more as a tool, it is able to flick levers and activate buttons
+* Can be found from Dungeons, Jungle Temples, or rarely from Archaeology
 
 ### Magic Boomerang
 * A Boomerang that has been enhanced by an Allay's magic, it deals 2x the damage and is able to fly through the water
@@ -38,20 +40,24 @@ _These items all fire some sort of projectile!_
 * A masterclass bow that is able to fire off magical arrows
 * This item is the only way to be able to use magical arrows in the mod
 * When combined with the Hawkeye any arrows fired from this Bow are perfectly straight with no randomness
+* Can be found in Dungeons, Jungle Temples, Pillager Mansions, or rarely in Village Chests
 
 ### Fire Arrows
 * These magical arrows are able to light enemies on fire, blocks, and melt through ice
 * They deal 1.5 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
+* Can be found in most structures and as a rare Skeleton Drop
 
 ### Ice Arrows
 * These magical arrows are able to generate platforms of ice if shot into water. These platforms will not stay long and will disappear after a while
 * They deal 1.5 hearts of damage and give enemies the frozen status (_same as being in powdered snow_) for 2 seconds
 * These deal the most damage to snow golems
+* Can be found in most structures and as a rare Skeleton drop
 
 ### Lightning Arrows
 * These arrows function best if fired when raining or if the target is in the water. If so they will deal increased electrical damage
 * If fired during a thunderstorm they will call down a bolt of lightning onto whatever they hit
 * They deal 1.5 hearts of damage unless striking an enemy in the water in which case they will deal around 5
+* Can be found in most structures and as a rare Skeleton drop
 
 ### Bomb Arrows
 * Able to be crafted with any Bomb type, these arrows cause an explosion wherever they strike
@@ -61,10 +67,12 @@ _These items all fire some sort of projectile!_
 * The second most rare arrow type, these are able to pierce enemies and deal immense damage to anything undead
 * They deal 3.5 hearts of damage
 * Not even armor or shields can stop these arrows
+* Can be found very rarely in Dungeons, Mineshafts, and Ancient Cities
 
 ### Ancient Arrows
 * The _rarest_ arrow type, these are able to one shot any non-boss entity
 * They still do about 1/5 of the Wither and Enderdragon's health bar!
+* Can only be found rarely in Ancient Cities
 
 
 # Tools
@@ -73,11 +81,13 @@ _These items function more as useful tools for interacting with the world_
 ## Deku Leaf
 * Glide with style while holding right click in the air
 * Right click on the ground to shoot a gust of wind that can remove plants, sand, and leaves
+* Found in Jungle Temples
 
 ## Hookshot
 * A grappling hook that can only grab onto wooden objects and Hookshot targets
 * It deals minimal damage at 2.5 hearts and is an impractical weapon but can get the job done
 * The effective range is 15 blocks
+* Found in Jungle Temples, Mansions, Pillager Outposts, or very rarely from Buried Treasure
 
 ## Longshot
 * An upgraded Hookshot that has double the effective range
@@ -104,9 +114,11 @@ _These items function more as useful tools for interacting with the world_
 
 ## Lens of Truth
 * A magical lens that allows the user to see invisible enemies while right clicking
+* Found in Ancient Cities, Dungeons, or Mineshafts
 
 ## Digging Mitts
 * A pair of mitts that can be used to mine stone and dirt with the same speed as a stone equivalent
+* Can be found in Mineshafts
 
 ## Mogma Mitts
 * An upgraded pair of Digging Mitts that are the equivalent of an iron tool, they do however have a quick digging speed
@@ -115,12 +127,14 @@ _These items function more as useful tools for interacting with the world_
 * Let's be real, this is a gigantic hammer
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone
 * It deals 4.5 hearts with a very slow attack speed, be sure to attack carefully
+* Found in Dungeons
 
 ## Megaton Hammer
 * Let's be real, this is a gigantic metal hammer
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone this is controlled via 
 * It deals 5 hearts with a very slow attack speed, be sure to attack carefully
 * Virtually the same as the Wooden Hammer for now
+* Found in Bastions
 
 ## Paraglider
 * A glider that can be used whilst in midair to slow your fall
@@ -153,22 +167,26 @@ _Each rod loses 7 durability when meleeing an entity._
 ## Fire Rod
 * A Zelda staple, it shoots a shotgun of fire infront of the user when right clicked
 * Has a special interaction when right clicking the corresponding Sacred Flame
+* Can be found in Bastions, Nether Fortresses, and rarely from Dungeons
 
 ## Ice Rod
 * Right click to shoot a long range sniper esc ice shot
 * This shot can freeze water and enemies alike
 * Enemies hit will take 2 seconds of the Freeze Status effect (_same as being in powdered snow_)
 * Has a special interaction when right clicking the corresponding Sacred Flame
+* Found in Igloos, Ancient Cities, and rarely from Dungeons
 
 ## Tornado Rod
 * Right click whilst on the ground to shoot upwards about 8 blocks, this gives you a small amount of slow fall at the peak!
 * Right click whilst in the air to safely descend downwards
 * Shift Right Click on the ground to blast a gust of air infront of you
 * Has a special interaction when right clicking the corresponding Sacred Flame
+* Found in Dungeons and Mineshafts
 
 ## Sand Rod
 * Shoots a line of sand of about 7 blocks infront of you!
 * Very great at digging up sand type blocks
+* Found in Desert Temples
 
 # Held Items
 _These items all have a function when held in your hand or offhand_
@@ -177,6 +195,7 @@ _These items all have a function when held in your hand or offhand_
 * This handy feather allows you to a block higher when held!
 * Right click in the air to use a small double jump, this jump is only about a half block
 * Hold whilst wearing the Pegasus Boots to jump even higher than before
+* Very rare drop from Chickens or found in Villager chests
 
 ## Roc's Feather Level 2
 * An upgraded version of the Roc's Feather that gives you a floaty jump whilst being held
@@ -194,9 +213,11 @@ _These items all have a function when held in your hand or offhand_
 
 ## Red Ring
 * A ring that when held halves any physical damage you take
+* Can be found in Mineshafts
 
 ## Blue Ring
 * A ring that when held halves any magical damage you take
+
 
 ## Purple Ring
 * A ring that when held halves all damage you take
