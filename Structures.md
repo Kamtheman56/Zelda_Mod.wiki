@@ -33,7 +33,7 @@ The pedestal is unbreakable and immovable until you unlock it. To unlock the ped
 These large structures are quite rare and each contain a Sacred Flame used for powering up the Master Sword. While they are not mainly a source of loot they can contain some loot inside of them.
 
 ## Courage Temple
-This decayed Temple is designed to be the easiest structure to conquer of the three dungeons. It's able to spawn in any Forest biome. It is a large church like structure with blue windows and the elements have taken to it. With large chunks taken out, a decayed roof, and a large tree growing through it, this Temple has seen better days. 
+This decayed Temple is designed to be the easiest structure to conquer of the three dungeons. It's able to spawn in any Forest biome. It is a large church like structure made of Stone Brick variantions, CobbleStone, Cobwebs, and has blue windows. However the elements have taken to it, with large chunks taken out, a decayed roof, and a large tree growing through it, this temple has seen better days. 
 
 Outside the temple there is a chance for a campfire to spawn, this campfire is designed to make it easier to spot from far distance. Stamina Fruits have a chance to generate on the outside of the temple as well as in the campfire field. There is also a small tower of Chiseled Stone bricks that have a 10% chance of generating with a chest underneath. This chest pulls from the Villager Loot Table.
 
