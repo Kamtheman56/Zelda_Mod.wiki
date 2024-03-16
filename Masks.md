@@ -130,6 +130,6 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * This mask allows you to communicate with dogs by right clicking them
 * Reveals all invisible entities whilst wearing
 * Some say you're extra lucky while wearing this mask...
-*_Grants Luck 2_
+* _Grants Luck 2_
 
 
