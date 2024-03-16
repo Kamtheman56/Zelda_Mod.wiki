@@ -59,16 +59,19 @@ _Pearls proving your Courage, Wisdom, and Power_
 * An orb proving your Courage, it is needed for unlocking the Master Sword Pedestal
 * Can be used to create a Courage Block, this can be used for beacons!
 * Can be used to upgrade the Kokiri Tunic into the Champion's Tunic
+* Can be found in Jungle Temples or very rarely from Desert Temples
 
 ## Nayru's Pearl
 * An orb proving your Wisdom, it is needed for unlocking the Master Sword Pedestal
 * Can be used to create a Wisdom Block, this can be used for beacons!
 * Can be used to upgrade the Zora Tunic into the Water Dragon's Scale
+* Can be found when defeating Elder Guardians or very rarely from Shipwrecks
 
 ## Din's Pearl
 * An orb proving your Power, it is needed for unlocking the Master Sword Pedestal
 * Can be used to create a Power Block, this can be used for beacons!
 * Can be used to upgrade the Goron Tunic into the Fire Shield Earrings
+* Can be found in Strongholds or rarely from Dungeons
 
 # Potions
 `Special drinks that can grant unique abilities`
