@@ -1,7 +1,7 @@
 _This page contains info on the many masks included in the mod. The masks must be found somewhere in the world or obtained via a special method! They cannot be crafted._
 
 # Transformation Masks
-  These masks are the most complicated within the mod and have a wider range of abilities than the average mask.
+  _These masks are the most complicated within the mod and have a wider range of abilities than the average mask._
 
 ## Deku Mask
 * Become a platforming champ with high jumps, water running, and unique moves
@@ -43,6 +43,7 @@ _This page contains info on the many masks included in the mod. The masks must b
 * Become even more powerful while wielding the Fierce Deity Sword
 
 # Masks
+_This is where the rest of the masks lie. They are not as complex as the transformation masks, but they do all grant some unique feature or use while worn! There are no duds here._
 
 ## All Night Mask
 * A nocturnal mask that only grants you power at night
@@ -96,5 +97,39 @@ _This page contains info on the many masks included in the mod. The masks must b
 * Deal immense knock back when attacking with your fists
 * Gain an additional 3 blocks of reach while using your fist
 * _Eventually the Mask will change your size, but for the moment it does not_
+
+## Gibdo Mask
+* Become a friend to the Husks that wander the deserts
+* Husks will no longer attack you whilst wearing this
+* Become immune to the Hunger status, might be useful for eating rotten flesh!
+
+## Kamaro's Mask
+* Crouch while wearing to play a little tune!
+
+## Kafei Mask
+* Everyone loves Kafei!
+* Since he's so popular Villagers give a small discount while wearing this
+
+## Keaton Mask
+* Become friendly with foxes while wearing this. They will no longer try to sprint away from you
+
+## Postman's Hat
+* An unusual mask in the fact that it's actually a hat!
+* Everyone loves the postman so Villagers will give a hearty discount while wearing this hat
+
+## Romani's Mask
+* This mask allows you to right click cows to talk with them
+* You're able to make Bottles of Milk if you right click a cow with an empty bottle while wearing this
+* Try making a bottle of milk during a thunderstorm, something interesting might occur...
+
+## Stone Mask
+* Become as plain as stone
+* Gain invisibility whilst wearing this mask
+
+## Mask of Truth
+* This mask allows you to communicate with dogs by right clicking them
+* Reveals all invisible entities whilst wearing
+* Some say you're extra lucky while wearing this mask...
+*_Grants Luck 2_
 
 
