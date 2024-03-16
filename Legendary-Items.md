@@ -265,10 +265,12 @@ _These items are all about directly helping you in combat_
 ## True Master Sword
 * The true form of the Master Sword! It's power shines and is completely unbreakable
 * This can only be obtained via going on an epic quest! See the spoilers section for details
+* Sword beams deal 4 hearts of damage instead of 2
 
 ## Fierce Deity Sword
 * The ultimate weapon! It's able to slash much faster than the average sword and is able to spam sword beams
 * Can be obtained via having the True Master Sword and upgrading it with Fierce Deity Shards
+* Sword beams cost hunger to cast, while empty on hunger you are unable to shoot them
 
 ## Deku Shield
 * A relatively weak shield that can be found in Villages
