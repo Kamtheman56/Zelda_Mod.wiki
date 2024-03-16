@@ -169,3 +169,18 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Can be sold by Fletcher Villagers as a level 5 trade 
 * _This mask is not required to craft the Fierce Deity Mask_
 
+
+# Boss Masks
+These masks are necessary for creating the Fierce Deity Mask. The masks themselves have no effect and are unable to be worn, think of them more like trophies. All of these recipes are shapeless and must be made in a Crafting Table.
+
+## Odolwa's Mask
+ To create this mask you must combine the Postman's Hat, All Night Mask, Blast Mask, Stone Mask, and Great Fairy Mask. 
+
+## Goht's Mask
+ To create this mask you must combine the Keaton Mask, Bremen Mask, Bunny Hood, Don Gero's Mask, and the Mask of Scents. 
+
+## Gyorg's Mask
+ To create this mask you must combine Romani's Mask, Troupe Leader's Mask, Kafei's Mask, Couple's Mask, and the Mask of Truth.
+
+## Twinmold Mask
+ To create this mask you must combine Kamaro's Mask, Gibdo Mask, Garo's Mask, Captain's Mask, and the Giant's Mask.
