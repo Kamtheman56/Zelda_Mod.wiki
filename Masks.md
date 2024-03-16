@@ -44,7 +44,21 @@ _This page contains info on the many masks included in the mod. The masks must b
 
 # Masks
 
+## All Night Mask
+* 
 
+## Bunny Hood
+* The power of nature springs forth!
+* Gain Speed 2 whilst wearing it
+* Gain Haste 1
+* The ability to auto step up 1 block
 
+## Blast Mask
+* Crouch to create an explosion centered around you
+* The explosion deals a fixed amount of damage to the player being 5 hearts
+* If you use a shield whilst exploding you can negate all damage to yourself!
+* This mask has a cool down after detonating 
+
+## 
 
 
