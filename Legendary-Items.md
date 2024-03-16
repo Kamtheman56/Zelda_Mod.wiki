@@ -255,6 +255,7 @@ _These items are all about directly helping you in combat_
 * The legendary sword that while at full health and Shift Right Clicking is able to shoot out a sword beam
 * Able to easily clear out Sculk and Sculk related blocks
 * This sword cannot be enchanted through normal means
+* All variants of the Master Sword are immune to being burned
 
 ## Tempered Master Sword
 * Can only be obtained via upgrading the Master Sword, Master Ore, and a Master Upgrade Template with a Smithing Table
