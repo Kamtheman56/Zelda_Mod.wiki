@@ -45,7 +45,9 @@ _This page contains info on the many masks included in the mod. The masks must b
 # Masks
 
 ## All Night Mask
-* 
+* A nocturnal mask that only grants you power at night
+* Gain Night Vision whilst wearing it at night
+* You are unable to sleep, I wouldn't try it...
 
 ## Bunny Hood
 * The power of nature springs forth!
@@ -59,6 +61,40 @@ _This page contains info on the many masks included in the mod. The masks must b
 * If you use a shield whilst exploding you can negate all damage to yourself!
 * This mask has a cool down after detonating 
 
-## 
+## Bremen Mask
+* Become a natural born leader!
+* Whilst wearing it all animals will begin to follow you
+* Note this mask has no effect whilst in creative mode, you'll need to be in survival or adventure mode
+* All mods in the "animal" category including modded mobs will follow you
+
+## Captain's Mask
+* Become a leader of the undead archers
+* Skeletons will respect you with this mask on!
+* They won't be hostile towards you, but they aren't exactly an ally either
+
+## Couple's Mask
+* A mask containing the ultimate power of love
+* Right click another mob to transfer your health to them
+* Transfer 2 hearts between you and whatever mob you click
+
+## Don Gero's Mask
+* Become leader of the frogs
+* Gain the ability to right click frogs to hear what they have to say
+
+## Great Fairy Mask
+* For every heart you heal, you gain an additional two hearts
+* You are unable to heal extra whilst under the effects of Regeneration
+* Become a friend to Allays! They'll begin to follow you if you get close to them
+
+## Garo's Mask
+* A shady mask that attracts unwanted attention
+* This mask will summon pillagers if worn in a Badlands biome
+
+## Giant's Mask
+* A mask wielding the might of a giant
+* Deal 5 damage with your fist 
+* Deal immense knock back when attacking with your fists
+* Gain an additional 3 blocks of reach while using your fist
+* _Eventually the Mask will change your size, but for the moment it does not_
 
 
