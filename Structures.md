@@ -42,4 +42,17 @@ Inside the temple there are three floors. The ground floor is only designed as a
 _The underground section of this structure is likely to change with future updates._
 
 ## Wisdom Temple
-This ziggurat inspired
+This ziggurat inspired structure is the middle structure and designed to be more of a maze. It's able to spawn in Mangrove Swamps. It takes the appearance of a large Mud Brick and Sandstone structure with a set of stairs ascending to the top on opposing sides. At the very top of this structure there lies an opening with what looks like a Sandstone well. This structure is the largest vertical structure in the mod. **This structure will require a form of water breathing or a lot of patience.**
+
+This structure has many floors inside of it and is designed as a deep underwater labyrinth. Upon entering you'll notice a well like structure within the base floor. This contains a vast amount of water and is used to access the deeper parts of the dungeon. As you descend downward you'll enter what appears to be a hub-like area that has 4 exits. If you try to dig down the area will be made completely of secret stone and contain a small hidden room with a chest. This chest can contain the Zora Tunic, Silver scale, Water Breathing Potions, and quite a few valuable materials. As you descend downward in a clockwise fashion, the passages will get smaller. Eventually after reaching the bottom there will be an opening containing the Sacred Flame of Wisdom.
+
+## Power Temple
+The final temple in the mod. This large castle like structure is only found within the Nether dimension and is unable to be found in the over world. It is made of Blackstone, Deep slate, Magma Blocks, and lots of lava.
+
+The entrance to the temple contains a small platforming challenge as the bricks are decayed and there are many hazardous pitfalls. The walls also are spewing lava and can make it difficult to move around carefully. If you happen to have a hookshot there are multiple targets in the dungeon that can make it easier to navigate around. Without it, it's recommended to have some sort of blocks to build with.
+
+As you continue further in the path will diverge into two different directions. You can take the left path which will lead you to a large open room full of lava. This room contains multiple pillars and is more of a vertical platforming area. There are roughly 2 chests that contain loot similar to Piglin Bastions as well as a Blaze spawner. If you look up on this left path you will notice an overhang as well as a hookshot target. Continuing this route will lead you to the Sacred Flame of Power.
+
+If you continue straight at the crossroads instead you will enter a large combat arena full of multiple chests and Blaze spawners. This room can be dangerous if you aren't prepared with Fire Resistance or healing potions. The chests in here all use variations of the Bastion loot able and uniquely are able to have the Pendant of Power spawn as well. This is a good opportunity to find the Fire Rod, Hammers, various potions, and tools.
+
+Within the walls of most of this structure are large pockets of lava that are designed to keep players from digging through. You may still be able to cheese it with a lot of patience or fire resistance.
