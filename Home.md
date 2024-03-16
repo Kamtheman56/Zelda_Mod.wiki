@@ -5,5 +5,5 @@ Legendary Armory is a mod best spent adventuring and experiencing the mod as spo
 This wiki does contain spoilers and is subject to change as the mod progresses. 
 
 
-
+![](https://media.forgecdn.net/attachments/806/906/2024-02-12_09.png)
 
