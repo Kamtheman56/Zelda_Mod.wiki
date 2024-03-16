@@ -11,6 +11,7 @@ _This page contains info on the many masks included in the mod. The masks must b
 * Perform a crouch jump whilst on top of a Deku Flower for an extra high jump. The golden variant gives you a much higher boost upward
 * Vulnerable to fire, lava, and drowning damage
 * Your lightweight frame allows you to stand on Drip Leaves
+* Can be found rarely in Jungle Temples
 
 ## Goron Mask
 * Become a hardy speed demon with the ability to build up momentum
@@ -42,6 +43,15 @@ _This page contains info on the many masks included in the mod. The masks must b
 * Receive an extra 2 blocks of attack reach
 * Become even more powerful while wielding the Fierce Deity Sword
 
+# **Majora's Mask**
+* The ultimate mask containing otherworldly powers...
+* Grants the ability to fly much faster than Creative mode whilst wearing
+* If the mask is taken off during flight you will teleport down to the ground safely
+* Right click mobs for unique interactions. Specifically the Pig, Creeper, and Villagers all have a unique interaction
+* Vulnerable to magic damage whilst wearing
+* This mask has a 1% chance to spawn in Ancient Cities 
+* _The method for obtaining this is currently WIP and will be changed in the future_
+
 # Masks
 _This is where the rest of the masks lie. They are not as complex as the transformation masks, but they do all grant some unique feature or use while worn! There are no duds here._
 
@@ -55,12 +65,15 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Gain Speed 2 whilst wearing it
 * Gain Haste 1
 * The ability to auto step up 1 block
+* Rabbits have a 1% chance to drop this when slain
+* _Can be obtained via a secret method. Check spoilers for more info_
 
 ## Blast Mask
 * Crouch to create an explosion centered around you
 * The explosion deals a fixed amount of damage to the player being 5 hearts
 * If you use a shield whilst exploding you can negate all damage to yourself!
 * This mask has a cool down after detonating 
+* Can be found rarely in Mineshafts
 
 ## Bremen Mask
 * Become a natural born leader!
@@ -86,22 +99,26 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * For every heart you heal, you gain an additional two hearts
 * You are unable to heal extra whilst under the effects of Regeneration
 * Become a friend to Allays! They'll begin to follow you if you get close to them
+* _Can be obtained via a secret method. Check spoilers for more info_
 
 ## Garo's Mask
 * A shady mask that attracts unwanted attention
 * This mask will summon pillagers if worn in a Badlands biome
+* Can be found rarely in Mansions or Pillager outposts
 
 ## Giant's Mask
 * A mask wielding the might of a giant
 * Deal 5 damage with your fist 
 * Deal immense knock back when attacking with your fists
 * Gain an additional 3 blocks of reach while using your fist
+* Can be found rarely in Strongholds
 * _Eventually the Mask will change your size, but for the moment it does not_
 
 ## Gibdo Mask
 * Become a friend to the Husks that wander the deserts
 * Husks will no longer attack you whilst wearing this
 * Become immune to the Hunger status, might be useful for eating rotten flesh!
+* _Can be obtained via a secret method. Check spoilers for more info_
 
 ## Kamaro's Mask
 * Crouch while wearing to play a little tune!
@@ -125,11 +142,30 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 ## Stone Mask
 * Become as plain as stone
 * Gain invisibility whilst wearing this mask
+* Can be found rarely in Mineshafts
+
+## Troupe Leader's Mask
+* Crouch while wearing to cry your heart out
+* Everyone needs a good cry every once in a while
 
 ## Mask of Truth
 * This mask allows you to communicate with dogs by right clicking them
 * Reveals all invisible entities whilst wearing
 * Some say you're extra lucky while wearing this mask...
-* _Grants Luck 2_
+* _Check spoilers for more info_
 
+## Mask of Scents
+* This mask allows you crawl around on Dirt, Course Dirt, Mycelium, and Podzol whilst it is not raining
+* During a rainstorm if you're standing on the blocks listed above there is a chance you can dig up a super mushroom type item
+* These items include the Super Mushroom, 1-UP Mushroom, and the Mini Mushroom
+* For each item you dig up some durability of the mask is lost
+* Can be obtained rarely from trading with Piglins
+
+## Hawkeye Mask
+* A combat oriented mask that works best with bows
+* When using a bow with the mask equipped your vision will be enhanced and zoom in whilst aiming
+* When combined with the Hero's Bow your arrows will fly perfectly straight with no randomness
+* Should work with modded bows as long as they extend the BowItem class
+* Can be sold by Fletcher Villagers as a level 5 trade 
+* _This mask is not required to craft the Fierce Deity Mask_
 
