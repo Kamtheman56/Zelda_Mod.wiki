@@ -1,4 +1,4 @@
-_This page contains info on the many masks included in the mod. The masks must be found somewhere in the world or obtained via a special method! They cannot be crafted._
+_This page contains info on the many masks included in the mod. The masks must be found somewhere in the world or obtained via a special method! Most of them cannot be crafted._
 
 # Transformation Masks
   _These masks are the most complicated within the mod and have a wider range of abilities than the average mask._
