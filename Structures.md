@@ -2,7 +2,7 @@ Structures are an important aspect of Minecraft as well as Legendary Armory. In 
 
 
 # Starting Structures
-These basic structures function as a way to get started in the mod. Designed to be easy to find, they can also work as primitive starting bases.
+_These basic structures function as a way to get started in the mod. Designed to be easy to find, they can also work as primitive starting bases._
 
 ## Abandoned House
 This house is actually a reference to the older mod called Zelda Sword Skills. This house can spawn in any biome that is marked as a Tiaga biome. So ideally it should work with modded biomes as well. It is a simple spruce house that can contain a fireplace out front as well as a few chests. The house consists of three floors with a base floor, attic, and a hidden basement.
@@ -30,7 +30,7 @@ This is a small pedestal with a few Nightshade flowers surrounding it. The pedes
 The pedestal is unbreakable and immovable until you unlock it. To unlock the pedestal you must insert the three Goddess pearls, upon inserting the final one the pedestal will light up and the Master Sword will be freed. After this you are free to move it as you wish and insert any sword you deem worthy.
 
 # Dungeons
-These large structures are quite rare and each contain a Sacred Flame used for powering up the Master Sword. While they are not mainly a source of loot they can contain some loot inside of them.
+_These large structures are quite rare and each contain a Sacred Flame used for powering up the Master Sword. While they are not mainly a source of loot they can contain some loot inside of them._
 
 ## Courage Temple
 This decayed Temple is designed to be the easiest structure to conquer of the three dungeons. It's able to spawn in any Forest biome. It is a large church like structure made of Stone Brick variantions, CobbleStone, Cobwebs, and has blue windows. However the elements have taken to it, with large chunks taken out, a decayed roof, and a large tree growing through it, this temple has seen better days. 
