@@ -11,7 +11,7 @@ The second Pearl is Nayru's Pearl. This Pearl has a 55% chance to drop from Elde
 
 Finally you must locate Din's Pearl. It can be found with a 65% chance in Stronghold crossing chests as well as a .08% chance from Dungeons. This Pearl can be the hardest to locate due to the rare nature of Strongholds.
 
-After this the Master Sword can only spawn in any biome marked as a Jungle. While it is resting in the locked pedestal it is unable to be mined, interacted with, or moved to any capacity. In order to unlock the pedestal you must right click the pedestal with three Goddess Pearls. Being Farore's Pearl, Nayru's Pearl, and Din's Pearl. After doing so the pedestal will unlock and will begin to glow in it's center. This will give you the Master Sword and the ability to move the pedestal as you please! The Master Sword is not unbreakable however and has a 1800 durability.
+After this the Master Sword can only spawn in any biome marked as a Jungle. While it is resting in the locked pedestal it is unable to be mined, interacted with, or moved to any capacity. In order to unlock the pedestal you must right click the pedestal with three Goddess Pearls. Being Farore's Pearl, Nayru's Pearl, and Din's Pearl. After doing so the pedestal will unlock and will begin to glow in it's center. This will give you the Master Sword and the ability to move the pedestal as you please! The Master Sword is not unbreakable however and has a 1800 durability. At full health the Master Sword is able to shoot a sword beam by crouch + right clicking. This sword beam deals 2 damage.
 
 # Upgrading the Master Sword
 The Master Sword is able to be upgraded a total of 3 separate times.
@@ -31,7 +31,12 @@ After this locate a Wisdom Temple found in Mangrove Swamp biomes. Once you have 
 
 Next you'll want to locate a Power Temple found exclusively in the Nether. Once you have platformed your way to the top of this temple, you'll find the Power Flame. Right click this flame to receive Smite 3 the final enchantment.
 
-Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams.
+Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams. The improved sword beams deal 4 damage.
+
+# Fierce Deity Sword
+The Fierce Deity Sword is the ultimate sword within the mod and is incredibly hard to obtain. After obtaining the True Master Sword you must obtain 8 Fierce Deity Shards. The best way to obtain these are Ancient Cities with a 10% chance within each chest. Outside of this you can look in Pillager Mansions or End Ships all with a 1% chance of locating them.
+
+This sword is crafted with the True Master Sword in the middle surrounded by 8 Fierce Deity Shards in a Crafting Table. This sword has double the attack speed of an average sword and is able to spam sword beams at the cost of hunger. This sword is unbreakable.
 
 # Obtaining special Masks
 
