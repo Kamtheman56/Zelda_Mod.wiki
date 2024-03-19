@@ -4,7 +4,6 @@ This page contains spoilers about the inner workings of the mod and is designed 
 
 
 # How to obtain the Master Sword
-
 To unlock the Master Sword you must first obtain the three Goddess Pearls. The first Pearl you should located is Farore's Pearl. This Pearl 
 can be found with a 55% chance to spawn in Jungle Temples or a .08% chance to spawn in Desert Temples. 
 
@@ -33,3 +32,26 @@ After this locate a Wisdom Temple found in Mangrove Swamp biomes. Once you have 
 Next you'll want to locate a Power Temple found exclusively in the Nether. Once you have platformed your way to the top of this temple, you'll find the Power Flame. Right click this flame to receive Smite 3 the final enchantment.
 
 Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams.
+
+# Obtaining special Masks
+
+## Romani Mask
+The easiest mask to obtain via non-exploring means. This mask is obtained by feeding a cow a golden apple, note it must be the non-enchanted variant. Once you have done so the cow will drop Romani's Mask as a way of solidifying your friendship.
+
+## Bunny Hood
+A bit more complicated than the Romani Mask. This mask must be obtained by using a Splash Potion of Speed on a rabbit and giving it speed of any kind. After this you must feed the rabbit a golden carrot, causing the rabbit to transform into the Bunny Hood. 
+
+## Great Fairy Mask
+This mask is obtained similarly to the Romani Mask. Simply crouch + right click an Allay with a golden apple and it will be transformed into the Great Fairy Mask! It would be wise to breed the Allay first before transforming one.
+
+## Gibdo Mask
+The final Mask with a special obtaining method. This mask is obtained very similarly to curing a Zombie Villager. By splashing a Husk with a Potion of Weakness and right clicking it with a Golden Apple, the Husk will transform into the Gibdo Mask.
+
+# Majora's Mask
+This mask is a bit unique in terms of function as there aren't any descriptions for it in game. This mask allows you to fly with a speed much faster than Creative Mode's flight. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
+
+* Pig: Right clicking a pig will play a spooky sound and transform it into a Pork Block. This block can be right clicked to play an oink!
+* Creeper: Right clicking a Creeper causes it to ignite and be sent skyward. It will shortly explode in the air if done in an open enough area. Be careful to not do this indoors.
+* Villager: Right clicking a Villager causes it to revert back into a child. It's professions are kept and remembered.
+* Any other mob: Right clicking causes them to be lit on fire. Perhaps more effects will be added in the future?
+
