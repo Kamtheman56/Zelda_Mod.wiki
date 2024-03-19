@@ -24,6 +24,12 @@ The Master Sword when combined with a Master Ore Item and Master Upgrade Templat
 The Master Sword when combined with a Refined Master Ore Item and Master Upgrade Template in a Smithing Table. This gives the sword a +1 to damage and a durability of 3600.
 
 ## The True Master Sword
-Once you have obtained the Golden Sword you must locate the three Sacred Flames. The Courage Flame can be located within a Courage Temple found in forest biomes. Upon locating the flame, right click it with the Golden Master Sword. Doing so will give you the enchantment Sweeping Edge 1.
+Once you have obtained the Golden Sword you must locate the three Sacred Flames. These flames can be done in any order you wish, but I recommend going with the order listed below. 
 
-After this locate
+ The Courage Flame can be located within a Courage Temple found in forest biomes. Upon locating the flame, right click it with the Golden Master Sword. Doing so will give you the enchantment Sweeping Edge 1.
+
+After this locate a Wisdom Temple found in Mangrove Swamp biomes. Once you have delved into the temple and reached the bottom you'll find the Wisdom Flame. Right click this flame with the Golden Master Sword to receive Unbreaking 2. 
+
+Next you'll want to locate a Power Temple found exclusively in the Nether. Once you have platformed your way to the top of this temple, you'll find the Power Flame. Right click this flame to receive Smite 3 the final enchantment.
+
+Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams.
