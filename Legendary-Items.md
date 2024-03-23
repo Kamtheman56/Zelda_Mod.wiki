@@ -46,6 +46,7 @@ _These items all fire some sort of projectile!_
 * These magical arrows are able to light enemies on fire, blocks, and melt through ice
 * They deal 1.5 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
 * Can be found in most structures and as a rare Skeleton Drop
+* Obtainable as a rare bartering trade from Piglins
 
 ### Ice Arrows
 * These magical arrows are able to generate platforms of ice if shot into water. These platforms will not stay long and will disappear after a while
@@ -72,7 +73,7 @@ _These items all fire some sort of projectile!_
 ### Ancient Arrows
 * The _rarest_ arrow type, these are able to one shot any non-boss entity
 * They still do about 1/5 of the Wither and Enderdragon's health bar!
-* Can only be found rarely in Ancient Cities
+* Can only be found rarely in Ancient Cities with a 1% chance
 
 
 # Tools
@@ -81,12 +82,15 @@ _These items function more as useful tools for interacting with the world_
 ## Deku Leaf
 * Glide with style while holding right click in the air
 * Right click on the ground to shoot a gust of wind that can remove plants, sand, and leaves
+* The gust can also be used to put out fires, soul fires, and campfires
 * Found in Jungle Temples
 
 ## Hookshot
 * A grappling hook that can only grab onto wooden objects and Hookshot targets
 * It deals minimal damage at 2.5 hearts and is an impractical weapon but can get the job done
 * The effective range is 15 blocks
+* Can latch on to all logs, planks, wooden doors, wooden fences, wooden fence gates, wooden stairs, wooden signs, hanging signs
+ wooden trapdoors, chests, trapped chests, barrels, scaffolding, ladders, and pumpkins. 
 * Found in Jungle Temples, Mansions, Pillager Outposts, or very rarely from Buried Treasure
 
 ## Longshot
@@ -218,7 +222,6 @@ _These items all have a function when held in your hand or offhand_
 ## Blue Ring
 * A ring that when held halves any magical damage you take
 
-
 ## Purple Ring
 * A ring that when held halves all damage you take
 * This can be obtained via combining a Red and Blue ring together
@@ -226,30 +229,33 @@ _These items all have a function when held in your hand or offhand_
 # Combat
 _These items are all about directly helping you in combat_
 
-## Kokiri Sword
+## Kokiri Sword 
 * A perfect sword for a beginner 
-* Comes in OoT and MM styles, but they have no differences just visual!
+* Comes in OoT and MM styles, but the stats are equivalent but they have a small difference
+* OoT can only be upgraded via a Weapon Smith Villager as a level 2 trade
+* MM can be upgraded with a Master Upgrade Template and Iron Block in a Smithing Table
 * Can be bought from Weaponsmith Villagers
 
 ## Razor Sword
 * An upgraded Kokiri Sword
 * Has a 2.2 attack speed which is much higher than the regular swords
-* This sword only has 200 durability and when broken will revert to the Kokiri Sword
+* This sword only has 200 durability and when broken will always revert to the MM Kokiri Sword
 * This can be upgraded with an Iron Block, Kokiri Sword (MM), and a Master Upgrade Template at a Smithing Table
 * You can obtain this also from Weaponsmith Villagers as a level 2 trade, by trading the Kokiri Sword with some emeralds
 
 ## Gilded Sword
 * An upgraded Razor Sword that deals more damage and has an impressive 1,000 durability
 * This can only be obtained by upgrading with a Razor Sword, Golden Dust, and a Master Upgrade Template at a Smithing Table
-* This sword is very enchantable
+* This sword is very enchantable having the same enchantibility as a Golden Sword
 
 ## Biggoron Knife
 * A super large sword that is very fragile
 * This sword deals 5 hearts and has a very long cooldown
+* Can be rarely found in Bastion Treasure Rooms
 
 ## Biggoron Sword
 * A super large sword that is super durable!
-* This can be obtained by upgrading a Biggoron Knife, Refined Master Ore, and a Master Upgrade Template with a Smithing Table
+* This can only be obtained by upgrading a Biggoron Knife, Refined Master Ore, and a Master Upgrade Template with a Smithing Table
 
 ## Master Sword
 * The legendary sword that while at full health and Shift Right Clicking is able to shoot out a sword beam
@@ -274,16 +280,18 @@ _These items are all about directly helping you in combat_
 * Sword beams cost hunger to cast, while empty on hunger you are unable to shoot them
 
 ## Deku Shield
-* A relatively weak shield that can be found in Villages
+* A relatively weak shield but works in a pinch
+* Can be found in Plains Village chests, Jungle Temples, and Mineshafts
 
 ## Hylian Shield
 * A powerful shield that has a lot of durability
-* It can be found rarely in strongholds or dungeons
+* It can be found rarely in Strongholds, Dungeons, Mansions, and Village Armorer chests
 * You are able to craft this shield with Master Ore, A Shield, and a Master Upgrade Template
 
 ## Mirror Shield
 * A magical shield that is able to reflect projectiles!
 * It however takes extra damage from any physical attacks you may block
+* It can be found rarely in Desert Pyramids or End Cities
 * You are able to craft this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template
 
 
