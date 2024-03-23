@@ -1,6 +1,29 @@
 Structures are an important aspect of Minecraft as well as Legendary Armory. In Legendary Armory structures can function as a way to get started out, obtain the Master Sword, or even a few dungeons. On this page there are spoilers, so if you're wanting to avoid being spoiled you have been warned!
 
 
+# Natural Generation
+These world gen features are able to spawn within the world. They can be a bit hard to find, but generally have useful effects.
+
+## Bomb Flowers
+These explosive flowers generate naturally within caves in the world. When struck by an arrow or any projectile they will automatically detonate so be careful whilst exploring. When harvested they have a 30% chance to drop Bomb Flowers and a 60% chance to drop Bomb Flower seeds. They can spawn anywhere from 0 -> -45 in the following biomes...
+ Swamp, Mangrove Swamps, Savanna, Savanna Plataeu, Windswept Savanna, Jungle, Sparse Jungle, Cherry Grove, Meadow, Dark Forest, Plains, Stony Peaks, Jagged Peaks, Stony Shore, Snowy Slopes, Snowy Plains, and Snowy Beach. 
+
+## Heart Flowers
+Taking on the appearance of a red heart shaped flower, these love filled flowers heal any entity that walks into them a singular heart. Doing so consumes the plant in the process unfortunately. If you crouch while walking through them you can leave the undisturbed for someone else to claim later.
+These flowers are only able to spawn rarely in Meadow, Flower Forest, and Windswept Forest biomes.
+
+## Primo Heart Flowers
+These premium yellow heart shaped flowers are love filled and grant any entity that walks into them Absorption 2. Just like before this consumes the plant and you are able to crouch to leave them undisturbed. These can only spawn very rarely in Sunflower Fields biomes.
+
+## Stamina Fruit
+A rare green fruit that takes on the appearance of a glowing green ground cabbage. When walking through these they restore about half a hunger bar and consume the plant. If crouching while passing through you'll leave these plants intact. These rare plants can only spawn in Lush Cave biomes. 
+
+## Deku Flowers
+These large flat flowers have a hole in the center with a few multicolored pink, gold, or even blue leaves. These plants on their own aren't able to do much, but when combined with the Deku Mask allow the player to leap great heights. The pink and gold variants can spawn somewhat sparsely in Swamp biomes. The blue variant is made via crafting only and allows anyone to gain a jump boost whilst standing on it.
+
+## Master Ore
+Master Ore is a reddish pink ore that generates naturally within the overworld. Requiring an Iron Tool tier or higher, this ore drops a singular Master Shard when mined. It can generate anywhere from -30 -> -55 in any overworld biome. 
+
 # Starting Structures
 _These basic structures function as a way to get started in the mod. Designed to be easy to find, they can also work as primitive starting bases._
 
