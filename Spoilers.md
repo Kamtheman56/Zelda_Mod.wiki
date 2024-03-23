@@ -49,11 +49,14 @@ A bit more complicated than the Romani Mask. This mask must be obtained by using
 ## Great Fairy Mask
 This mask is obtained similarly to the Romani Mask. Simply crouch + right click an Allay with a golden apple and it will be transformed into the Great Fairy Mask! It would be wise to breed the Allay first before transforming one.
 
+## Captain's Mask
+Simply right click a Wither Skeleton with a Wither Skeleton Skull to obtain this Mask. This challenge is a bit more difficult than the others, so you'd be wise to be wearing armor!
+
 ## Gibdo Mask
 The final Mask with a special obtaining method. This mask is obtained very similarly to curing a Zombie Villager. By splashing a Husk with a Potion of Weakness and right clicking it with a Golden Apple, the Husk will transform into the Gibdo Mask.
 
 # Majora's Mask
-This mask is a bit unique in terms of function as there aren't any descriptions for it in game. This mask allows you to fly with a speed much faster than Creative Mode's flight. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
+This mask is a bit unique in terms of function as there aren't any descriptions for it in game. This mask allows you to fly with a speed much faster than Creative Mode's flight. Wearing this Mask makes you take double damage to any magic based damage. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
 
 * Pig: Right clicking a pig will play a spooky sound and transform it into a Pork Block. This block can be right clicked to play an oink!
 * Creeper: Right clicking a Creeper causes it to ignite and be sent skyward. It will shortly explode in the air if done in an open enough area. Be careful to not do this indoors.
