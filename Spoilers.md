@@ -33,8 +33,14 @@ Next you'll want to locate a Power Temple found exclusively in the Nether. Once 
 
 Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams. The improved sword beams deal 4 damage.
 
+# Creating the Reforged Sword
+This is an arduous task that can be used to create an even more powerful sword than the True Master Sword. However this process requires a lot of materials and there's no reverting it once you start!
+To begin you must first break the Master Sword. This can be done by depleting it's durability in any way. The easiest way to do so is to clear out Sculk related blocks to quickly drain it's durability. Doing so will give you the Damaged Master Sword a bit of a decayed blade with weak attack power, it is from this point onward unable to fire sword beams until the final upgrade. After this you must break the Damaged Master Sword in a similar method to above, doing so will give you the Master Dagger.
+
+From this point onwards we will be combining the Master Dagger variants with multiple materials until the final upgrade.
+
 # Fierce Deity Sword
-The Fierce Deity Sword is the ultimate sword within the mod and is incredibly hard to obtain. After obtaining the True Master Sword you must obtain 8 Fierce Deity Shards. The best way to obtain these are Ancient Cities with a 10% chance within each chest. Outside of this you can look in Pillager Mansions or End Ships all with a 1% chance of locating them.
+The Fierce Deity Sword is the ultimate sword within the mod and is incredibly hard to obtain. After obtaining the True Master Sword you must obtain 8 Fierce Deity Shards. The best way to obtain these are Ancient Cities with a 3% chance within each chest. Outside of this you can look in Pillager Mansions or End Ships all with a 1% chance of locating them.
 
 This sword is crafted with the True Master Sword in the middle surrounded by 8 Fierce Deity Shards in a Crafting Table. This sword has double the attack speed of an average sword and is able to spam sword beams at the cost of hunger. This sword is unbreakable.
 
@@ -59,7 +65,7 @@ The final mask with a special obtaining method. This mask is obtained very simil
 This mask grants the hidden effect of Luck 2 whilst worn. Happy hunting!
 
 # Majora's Mask
-This mask is a bit unique in terms of function as there aren't any descriptions for it in game. This mask allows you to fly with a speed much faster than Creative Mode's flight. Wearing this Mask makes you take double damage to any magic based damage. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
+This mask is a bit unique in terms of function as there aren't any descriptions for it in game. This mask allows you to fly with a speed much faster than Creative Mode's flight. When taking this mask off mid flight it will briefly give you blindness and send you safely to the nearest spot on the ground. Wearing this Mask makes you take double damage to any magic based damage. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
 
 * Pig: Right clicking a pig will play a spooky sound and transform it into a Pork Block. This block can be right clicked to play an oink!
 * Creeper: Right clicking a Creeper causes it to ignite and be sent skyward. It will shortly explode in the air if done in an open enough area. Be careful to not do this indoors.
