@@ -103,7 +103,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 
 ## Garo's Mask
 * A shady mask that attracts unwanted attention
-* This mask will summon pillagers if worn in a Badlands biome
+* This mask will summon pillagers if worn in a Badlands biome at night
 * Can be found rarely in Mansions or Pillager outposts
 
 ## Giant's Mask
