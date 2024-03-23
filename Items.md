@@ -25,17 +25,17 @@ Wonderous and rare treasures that can be found throughout the world
 * Can only be crafted with three Master Shards, Master Ore, three Netherite Scraps, and a Netherite Ingot
 
 ## Gold Dust
-* A refined gilded dust that can only be found via archaeology
+* A refined gilded dust that can only be found via archaeology as rare loot from Trail Ruins
 * This can be used to upgrade the Razor Sword into the Gilded Sword
 
 ## Chain Extender
 * Can be used to upgrade the Hookshot into the Longshot 
 * Can be used to upgrade the Clawshot into the Goddess Clawshot
-* Can be found via fishing or rarely from slaying Pillagers
+* Can be found via fishing as a treasure or rarely from slaying Pillagers
 
 ## Claw Upgrade
 * Can be used to upgrade the Hookshot into the Clawshot
-* Can be found via fishing, archaeology, or rarely from slaying Pillagers
+* Can be found via fishing as a treasure, archaeology, or rarely from slaying Pillagers
 
 ## Deity Shard
 * A fragment of the Fierce Deity Sword it can only be found in Ancient Cities with a 1% chance
@@ -44,11 +44,11 @@ Wonderous and rare treasures that can be found throughout the world
 ## Bomb Flower Seeds
 * A odd seed that can be planted to grow Bomb Flowers
 * These work just like any crop and must be planted near water to grow
-* Can be found from breaking Wild Bomb Flowers or rarely from fishing
+* Can be found from breaking Wild Bomb Flowers or rarely from fishing as junk
 
 ## Master Upgrade Templates
 * The only way to upgrade items in the mod! 
-* Can be found rarely from fishing or from archaeology
+* Can be found rarely from fishing or from archaeology in Trail Ruins
 * Can be duplicated with one Cobblestone and seven Master Shards in a Crafting Table
 
 
