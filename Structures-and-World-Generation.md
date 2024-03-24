@@ -22,6 +22,10 @@ A rare green fruit that takes on the appearance of a glowing green ground cabbag
 These large flat flowers have a hole in the center with a few multicolored pink, gold, or even blue leaves. These plants on their own aren't able to do much, but when combined with the Deku Mask allow the player to leap great heights. The pink and gold variants can spawn somewhat sparsely in Swamp biomes. The blue variant is made via crafting only and allows anyone to gain a jump boost whilst standing on it.
 
 ## Master Ore
+
+![Master Ore](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/de255ba7-f790-480e-960e-943dbf6bba53)
+
+
 Master Ore is a reddish pink ore that generates naturally within the overworld. Requiring an Iron Tool tier or higher, this ore drops a singular Master Shard when mined. It can generate anywhere from -30 -> -55 in any overworld biome. 
 
 # Starting Structures
@@ -29,6 +33,10 @@ _These basic structures function as a way to get started in the mod. Designed to
 
 ## Abandoned House
 This house is actually a reference to the older mod called Zelda Sword Skills. This house can spawn in any biome that is marked as a Tiaga biome. So ideally it should work with modded biomes as well. It is a simple spruce house that can contain a fireplace out front as well as a few chests. The house consists of three floors with a base floor, attic, and a hidden basement.
+
+![abandoned house](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/3494b713-efc9-4563-b471-96b30a23ecb7)
+
+
 
 When first entering this house you'll notice a Crafting Table, Bed, and Chest. Inside this chest there is a guaranteed set of Kokiri Armor, Kokiri Sword (OoT), and a Deku Shield. If you locate the ladder next to the door you're easily able to access the attic which contains a chest with a small amount of food in it.
 
@@ -39,6 +47,9 @@ There is a small chance for there to be a secret basement located underneath the
 ## Familiar House
 This house is a replica of Link's house from Botw and Totk. Outside you can find a tree and a campfire designed to help make it easier to spot from far distances. This house can spawn in any biome that is marked as a Plains biome. Ideally it should also work with any modded biomes as well. It is a complex sandstone house, featuring two floors, furniture inside, a few storage rooms, as well as multiple chests.
 
+![2024-02-25_14 41 40](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/5eda06d0-b24e-4848-8a3d-35658d0bc545)
+
+
 When first entering the house there are stairs located to your right. Underneath the stairs is a stockpile of chests and barrels that contain some loot. The barrels pull from the Fletcher Villager loot table and are likely to contain magical arrow types. The chest pulls from a separate loot table that is more likely to contain multiple arrow types. 
 
 As you go up the stairs you will notice a bed with a chest next to it. The chest contains a Champion's Tunic, Kokiri Pants, and matching boots. If you dig under the bed area there is a hollowed out room containing a Kokiri Sword (OoT) inside a sword pedestal.
@@ -47,6 +58,10 @@ If you head out back there is a small room likely to contain food and more arrow
 
 # The Master Sword Pedestal
 This Legendary sword can only be found in biomes marked as Jungle Biomes. Again should work for any modded biomes.
+
+
+![sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/a6179276-09bb-4375-bd6f-d39c54c274c8)
+
 
 This is a small pedestal with a few Nightshade flowers surrounding it. The pedestal is likely to contain the Master Sword, but there is a 5% chance it will spawn with the Damaged Master Sword.
 
@@ -58,6 +73,9 @@ _These large structures are quite rare and each contain a Sacred Flame used for 
 ## Courage Temple
 This decayed Temple is designed to be the easiest structure to conquer of the three dungeons. It's able to spawn in any Forest biome. It is a large church like structure made of Stone Brick variantions, CobbleStone, Cobwebs, and has blue windows. However the elements have taken to it, with large chunks taken out, a decayed roof, and a large tree growing through it, this temple has seen better days. 
 
+![2024-03-24_14 37 38](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/cfab9b86-5c95-46cf-b307-ce81ee0bff93)
+
+
 Outside the temple there is a chance for a campfire to spawn, this campfire is designed to make it easier to spot from far distance. Stamina Fruits have a chance to generate on the outside of the temple as well as in the campfire field. There is also a small tower of Chiseled Stone bricks that have a 10% chance of generating with a chest underneath. This chest pulls from the Villager Loot Table.
 
 Inside the temple there are three floors. The ground floor is only designed as a hub. On the top floor there are flower pots which can contain Primo Heart Flowers or regular Heart Flowers. If you head down the stairwell after clearing the leaves you'll be taken to a small underground maze like room. Inside this room you are able to find the Sacred Flame of Courage. 
@@ -67,10 +85,15 @@ _The underground section of this structure is likely to change with future updat
 ## Wisdom Temple
 This ziggurat inspired structure is the middle structure and designed to be more of a maze. It's able to spawn in Mangrove Swamps. It takes the appearance of a large Mud Brick and Sandstone structure with a set of stairs ascending to the top on opposing sides. At the very top of this structure there lies an opening with what looks like a Sandstone well. This structure is the largest vertical structure in the mod. **This structure will require a form of water breathing or a lot of patience.**
 
+![2024-03-24_14 40 21](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0dc5cde2-4148-49cc-acc2-8bc9f02064cd)
+
+
 This structure has many floors inside of it and is designed as a deep underwater labyrinth. Upon entering you'll notice a well like structure within the base floor. This contains a vast amount of water and is used to access the deeper parts of the dungeon. As you descend downward you'll enter what appears to be a hub-like area that has 4 exits. If you try to dig down the area will be made completely of secret stone and contain a small hidden room with a chest. This chest can contain the Zora Tunic, Silver scale, Water Breathing Potions, and quite a few valuable materials. As you descend downward in a clockwise fashion, the passages will get smaller. Eventually after reaching the bottom there will be an opening containing the Sacred Flame of Wisdom.
 
 ## Power Temple
 The final temple in the mod. This large castle like structure is only found within the Nether dimension and is unable to be found in the over world. It is made of Blackstone, Deep slate, Magma Blocks, and lots of lava.
+
+![power temple](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/98e0d4d1-db47-4935-b7e0-f6b95d3d0ec6)
 
 The entrance to the temple contains a small platforming challenge as the bricks are decayed and there are many hazardous pitfalls. The walls also are spewing lava and can make it difficult to move around carefully. If you happen to have a hookshot there are multiple targets in the dungeon that can make it easier to navigate around. Without it, it's recommended to have some sort of blocks to build with.
 
