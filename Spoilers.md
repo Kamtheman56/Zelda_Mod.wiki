@@ -44,6 +44,7 @@ For the first upgrade you'll need 7 gold blocks and a golden sword, requiring a 
 ![gold_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/853d56f9-954b-4a68-a704-af1065709a24)
 
 The second upgrade is made in a similar pattern but instead is done with 7 diamond blocks and a diamond sword, totaling to 65 diamonds 
+
 ![diamond_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/d87c92ee-f062-4760-8383-b6bd52b170cf)
 
 The third upgrade is a bit different, requiring the Gilded Sword and 7 Master Ore
@@ -73,7 +74,7 @@ A bit more complicated than the Romani Mask. This mask must be obtained by using
 This mask is obtained similarly to the Romani Mask. Simply crouch + right click an Allay with a golden apple and it will be transformed into the Great Fairy Mask! It would be wise to breed the Allay first before transforming one.
 
 ## Captain's Mask
-Simply right click a Wither Skeleton with a Wither Skeleton Skull to obtain this mask. This challenge is a bit more difficult than the others, so you'd be wise to be wearing armor!
+Simply right click a Wither Skeleton with a Wither Skeleton Skull to obtain this mask. This challenge is a bit more difficult than the others, so you'd be wise to wear armor!
 
 ## Gibdo Mask
 The final mask with a special obtaining method. This mask is obtained very similarly to curing a Zombie Villager. By splashing a Husk with a Potion of Weakness and right clicking it with a Golden Apple, the Husk will transform into the Gibdo Mask.
