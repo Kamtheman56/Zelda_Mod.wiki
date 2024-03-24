@@ -19,8 +19,12 @@ The Master Sword is able to be upgraded a total of 3 separate times.
 ## The Tempered Sword
 The Master Sword when combined with a Master Ore Item and Master Upgrade Template in a Smithing Table. This gives the sword a +1 to damage and a durability of 2700.
 
+![Tempered Sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/21a3311c-d39e-4392-9330-8a189340e74b)
+
 ## The Golden Sword
 The Master Sword when combined with a Refined Master Ore Item and Master Upgrade Template in a Smithing Table. This gives the sword a +1 to damage and a durability of 3600.
+
+![Golden Sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4505022a-98e3-43dc-9a43-7f83cb1d59ee)
 
 ## The True Master Sword
 Once you have obtained the Golden Sword you must locate the three Sacred Flames. These flames can be done in any order you wish, but I recommend going with the order listed below. 
