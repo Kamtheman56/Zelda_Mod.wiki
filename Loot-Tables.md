@@ -133,7 +133,7 @@ All loot percentages from structures can be found here
 * Goron Hat 45%
 
 # Villages
-These are all the items that can generate naturally in Villager Chests
+These are all the items that pertain to Villages and Villagers
 
 ## Village Armorer
 * Hylian Shield 10%
@@ -155,6 +155,48 @@ These are all the items that can generate naturally in Villager Chests
 
 ## Village Plains House
 * Deku Stick 65%
+
+# Villager Trades
+This list contains the Item being sold, the price of the item, and the level required to access this trade.
+
+### Weaponsmith Villagers
+* Kokiri Sword, 4 Emeralds, Level 1
+* Razor Sword, 1 Kokiri Sword & 15 Emeralds, Level 2
+* Gilded Sword, 1 Razor Sword & 1 Gold Dust, Level 5
+
+### Fletcher Villagers
+* Slingshot, 6 Emeralds, Level 2
+* 5 Fire Arrows, 8 Emeralds, Level 3
+* 5 Bomb Arrows, 24 Emeralds, Level 3
+* 5 Ice Arrows, 8 Emeralds, Level 4
+* 5 Light Arrows, 24 Emeralds, Level 5
+
+### Armorer Villagers
+* 3 Bombs, 6 Emeralds, Level 1
+
+## Mask Trader Villager
+* Keaton Mask, 6 Emeralds, Level 1
+* Don Gero's Mask, 6 Emeralds, Level 1
+* Gerudo Mask, 6 Emeralds, Level 1
+* Spooky Mask, 6 Emeralds, Level 1
+* Skull Mask, 6 Emeralds, Level 1
+* Couples Mask, 8 Emeralds, Level 2
+* Kamaro Mask, 7 Emeralds, Level 2
+* Mask of Scents, 7 Emeralds, Level 2
+* Blast Mask, 14 Emeralds, Level 3
+* Bremen Mask, 14 Emeralds, Level 3
+* Bunny Hood, 20 Emeralds, Level 3
+* Kafei Mask, 18 Emeralds, Level 4
+* Mask of Truth, 18 Emeralds, Level 4
+* Deku Mask, 20 Emeralds, Level 4
+* Goron Mask, 22 Emeralds, Level 5
+* Zora Mask, 28 Emeralds, Level 5
+
+
+
+
+
+
 
 # Gameplay
 These are the items that can be obtained through regular gameplay mechanics
