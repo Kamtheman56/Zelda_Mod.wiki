@@ -1,5 +1,5 @@
 # Structures
-all loot percentages from structures can be found here
+All loot percentages from structures can be found here
 
 ***
 
@@ -131,3 +131,63 @@ all loot percentages from structures can be found here
 ## Bastions
 * Goron Tunic 55%
 * Goron Hat 45%
+
+# Villages
+These are all the items that can generate naturally in Villager Chests
+
+## Village Armorer
+* Hylian Shield 10%
+* Deku Shield 45%
+* Champion Tunic 45%
+* Zora Tunic 16%
+* Goron Tunic 15%
+* Heavy Boots 9%
+* Pegasus Boots 9%
+* Hover Boots 9%
+* Kokiri Boots 55%
+* Kokiri Pants 65%
+* Kokiri Tunic 75%
+* Kokiri Hat 65%
+
+## Village Fletcher
+* Roc's Feather 32%
+* Hero's Bow 12%
+
+## Village Plains House
+* Deku Stick 65%
+
+# Gameplay
+These are the items that can be obtained through regular gameplay mechanics
+
+## Fishing
+* Water Bomb 45%
+* Claw Upgrade 13%
+* Extender Upgrade 13%
+* Master Upgrade 15%
+
+## Piglin Bartering
+* Mask of Scents 9%
+
+## Archaeology
+All items via archaeology are currently unable to be controlled via percentages and are instead confined to their specific loot table. This may change in the future.
+
+### Trail Ruins Rare
+* Boomerang
+* Gold Dust
+
+### Trail Ruins Common
+* Master Upgrade Template
+* Claw Upgrade
+
+### Desert Pyramid
+* Gold Dust
+* Master Upgrade Template
+* Extender Upgrade
+
+### Desert Well
+* Master Upgrade Template
+* Bomb Flower Seeds
+
+### Cold Ocean Ruins
+* Water Bombs
+
