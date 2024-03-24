@@ -39,6 +39,23 @@ To begin you must first break the Master Sword. This can be done by depleting it
 
 From this point onwards we will be combining the Master Dagger variants with multiple materials until the final upgrade.
 
+For the first upgrade you'll need 7 gold blocks and a golden sword, requiring a total of 65 gold ingots
+
+![gold_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/853d56f9-954b-4a68-a704-af1065709a24)
+
+The second upgrade is made in a similar pattern but instead is done with 7 diamond blocks and a diamond sword, totaling to 65 diamonds 
+![diamond_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/d87c92ee-f062-4760-8383-b6bd52b170cf)
+
+The third upgrade is a bit different, requiring the Gilded Sword and 7 Master Ore
+
+![streamlined](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/1bf25300-cba5-4d44-bbb1-ef33121366cf)
+
+The final upgrade is quite expensive. Requiring 4 blocks of netherite, a netherite sword, and 3 Refined Master Ore. 
+This being the last upgrade makes it such an expensive one!
+
+![Reforged_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4b182e35-cb09-4162-9153-68369ee78c87)
+
+
 # Fierce Deity Sword
 The Fierce Deity Sword is the ultimate sword within the mod and is incredibly hard to obtain. After obtaining the True Master Sword you must obtain 8 Fierce Deity Shards. The best way to obtain these are Ancient Cities with a 3% chance within each chest. Outside of this you can look in Pillager Mansions or End Ships all with a 1% chance of locating them.
 
