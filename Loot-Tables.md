@@ -170,6 +170,7 @@ This list contains the Item being sold, the price of the item, and the level req
 * 5 Bomb Arrows, 24 Emeralds, Level 3
 * 5 Ice Arrows, 8 Emeralds, Level 4
 * 5 Light Arrows, 24 Emeralds, Level 5
+* Hawkeye, 24 Emeralds, Level 5
 
 ### Armorer Villagers
 * 3 Bombs, 6 Emeralds, Level 1
