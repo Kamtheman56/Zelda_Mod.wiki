@@ -2,6 +2,24 @@
 
 Legendary Armory is a mod best spent adventuring and experiencing the mod as spoiler free as possible. But if you find yourself stuck or need to look up something specific then you can find some useful info here!
 
+Here are some useful links, pertaining to the mod.
+
+[Loot Tables](https://github.com/Kamtheman56/Zelda_Mod/wiki/Loot-Tables): The most useful page, this has info on where to find everything in the mod. Including percentages, what structure, and any additional method that you may need to acquire an item.
+
+[Legendary Items](https://github.com/Kamtheman56/Zelda_Mod/wiki/Legendary-Items): Contains info on every adventuring item, useful for recipes too!
+
+[Masks](https://github.com/Kamtheman56/Zelda_Mod/wiki/Masks): All the masks! 
+
+[Items](https://github.com/Kamtheman56/Zelda_Mod/wiki/Items): This page contains info on the various loot and treasures.
+
+[Armor](https://github.com/Kamtheman56/Zelda_Mod/wiki/Armor): Info on every piece of armor in the mod.
+
+[Structures](https://github.com/Kamtheman56/Zelda_Mod/wiki/Structures-and-World-Generation): Every structure, where they can generate, and world generation things like Bomb Flowers and Master Ore.
+
+[Spoilers](https://github.com/Kamtheman56/Zelda_Mod/wiki/Spoilers): It's a secret to everyone!
+
+
+
 This wiki does contain spoilers and is subject to change as the mod progresses. 
 
 
