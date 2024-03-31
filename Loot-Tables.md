@@ -134,6 +134,8 @@ All loot percentages from structures can be found here
 * Goron Hat 45%
 * Goron Tunic 55%
 
+***
+
 # Villages
 These are all the items that pertain to Villages and Villagers
 
