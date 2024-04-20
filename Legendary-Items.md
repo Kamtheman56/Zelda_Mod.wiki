@@ -192,6 +192,8 @@ _Each rod loses 7 durability when meleeing an entity._
 * Shoots a line of sand of about 7 blocks infront of you!
 * Very great at digging up sand type blocks
 * Found in Desert Temples
+* Removes no durability when digging sand!
+* Effective at digging sand
 
 # Held Items
 _These items all have a function when held in your hand or offhand_
