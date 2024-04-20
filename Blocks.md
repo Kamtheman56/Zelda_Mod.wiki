@@ -91,6 +91,77 @@ _Blocks that have some unique interaction with the world, players, or items._
 # Miscellaneous 
 _Blocks that don't quite have a category._
 
+## Bomb Flowers
+* Generate underground from 0 -> -45
+* Explode when struck by any projectile
+* Have a small chance to drop Bomb Flowers or Bomb Flower Seeds
 
+## Heart Flowers
+* Grant the entity that enters them a singular heart of healing
+* Can be put in Flower Pots
+* Can be crouched through to ignore it's effects
 
+## Primo Heart Flowers
+* Premium Heart Flowers that have a Yellow Heart
+* Grant the entity that enters them two hearts of Absorption
+* Can be put in Flower Pots
+* Can be crouched through to ignore it's effects
 
+## Stamina Fruit
+* Grants the entity that enters them about half their hunger bar
+* Can be crouched through to ignore it's effects
+
+## Deku Flower
+* Can be crouched on with the Deku Mask to leap great distances
+
+## Blue Deku Flower
+* Grants a jump boost when stood on
+* Can be crafted from 4 Cornflowers and a Deku Flower
+
+## Gold Deku Flower
+* Grants a very large jump boost when crouched on with the Deku Mask
+* Can be crafted with 4 Dandelions and a Deku Flower
+
+## Blue Nightshade
+* Can be put in Flower Pots
+
+## Sundelion
+* Can be put in Flower Pots
+
+## Pork Block
+* Seems to oink when interacted with?
+
+## Carmine Froglight
+* A red type of Froglight
+* Obtained by eating Magma Cubes with the Don Gero Mask on
+
+## Flames of Courage
+* Hard to break flames that only generate naturally in Courage Temples
+* Can be used to upgrade the Master Sword
+* Grants Tornado Rods Mending
+
+## Flames of Wisdom
+* Hard to break flames that only generate naturally in Wisdom Temples
+* Can be used to upgrade the Master Sword
+* Grants Ice Rods Mending
+
+## Flames of Power
+* Hard to break flames that only generate naturally in Power Temples
+* Can be used to upgrade the Master Sword
+* Grants Fire Rods Mending
+
+## Courage Block
+* Made from 9 Farore Pearls
+* Can be used with Beacons
+
+## Wisdom Block
+* Made with 9 Nayru Pearls
+* Can be used with Beacons
+
+## Power Block
+* Made with 9 Din Pearls
+* Can be used with Beacons
+
+## Gloom Block (WIP)
+* Grants the Gloom status when stood on
+* This block is unfinished and is only available in Creative Mode
