@@ -56,6 +56,24 @@ As you go up the stairs you will notice a bed with a chest next to it. The chest
 
 If you head out back there is a small room likely to contain food and more arrows. There is also a chance for there to be a well near the back of the house. At the very bottom of the well there is a wall made up of Secret Stone that you can detonate to unlock a hidden chest. This pulls from it's own loot table. It's likely to contain Stamina Potions, Heart Potions, fishing rods, emeralds, slingshots, and arrows.
 
+# Tower
+This tower is not unlike the ones seen in Breath of the Wild, coming in 6 different variations this tower hosts treasure atop it.
+![tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/e98a5316-1b3f-4685-a997-a1fd68bd1433)
+
+The tower is able to spawn in any Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes. This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Master Sword Pedestals, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. the chest atop can contain basic starter gear, like Kokiri Swords, Deku Shields, heart potions, empty maps, compasses, paper, arrows, and bomb arrows.
+
+# Graveyards
+These spooky dungeons spawn in Plains biomes and take the appearance of a poorly kept graveyard. In the center of the graveyard is a small stone structure that has a ladder leading downward.
+![Graveyard'](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/10dd622d-2f8e-4f1b-a8b5-86c1db77bb53)
+
+Taking the ladder down will take the player into the main dungeon area. There is a central room containing a chest with a guaranteed map to a Master Sword pedestal as well as some starting gear. Located on the right is a tunnel that leads you to a large combat room. Inside this room are 4 chests that can contain some iron tools, a chance for a low tier mask, and some general loot. Very decent for letting the player obtain a mask early or if you're looking to find a Master Sword right away.
+
+# Abandoned Clock Tower
+A poor abandoned clock tower, it's almost as if it's wreckage from some kind of big impact. Regardless this structure has decayed and contains a skeleton spawner beneath. Inside the basement is a guaranteed mask being either a Spooky, Skull, Troupe, Keaton, Gerudo, or Deku Mask. 
+![clock tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/bf0bbaa5-b5d9-433d-bfcb-60ce3ff7ba02)
+
+Located within the basement there's a chance for a secret extra room to spawn. This room is blocked off by secret stone and has a high chance to contain Gold Dust.
+
 # The Master Sword Pedestal
 This Legendary sword can only be found in biomes marked as Jungle Biomes. Again should work for any modded biomes.
 
