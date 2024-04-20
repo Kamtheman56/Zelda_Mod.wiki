@@ -126,6 +126,7 @@ _These items function more as useful tools for interacting with the world_
 
 ## Mogma Mitts ![mogma_mitts](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/c5df96f6-33cd-47f9-9e1e-2b39eb0d94aa)
 * An upgraded pair of Digging Mitts that are the equivalent of an iron tool, they do however have a quick digging speed
+* Can be crated with Digging Mitts, Master Shard, and a Master Upgrade Template at a Smithing Table
 
 ## Wooden Hammer ![hammer](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/cc31188c-aa89-4eb6-acda-5d91376bc4a9)
 * Let's be real, this is a gigantic hammer
@@ -242,6 +243,7 @@ _These items are all about directly helping you in combat_
 * This sword only has 200 durability and when broken will always revert to the MM Kokiri Sword
 * This can be upgraded with an Iron Block, Kokiri Sword (MM), and a Master Upgrade Template at a Smithing Table
 * You can obtain this also from Weaponsmith Villagers as a level 2 trade, by trading the Kokiri Sword with some emeralds
+* When broken converts to the Kokiri Sword (MM)
 
 ## Gilded Sword ![sword_gilded](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/cbdfa15c-7ea9-46da-986c-be1ba985e46d)
 * An upgraded Razor Sword that deals more damage and has an impressive 1,000 durability
