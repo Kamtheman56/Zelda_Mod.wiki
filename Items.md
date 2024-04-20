@@ -110,6 +110,9 @@ _Pearls proving your Courage, Wisdom, and Power_
 * While not a potion this delicious soup can restore 5 hunger shanks when consumed
 * Can be crafted with a glass bottle, raw salmon, and a pumpkin
 
+## Baked Apple
+* A cooked apple that restores 2 1/2 hunger shanks
+
 ## Bottle of Milk 
 
 * This fancy drink contains two servings per bottle!
