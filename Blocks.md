@@ -162,6 +162,14 @@ _Blocks that don't quite have a category._
 * Made with 9 Din Pearls
 * Can be used with Beacons
 
+## Blue Emerald Block
+* Made with 9 Blue Emeralds
+* Can be used with Beacons
+
+## Red Emerald Block
+* Made with 9 Red Emeralds
+* Can be used with Beacons
+
 ## Gloom Block (WIP)
 * Grants the Gloom status when stood on
 * This block is unfinished and is only available in Creative Mode
