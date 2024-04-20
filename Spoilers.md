@@ -56,7 +56,7 @@ The third upgrade is a bit different, requiring the Gilded Sword and 7 Master Or
 ![streamlined](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/1bf25300-cba5-4d44-bbb1-ef33121366cf)
 
 The final upgrade is quite expensive. Requiring 4 blocks of netherite, a netherite sword, and 3 Refined Master Ore. 
-This being the last upgrade makes it such an expensive one! The Sword deals 15 damage, has double the swing speed of a regular sword, and is able to cast Omega Sword Beams. The Omega Sword Beams call lightning down on whomever they hit!
+This being the last upgrade makes it such an expensive one! The Sword deals 15 damage, has double the swing speed of a regular sword, and is able to cast Omega Sword Beams. The Omega Sword Beams call lightning down on whomever they hit! This sword is unbreakable.
 
 ![Reforged_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4b182e35-cb09-4162-9153-68369ee78c87)
 
