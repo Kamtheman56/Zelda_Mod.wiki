@@ -95,6 +95,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 ## Don Gero's Mask 
 * Become leader of the frogs
 * Gain the ability to right click frogs to hear what they have to say
+* Gain the ability to eat Magma Cubes by right clicking them! 
 
 ## Great Fairy Mask 
 * For every heart you heal, you gain an additional two hearts
