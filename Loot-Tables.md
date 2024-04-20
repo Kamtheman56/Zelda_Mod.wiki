@@ -21,7 +21,6 @@ All loot percentages from structures can be found here
 * Lightning Arrows 55%
 
 ## Mineshafts
-* Deity Shard 2%
 * Blue Potion 5%
 * Light Arrow 8%
 * Tornado Rod 8%
@@ -46,6 +45,7 @@ All loot percentages from structures can be found here
 * Hylian Shield 32%
 * All Night's Mask 35%
 * Blast Mask 35%
+* Din's Pearl 65%
 
 ## Pillager Outposts
 * Garo Mask 10%
@@ -89,9 +89,22 @@ All loot percentages from structures can be found here
 * Zora Tunic 55%
 
 ## Shipwrecks
+* Zora Mask 2%
 * Nayru's Pearl 8%
+* Flippers 12%
 * Heavy Boots 65%
 
+## Underwater Ruins Big
+* Zora Mask 6%
+* Flippers 15%
+* Ice Arrow 18%
+* Water Bomb 34%
+
+
+## Underwater Ruins Small
+* Flippers 15%
+* Heavy Boots 15%
+* Water Bomb 28%
 
 ## Ancient City
 * Majora's Mask 3%
@@ -108,7 +121,7 @@ All loot percentages from structures can be found here
 * Lightning Arrow 65%
 
 ## End Cities
-* Deity Shard 2%
+* Deity Shard 3%
 * Blue Potion 12%
 * Mirror Shield 26%
 * Hover Boots 45%
@@ -215,6 +228,16 @@ These are the items that can be obtained through regular gameplay mechanics
 
 ## Piglin Bartering
 * Mask of Scents 9%
+
+## Hero of the Village
+* Fletcher: Fire Arrow 18%
+* Fletcher: Ice Arrow 18%
+* Fletcher: Lightning Arrow 18%
+* Cleric: Stamina Potion 8%
+* Cleric: Heart Potion 8%
+* Weaponsmith: Deku Shield 10%
+* Weaponsmith: Kokiri Sword 10%
+* Weaponsmith: Master Upgrade Template 9%
 
 ## Archaeology
 All items via archaeology are currently unable to be controlled via percentages and are instead confined to their specific loot table. This may change in the future.
