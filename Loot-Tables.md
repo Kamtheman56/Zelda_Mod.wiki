@@ -92,6 +92,8 @@ All loot percentages from structures can be found here
 * Zora Mask 2%
 * Nayru's Pearl 8%
 * Flippers 12%
+* Zora Tunic 20%
+* Zora Hat 20%
 * Heavy Boots 65%
 
 ## Underwater Ruins Big
@@ -261,4 +263,36 @@ All items via archaeology are currently unable to be controlled via percentages 
 
 ### Cold Ocean Ruins
 * Water Bombs
+
+# Mob Drops
+These items can all be found by slaying their respective mob.
+
+## Creeper
+* Bomb 10%
+
+## Skeleton
+* Fire Arrow 8%
+* Ice Arrow 8%
+* Lightning Arrow 8%
+
+## Wither Skeleton
+* Fire Arrow 10%
+
+## Stray
+* Ice Arrow 10%
+
+## Pillager
+* Garo's Mask 8%
+* Extender Upgrade 8%
+* Claw Upgrade 8%
+
+## Chicken
+* Roc's Feather 1%
+
+## Rabbit
+* Bunny Hood 1% 
+
+
+
+
 
