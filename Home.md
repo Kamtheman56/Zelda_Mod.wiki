@@ -12,6 +12,8 @@ Here are some useful links, pertaining to the mod.
 
 [Items](https://github.com/Kamtheman56/Zelda_Mod/wiki/Items): This page contains info on the various loot and treasures.
 
+[Blocks](https://github.com/Kamtheman56/Zelda_Mod/wiki/Blocks): Info on all of the blocks and their functions.
+
 [Armor](https://github.com/Kamtheman56/Zelda_Mod/wiki/Armor): Info on every piece of armor in the mod.
 
 [Structures](https://github.com/Kamtheman56/Zelda_Mod/wiki/Structures-and-World-Generation): Every structure, where they can generate, and world generation things like Bomb Flowers and Master Ore.
