@@ -45,6 +45,7 @@ _Blocks that have some unique interaction with the world, players, or items._
 * Can be pounded flat with any Hammer
 * Best mined with an axe
 * Can be pulled up with any Shovel Item
+* Crafted from 3 stripped oak logs in a column 
 
 ## Copper Peg
 * A large protruding rusted peg that takes a while to mine
@@ -52,6 +53,7 @@ _Blocks that have some unique interaction with the world, players, or items._
 * When pounded emits a redstone signal to all neighboring blocks
 * Requires a pickaxe to mine
 * Can be pulled up with any Shovel Item
+* Crafted from 3 copper blocks in a column
 
 ## Timed Eye Switch
 * A Silver Eye that can only be activated by being hit with a projectile
@@ -70,11 +72,13 @@ _Blocks that have some unique interaction with the world, players, or items._
 ## Locked Door
 * An Iron Door with a large lock chaining it
 * Can not be opened or interacted with except for a Small Key
+* Creative only
 
 ## Locked Boss Door
 * A Golden Door with a large lock chaining it
 * Can not be opened or interacted with except for a Big Key
 * Small keys have no effect on this door
+* Creative only
 
 ## Timed Shock Switch
 * A small switch that lights up when struck or interacted with
