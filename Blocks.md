@@ -2,7 +2,8 @@ _These are all the blocks you can find in the mod._
 
 ## Mask Block
 * Work station for the Mask Trader Villager
-* Made with 8 Stone and a Mask of any type
+* Made with 8 Stone surrounding a Mask of any type
+* Can be activated with the Ocarina to emit a redstone signal of 15
 
 ## Secret Stone
 * Incredibly durable stone that is hard to mine with a pickaxe
@@ -13,6 +14,11 @@ _These are all the blocks you can find in the mod._
 * Requires a Diamond Pickaxe to mine
 * Drops a singular Master Shard when mined
 * Can be found in Deepslate variants as well
+
+## Gloom Block
+* A block comprised of pure malice, standing ontop of it has the chance to give the Gloom effect
+* Can be broken with the Master Sword, otherwise is incredibly difficult to mine
+
 
 # Interactable Blocks
 _Blocks that have some unique interaction with the world, players, or items._
@@ -29,6 +35,15 @@ _Blocks that have some unique interaction with the world, players, or items._
 ## Unlocked Master Sword Pedestal
 * The permanently unlocked variant of the pedestal
 * Can be interacted with freely
+* If you have 15 (or more) Hearts while placing any sword with the tag "broken_master_sword" it will revert to the original Master Sword. 
+By default this tag includes the Damaged Master Sword and Master Dagger.
+
+## Ancient Sword Pedestal
+* A deepslate sword pedestal that can be crafted by surrounding a Sword Pedestal with Cobbled Deepslate
+* Is able to transform any sword marked with the tag "transforming_swords" into the Hero Sword.
+ By default this is the Wooden Sword and both Kokiri Swords
+* Transforms the Hero Sword if you have 20 (or more) total hearts and insert it into the pedestal. Granting you the White Sword.
+* Transforms the White Sword if you have 3 (or less) total hearts and insert it into the pedestal. Granting you the Magic Sword.
 
 ## Hookshot Target
 * Block that always lets Hookshots grapple towards it
@@ -80,17 +95,79 @@ _Blocks that have some unique interaction with the world, players, or items._
 * Small keys have no effect on this door
 * Creative only
 
+## Shock Switch
+* A small switch that lights up when struck or interacted with
+* When activated emits a redstone signal to all neighboring blocks
+* Emits 8 light when unpowered and 12 light when powered on
+* Can be crafted with 4 Amethyst Shards and 1 Block of Glowstone
+
 ## Timed Shock Switch
 * A small switch that lights up when struck or interacted with
 * When activated emits a redstone signal to all neighboring blocks that lasts for 80 ticks
 * Emits 8 light when unpowered and 12 light when powered on
 * Can be crafted with a Shock Switch and a Clock
 
-## Shock Switch
-* A small switch that lights up when struck or interacted with
-* When activated emits a redstone signal to all neighboring blocks
-* Emits 8 light when unpowered and 12 light when powered on
-* Can be crafted with 4 Amethyst Shards and 1 Block of Glowstone
+## Pressure Switch
+* A small pressure plate that stays pressed once interacted with
+* When activated emits a redstone signal of 15 to all neighboring blocks
+* Can be crafted with three Gold Blocks in a slab pattern
+* Can be unpressed by using any Shovel-Item, this includes Digging Mitts
+
+## Timed Pressure Switch
+* Functions identically to the Pressure Switch except it de-activates after 120 ticks
+* Can be crafted with a Pressure Switch and a Clock
+
+## Rusted Pressure Switch
+* A rusted pressure plate that can only be pressed while wearing Heavy Boots or the Goron Mask
+* Functions identically to the Pressure Switch
+* Can be crafted with two Copper Blocks in a pressure plate pattern
+
+## Rusted Timed Pressure Switch
+* Functions identically to the Timed Pressure Switch but can only be triggered whilst wearing Heavy Boots or the Goron Mask
+* Can be crafted with a Rusted Pressure Switch and a Clock
+
+## Jars
+* A storage container that can easily be broken with any sword or projectile
+* Can hold up to one stack or 64 items
+* Comes in Brown, Red, Blue, and Lime variants
+* Crafted with a Flower Pot and the respective dye
+
+# Ocarina Blocks
+_Blocks that interact with specifically the Ocarina item_
+
+## Time Block
+* A mysterious block that is incredibly durable
+* Interact while using the Ocarina to play the Song of Time and to turn this block transparent
+* Whilst transparent this block can be walked through! This effect can be reversed
+
+## Sun Stone
+* A block depicting both the Sun and the Moon
+* Interact with the Ocarina to play the Sun's Song and change the time of day to either nighttime or daytime
+
+## Note Stone
+* A block depicting a humble song note
+* Interact with the Ocarina to play the Song of Storms and change the weather. This toggles between storming and sunny weather
+
+## Owl Statue
+* A small statue depicting an owl
+* Interact with the Ocarina to play the Song of Soaring to return to your last slept in bed
+
+## Deku Grave 
+* A decrepit grave depicting a Deku Scrub
+* Interact with the Ocarina to play the Song of Healing and receive a Deku Mask. Doing so consumes the grave
+
+## Goron Grave
+* A Goron tombstone
+* Interact with the Ocarina to play the Song of Healing and receive a Goron Mask. Doing so consumes the grave
+
+## Zora Grave
+* A gravesight depicting a typical Zora instrument
+* Interact wit the Ocarina to play the Song of Healing and receive a Zora Mask. Doing so consumes the grave
+ 
+## Zelda Stone
+* A simple stone block depicting the Triforce
+* Interact with the Ocarina to play Zelda's Lullaby. This causes the block to emit a redstone signal of 15
+* This effect can be reversed 
 
 # Miscellaneous 
 _Blocks that don't quite have a category._
@@ -104,16 +181,19 @@ _Blocks that don't quite have a category._
 * Grant the entity that enters them a singular heart of healing
 * Can be put in Flower Pots
 * Can be crouched through to ignore it's effects
+* Once used, must be bonemealed to restore the flower
 
 ## Primo Heart Flowers
 * Premium Heart Flowers that have a Yellow Heart
 * Grant the entity that enters them two hearts of Absorption
 * Can be put in Flower Pots
 * Can be crouched through to ignore it's effects
+* Once used, must be bonemealed to restore the flower
 
 ## Stamina Fruit
 * Grants the entity that enters them about half their hunger bar
 * Can be crouched through to ignore it's effects
+* Once used, must be bonemealed to restore the fruit
 
 ## Deku Flower
 * Can be crouched on with the Deku Mask to leap great distances
@@ -133,7 +213,7 @@ _Blocks that don't quite have a category._
 * Can be put in Flower Pots
 
 ## Pork Block
-* Seems to oink when interacted with?
+* Seems to oink when interacted with!
 
 ## Carmine Froglight
 * A red type of Froglight
@@ -166,6 +246,17 @@ _Blocks that don't quite have a category._
 * Made with 9 Din Pearls
 * Can be used with Beacons
 
+## Time Bricks
+* A blue type of brick that can be crafted with any Stone Brick variant and Blue Dye.
+* Comes in all of the regular types of blocks you would expect. Including Cracked, Mossy, Stairs, and Slabs.
+* Requires a Pickaxe to mine
+
+## Gloom Vein
+* A decorative gloom block similar to Sculk Veins
+
+## Malice Block
+* Creative only block that functions identically to Gloom Blocks, but creates red particles around it
+
 ## Blue Emerald Block
 * Made with 9 Blue Emeralds
 * Can be used with Beacons
@@ -174,6 +265,4 @@ _Blocks that don't quite have a category._
 * Made with 9 Red Emeralds
 * Can be used with Beacons
 
-## Gloom Block (WIP)
-* Grants the Gloom status when stood on
-* This block is unfinished and is only available in Creative Mode
+
