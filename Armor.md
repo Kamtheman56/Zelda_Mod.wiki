@@ -19,6 +19,13 @@ _This contains info on what all of the armors do and some tips on how to use the
 * This armor can be repaired with magma cream in an anvil
 * Slightly weaker than Chainmail but stronger than Leather
 
+## Dark Armor
+* A mysterious dark armor set that grants immunity to Gloom. 
+* The full set grants a bonus to movement speed at night
+* Can be crafted with any respective Kokiri piece surrounded by Gloom Clumps
+* Can be repaired with Gloom Clumps in an anvil
+* Around the same defense as Iron
+
 ## Champion's Tunic
 * A stronger armor fit for any proper knight, comparable to iron armor
 * Can be crafted with Nightshade flowers surrounded by a Kokiri Tunic
@@ -28,6 +35,12 @@ _This contains info on what all of the armors do and some tips on how to use the
 * An upgraded Champion Tunic
 * Can only be obtained via upgrading a Champion's Tunic with Farore's Pearl and Master Upgrade Template in a Smithing Table
 * Slightly weaker than Diamond but stronger than Iron
+
+## Archaic Tunic
+* A humble green tunic
+
+## Hylian Hood
+* A simple cloth hood that provides a small defense bonus
 
 ## Water Dragon's Scale
 * A sidegrade for the Zora Tunic, this scale allows you to crouch to get a boost while swimming underwater
