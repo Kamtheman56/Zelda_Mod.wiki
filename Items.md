@@ -87,8 +87,34 @@ _Pearls proving your Courage, Wisdom, and Power_
 * Can be used to upgrade the Goron Tunic into the Fire Shield Earrings
 * Can be found in Strongholds or rarely from Dungeons
 
+# Heart Containers
+_Magical items that are able to permanently alter your health_
+
+## Heart Piece
+* A heart shaped rock
+* Four can be combined to craft a Heart Container
+
+## Heart Container
+* A mystical object overflowing with life energy
+* Can be consumed to permanently increase your maximum hearts by one
+* Can only increase your life force to a total of 20 (+10) 
+
+## Primo Heart Container
+* A mystical object overflowing with life energy
+* Can be consumed to permanently increase your maximum hearts even further than that of the Heart Container
+* Can be used to increase your maximum hearts to a total of 30 (+20)
+* Can be crafted with a Heart Container (H), Gold Block (G), and Primo Flowers (P) in this pattern
+     PGP
+     GHG
+     PGP
+
+## Gloom Container
+* A dark object that emanates evil energy
+* Can be consumed to permanently decrease your maximum hearts by one to a minimum of one heart
+* Can be crafted by surrounding a Heart Container with Gloom Clumps
+
 # Potions
-`Special drinks that can grant unique abilities`
+_Special drinks that can grant unique abilities_
 
 ## Heart Potion 
 
@@ -130,14 +156,19 @@ _Pearls proving your Courage, Wisdom, and Power_
 * Currently unobtainable via survival, it can be consumed to restore 4 hearts
 * Can also be used to repair any shield!
 
+## Gloom Resistance Potion
+* After being consumed grants the user immunity to the Gloom status effect
+* Is able to be found in Sky Ruins and Arctic Ruins
+
 # Mystery Items
-_Strange looking items that seem to be from another world_
+Strange looking items that seem to be from another world
 
 ## Super Mushroom 
 
 * A delicious looking mushroom that heals 5 hearts when consumed
 * Can be eaten very quickly, but does not have much nutritional value
 * Only restores half a hunger shank
+* Can be found via the Mask of Scents. See the Mask section for more details
 
 ## 1-UP Mushroom 
 
@@ -145,12 +176,14 @@ _Strange looking items that seem to be from another world_
 * Grants two hearts of Absorption
 * Grants two minutes of Resistance
 * Comparable to a Golden Apple, but can be consumed much quicker
+* Can be found via the Mask of Scents. See the Mask section for more details
 
 ## Mini Mushroom 
 
 * A sour mushroom that does not heal, but grants 8 seconds of low gravity
 * Jump about 8 blocks tall while under the effects of this mushroom
 * You're immune to fall damage while under it's effects
+* Can be found via the Mask of Scents. See the Mask section for more details
 
 ## Super Leaf 
 
