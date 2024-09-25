@@ -81,13 +81,13 @@ _These items all fire some sort of projectile!_
 # Tools
 _These items function more as useful tools for interacting with the world_
 
-## Ocarina 
+## Ocarina ![ocarina_time](https://github.com/user-attachments/assets/6e83eb7a-a046-4ea4-8b5f-2b63145904ad)
 * A mystical tool that has context sensitive interactions with the world
 * Right Click whilst looking at a non-interactive block to play a simple note
 * Right Click while looking at a Time Block, Mask Block, Owl Statue, Note Stone, Sun Stone, Zelda Stone, Deku Grave, Goron Grave, or Zora Grave for unique effects
 * Check out the [Blocks](https://github.com/Kamtheman56/Zelda_Mod/wiki/Blocks#ocarina-blocks) section under Ocarina Blocks for specifics on what these blocks do
 
-## Flute 
+## Flute ![flute](https://github.com/user-attachments/assets/8c6f5039-de58-4caa-a347-af0e3382f1d0)
 * A mysterious flute that is able to send you home after right clicking
 * A home is considered to be the last bed you slept in, if you do not have a bed this item will not do anything
 
@@ -149,7 +149,6 @@ _These items function more as useful tools for interacting with the world_
 * It deals 4.5 hearts with a very slow attack speed, be sure to attack carefully
 * Found in Dungeons
 
-
 ## Megaton Hammer ![hammer_megaton](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0be2f588-3066-41be-8640-4e7dc6687a65)
 * Let's be real, this is a gigantic metal hammer that has 520 durability
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone via Right Clicking
@@ -195,7 +194,7 @@ _Each rod loses 7 durability when meleeing an entity._
 * This shot can freeze water and enemies alike
 * Enemies hit will take 2 seconds of the Freeze Status effect (_same as being in powdered snow_)
 * Has a special interaction when right clicking the corresponding Sacred Flame
-* Found in Igloos and rarely Ancient Cities
+* Found in Arctic Ruins, Igloos and rarely Ancient Cities
 
 ## Tornado Rod ![tornado_rod](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0692afd1-2045-4bcf-8775-0b4d906c2270)
 * Right click whilst on the ground to shoot upwards about 8 blocks, this gives you a small amount of slow fall at the peak!
@@ -210,6 +209,7 @@ _Each rod loses 7 durability when meleeing an entity._
 * Found in Desert Temples
 * Removes no durability when digging sand!
 * Effective at digging sand
+* Found in Desert Pyramids
 
 # Held Items
 _These items all have a function when held in your hand or offhand_
@@ -269,27 +269,29 @@ _These items are all about directly helping you in combat_
 * This can only be obtained by upgrading with a Razor Sword, Golden Dust, and a Master Upgrade Template at a Smithing Table
 * This sword is very enchantable, having the same enchantibility as a Golden Sword
 
-## Hero Sword
+## Hero Sword 
 * An ancient sword that is able to fire Sword Beams when at full health
-* This sword can be upgraded, check out the Spoilers section for specifics!
+* This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 15 or more total hearts
 
 ## White Sword
 * A mystical sword that is able to fire Sword Beams when at full health
-* This sword is the upgraded form of the Hero Sword, check out the Spoilers section for specifics!
+* This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 3 or less total hearts
 
 ## Magic Sword
 * A magical sword that is able to fire Sword Beams when at full health
-* This sword is the final upgrade to the Hero Sword line. Check out the Spoilers section for more information
+* This sword is the final upgrade to the Hero Sword line
 
-## Gloom Sword
+## Gloom Sword ![gloom_sword](https://github.com/user-attachments/assets/bad431e1-4f9c-487c-a965-909e05d4fc3b)
 * A dark sword that glows with evil power
 * A weapon that can work in a pinch, it deals 2 hearts of damage to the user for every swing
 * This sword can be rarely found in Ancient Cities and often found in Sky Ruins
+* This weapon can be enchanted with Looting VI by placing it in an Ancient Sword Pedestal with 3 or less total hearts
 
-## Gloom Club
+## Gloom Club ![gloom_club](https://github.com/user-attachments/assets/2754eb31-9a3d-42f2-ae0c-76a422425d52)
 * A dark club that glows with evil power
 * A weapon that can work in a pinch, it deals 2 hearts of damage to the user for every swing
 * This club can be rarely found in Ancient Cities and often found in Sky Ruins
+* This weapon can be enchanted with Looting VI by placing it in an Ancient Sword Pedestal with 3 or less total hearts
 
 ## Biggoron Knife ![sword_knife](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f58349b1-06ed-44be-aa08-3a48c61eccee)
 * A super large sword that is very fragile
@@ -338,6 +340,3 @@ _These items are all about directly helping you in combat_
 * It however takes extra damage from any physical attacks you may block
 * It can be found rarely in Desert Pyramids or End Cities
 * You are able to craft this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template
-
-
-
