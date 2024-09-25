@@ -269,15 +269,15 @@ _These items are all about directly helping you in combat_
 * This can only be obtained by upgrading with a Razor Sword, Golden Dust, and a Master Upgrade Template at a Smithing Table
 * This sword is very enchantable, having the same enchantibility as a Golden Sword
 
-## Hero Sword 
+## Hero Sword ![sword_hero](https://github.com/user-attachments/assets/22125002-3218-4489-8974-57d70838e900)
 * An ancient sword that is able to fire Sword Beams when at full health
 * This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 15 or more total hearts
 
-## White Sword
+## White Sword ![sword_white](https://github.com/user-attachments/assets/9c292d24-c03d-4481-ae71-ea341bc62d76)
 * A mystical sword that is able to fire Sword Beams when at full health
 * This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 3 or less total hearts
 
-## Magic Sword
+## Magic Sword ![sword_magic](https://github.com/user-attachments/assets/4d021b8e-08f5-4e48-8ad9-ade6bcdaad39)
 * A magical sword that is able to fire Sword Beams when at full health
 * This sword is the final upgrade to the Hero Sword line
 
