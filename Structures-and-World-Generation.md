@@ -60,7 +60,7 @@ If you head out back there is a small room likely to contain food and more arrow
 This tower is not unlike the ones seen in Breath of the Wild, coming in 6 different variations this tower hosts treasure atop it.
 ![tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/e98a5316-1b3f-4685-a997-a1fd68bd1433)
 
-The tower is able to spawn in any Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes. This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Master Sword Pedestals, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. the chest atop can contain basic starter gear, like Kokiri Swords, Deku Shields, heart potions, empty maps, compasses, paper, arrows, and bomb arrows.
+The tower is able to spawn in any Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes. This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Pillager Outposts, Master Sword Pedestals, Clock Towers, Arctic Ruins, Sky Ruins, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. the chest atop can contain basic starter gear, like Kokiri Swords, Deku Shields, heart potions, empty maps, compasses, paper, arrows, and bomb arrows.
 
 # Graveyards
 These spooky dungeons spawn in Plains biomes and take the appearance of a poorly kept graveyard. In the center of the graveyard is a small stone structure that has a ladder leading downward.
@@ -69,7 +69,7 @@ These spooky dungeons spawn in Plains biomes and take the appearance of a poorly
 Taking the ladder down will take the player into the main dungeon area. There is a central room containing a chest with a guaranteed map to a Master Sword pedestal as well as some starting gear. Located on the right is a tunnel that leads you to a large combat room. Inside this room are 4 chests that can contain some iron tools, a chance for a low tier mask, and some general loot. Very decent for letting the player obtain a mask early or if you're looking to find a Master Sword right away.
 
 # Abandoned Clock Tower
-A poor abandoned clock tower, it's almost as if it's wreckage from some kind of big impact. Regardless this structure has decayed and contains a skeleton spawner beneath. Inside the basement is a guaranteed mask being either a Spooky, Skull, Troupe, Keaton, Gerudo, or Deku Mask. 
+A poor abandoned clock tower, it's almost as if it's wreckage from some kind of big impact. Regardless this structure has decayed and contains a monster spawner beneath. Inside the basement is a guaranteed mask being either a Spooky, Skull, Troupe, Keaton, Gerudo, or Deku Mask. 
 ![clock tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/bf0bbaa5-b5d9-433d-bfcb-60ce3ff7ba02)
 
 Located within the basement there's a chance for a secret extra room to spawn. This room is blocked off by secret stone and has a high chance to contain Gold Dust.
@@ -86,6 +86,22 @@ This is a small pedestal with a few Nightshade flowers surrounding it. The pedes
 The pedestal is unbreakable and immovable until you unlock it. To unlock the pedestal you must insert the three Goddess pearls, upon inserting the final one the pedestal will light up and the Master Sword will be freed. After this you are free to move it as you wish and insert any sword you deem worthy.
 
 # Dungeons
+_Larger structures that contain a host of rooms and many chances for loot._
+
+## Arctic Ruins
+An iced over ruins that is a difficult dungeon that should require some prep time. It's able to spawn in any biome marked as a Taiga, Ice Spikes, and Snowy Plains. This dungeon is comprised of three floors, the first being the humble snow covered ruins. The ruins are comprised of some dilapidated Time Bricks, Ice, and an extinguished campfire. Beneath the surface lies a tunnel made of snow that leads into the dungeon proper. 
+
+ Hidden under the circle of ice is a long tunnel that drops into a water source. Following below leads to an underground structure comprised of Ice, Packed Ice, and variants of Time Bricks. **This dungeon is very dark and it is recommended to bring torches or another light source.**
+As you descend down the stairs you enter a large room with chests in the corner as well as Stray spawners. You can either continue to the right staircase or dig your way down through the ice in the floor. Continuing down to the bottom room reveals a large chest likely to contain a dungeon item such as an Ice Rod, Zora Tunic, Flippers, or Hookshot.
+
+Near the back end of the temple there are some Blocks of Time that require the Ocarina to navigate through or a lot of patience! This Dungeon is designed to test your skills, so it's best to take caution.
+
+## Sky Ruins
+An overgrown ruin that appears to have fallen from the sky. Located in the very center is a chasm comprised entirely of Gloom. This is designed as a true test of skill and made to be quite difficult.
+
+Upon descending the tunnel you are greeted with a linear pathway and zombie spawners. Looking up you'll notice some Clawshot blocks as well as Jars that contain randomized loot. 
+
+# Temples
 _These large structures are quite rare and each contain a Sacred Flame used for powering up the Master Sword. While they are not mainly a source of loot they can contain some loot inside of them._
 
 ## Courage Temple
