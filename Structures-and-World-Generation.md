@@ -97,9 +97,12 @@ As you descend down the stairs you enter a large room with chests in the corner 
 Near the back end of the temple there are some Blocks of Time that require the Ocarina to navigate through or a lot of patience! This Dungeon is designed to test your skills, so it's best to take caution.
 
 ## Sky Ruins
-An overgrown ruin that appears to have fallen from the sky. Located in the very center is a chasm comprised entirely of Gloom. This is designed as a true test of skill and made to be quite difficult.
+An overgrown ruin that appears to have fallen from the sky. Located in the very center is a chasm comprised entirely of Gloom. **This is designed as a true test of skill and made to be quite difficult.**
 
-Upon descending the tunnel you are greeted with a linear pathway and zombie spawners. Looking up you'll notice some Clawshot blocks as well as Jars that contain randomized loot. 
+Upon descending the tunnel you are greeted with a linear pathway and zombie spawners. Looking up you'll notice some Clawshot blocks as well as Jars that contain randomized loot. The jars can contain Emeralds, Arrows, or Seeds.
+
+Continuing further down the hall reveals two zombie spawners as well as a chest hidden in the middle section. Going further up the stairs reveals a bridge connecting to a large room. This large room is a combat room that has quite a few variants. Darknuts, Zombies, Zombies and Skeletons. There are Sky Stone Mural blocks that can be Right Clicked to illuminate the room, it's recommended to put torches up immediately. There is a hallway on the right side connecting to another large room. This second room is full of Keese Spawners as well as multiple barrels containing loot. In the center of this room is another Gloom hole that leads to a singular chest. This chest will always contain a Heart Piece and either a Gloom sword or a Gloom Club.
+
 
 # Temples
 _These large structures are quite rare and each contain a Sacred Flame used for powering up the Master Sword. While they are not mainly a source of loot they can contain some loot inside of them._
