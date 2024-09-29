@@ -6,16 +6,19 @@ _This contains info on what all of the armors do and some tips on how to use the
 * Complete with boots, hat, and pants
 * This armor can be repaired with green wool in an anvil
 * Slightly weaker than Chainmail but stronger than Leather
+* Can be crafted with a piece of matching Leather Armor and the respective colored Wool
 
 ## Zora Armor
 * While wearing the tunic this armor grants you water breathing
 * Comes complete with a matching hat! The hat is only an aesthetic choice
+* Matching hat can be crafted with a Kokiri Hat and Blue Dye
 * This armor can be repaired with nautilus shells in an anvil
 * Slightly weaker than Chainmail but stronger than Leather
 
 ## Goron Armor
-* While wearing the tunic this armor grants you fire resistance, be careful as it takes damage whilst in lava or on fire
+* While wearing the tunic this armor grants you fire resistance
 * Also has a matching hat! Again this is only an aesthetical choice
+* Matching hat can be crafted with a Kokiri Hat and Red Dye
 * This armor can be repaired with magma cream in an anvil
 * Slightly weaker than Chainmail but stronger than Leather
 
@@ -30,6 +33,7 @@ _This contains info on what all of the armors do and some tips on how to use the
 * A stronger armor fit for any proper knight, comparable to iron armor
 * Can be crafted with Nightshade flowers surrounded by a Kokiri Tunic
 * Slightly weaker than Iron but stronger than Chainmail
+* Pairs nicely with Hylian Trousers
 
 ## Champion's Leathers
 * An upgraded Champion Tunic
