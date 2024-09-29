@@ -81,11 +81,13 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Whilst wearing it all animals will begin to follow you
 * Note this mask has no effect whilst in creative mode, you'll need to be in survival or adventure mode
 * All mods in the "animal" category including modded mobs will follow you
+* Can be obtained from the Mask Trader
 
 ## Captain's Mask 
 * Become a leader of the undead archers
 * Skeletons will respect you with this mask on!
 * They won't be hostile towards you, but they aren't exactly an ally either
+* _Can be obtained via a secret method. Check spoilers for more info_
 
 ## Couple's Mask 
 * A mask containing the ultimate power of love
@@ -96,6 +98,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Become leader of the frogs
 * Gain the ability to right click frogs to hear what they have to say
 * Gain the ability to eat Magma Cubes by right clicking them! 
+* Can be obtained from the Mask Trader
 
 ## Great Fairy Mask 
 * For every heart you heal, you gain an additional two hearts
@@ -124,22 +127,27 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 
 ## Kamaro's Mask 
 * Crouch while wearing to play a little tune!
+* Can be obtained from the Mask Trader
 
 ## Kafei Mask 
 * Everyone loves Kafei!
 * Since he's so popular Villagers give a small discount while wearing this
+* Can be obtained from the Mask Trader
 
 ## Keaton Mask 
 * Become friendly with foxes while wearing this. They will no longer try to sprint away from you
+* Can be obtained from the Mask Trader
 
 ## Postman's Hat 
 * An unusual mask in the fact that it's actually a hat!
 * Everyone loves the postman so Villagers will give a hearty discount while wearing this hat
+* Can be obtained from the Mask Trader
 
 ## Romani's Mask
 * This mask allows you to right click cows to talk with them
 * You're able to make Bottles of Milk if you right click a cow with an empty bottle while wearing this
 * Try making a bottle of milk during a thunderstorm, something interesting might occur...
+* _Can be obtained via a secret method. Check spoilers for more info_
 
 ## Stone Mask 
 * Become as plain as stone
@@ -149,12 +157,14 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 ## Troupe Leader's Mask  
 * Crouch while wearing to cry your heart out
 * Everyone needs a good cry every once in a while
+* Can be obtained from the Mask Trader
 
 ## Mask of Truth 
 * This mask allows you to communicate with dogs by right clicking them
 * Reveals all invisible entities whilst wearing
 * Some say you're extra lucky while wearing this mask...
 * _Check spoilers for more info_
+* Can be obtained from the Mask Trader
 
 ## Mask of Scents
 * This mask allows you crawl around on Dirt, Course Dirt, Mycelium, and Podzol whilst it is not raining
