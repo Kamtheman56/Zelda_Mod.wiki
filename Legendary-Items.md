@@ -9,14 +9,14 @@ _These items all fire some sort of projectile!_
 * An item that can shoot various seeds!
 * Bomb Flower Seeds work as makeshift explosives
 * Deku Nuts deal the most damage when shot, but are a bit heavier
-* All vanilla seeds behave the same, they're all ammo
+* All vanilla seeds behave the same, dealing the same amount of damage
 * The seeds are able to activate all button types
 * Can be found in dungeon chests or from Fletcher Villagers as a low level trade
 
 ### Scattershot ![scattershot](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/73ad69b9-6308-4fbf-aeeb-396036d4e406)
 * An upgraded Slingshot that can shoot three seeds at once
-* To upgrade the Slingshot combine it with a Slime Block and Master Upgrade Template at a smithing table
-* This can only be obtained via upgrading the Slingshot
+* To upgrade the Slingshot combine it with a Slime Block and Master Upgrade Template at a Smithing Table
+* _This item can only be crafted_
 
 ### Deku Nuts ![deku_nut](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/e507a22d-602f-4cb0-81e6-13784fe2d50c)
 * A low damage projectile that causes slowness on any enemies it hits
@@ -30,7 +30,7 @@ _These items all fire some sort of projectile!_
 
 ### Magic Boomerang ![magic_boomerang](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/ff3ace57-c8af-49f4-b015-545b65beac09)
 * A Boomerang that has been enhanced by an Allay's magic, it deals 2x the damage and is able to fly through the water
-* This item can only be obtained via upgrading a regular Boomerang
+* This item can only be obtained via upgrading a regular Boomerang check out Spoilers for more info
 
 ### Gale Boomerang ![boomerang_gale](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/1fe6abc6-d7d8-4797-86e3-55723a2ba98a)
 * A windy Boomerang that is able to pick up mobs and items to bring them closer, it's a bit of a double edged sword in that regard
@@ -56,7 +56,7 @@ _These items all fire some sort of projectile!_
 
 ### Lightning Arrows ![lightning_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/43463e49-e79e-4903-8ac7-a5915c7fe42e)
 * These arrows function best if fired when raining or if the target is in the water. If so they will deal increased electrical damage
-* If fired during rain or a thunderstorm whilst the sky is visible will summon a bolt of lightning onto whatever mob they hit
+* If fired during rain or a thunderstorm whilst the sky is visible will summon a bolt of lightning where this arrow lands
 * They deal 1.5 hearts of damage unless striking an enemy in the water in which case they will deal around 5
 * Can be found in most structures and as a rare Skeleton drop
 
@@ -75,7 +75,7 @@ _These items all fire some sort of projectile!_
 * The _rarest_ arrow type, these are able to one shot any non-boss entity
 * They still do about 1/5 of the Wither and Enderdragon's health bar!
 * Can only be found rarely in Ancient Cities with a 1% chance
-* When fired against players deal zero hearts of damage
+* **When fired against players deal zero hearts of damage**
 
 
 # Tools
@@ -84,8 +84,10 @@ _These items function more as useful tools for interacting with the world_
 ## Ocarina ![ocarina_time](https://github.com/user-attachments/assets/6e83eb7a-a046-4ea4-8b5f-2b63145904ad)
 * A mystical tool that has context sensitive interactions with the world
 * Right Click whilst looking at a non-interactive block to play a simple note
+* Right Click a Horse to grant it Regeneration 2 for 2 seconds
 * Right Click while looking at a Time Block, Mask Block, Owl Statue, Note Stone, Sun Stone, Zelda Stone, Deku Grave, Goron Grave, or Zora Grave for unique effects
 * Check out the [Blocks](https://github.com/Kamtheman56/Zelda_Mod/wiki/Blocks#ocarina-blocks) section under Ocarina Blocks for specifics on what these blocks do
+* Can be found in Song Ruins and very rarely Ancient Cities
 
 ## Flute ![flute](https://github.com/user-attachments/assets/8c6f5039-de58-4caa-a347-af0e3382f1d0)
 * A mysterious flute that is able to send you home after right clicking
@@ -95,7 +97,7 @@ _These items function more as useful tools for interacting with the world_
 * Glide with style while holding right click in the air
 * Right click on the ground to shoot a gust of wind that can remove plants, sand, and leaves
 * The gust can also be used to put out fires, soul fires, and campfires
-* Found in Jungle Temples
+* Found in Jungle Temples and Song Ruins
 
 ## Hookshot ![hookshot](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/e98210da-6fbf-4454-bc8b-76dd41197104)
 * A grappling hook that can only grab onto wooden objects and Hookshot targets
@@ -109,24 +111,28 @@ _These items function more as useful tools for interacting with the world_
 * The effective range is 30 blocks
 * This can be made with a Chain Extender, Hookshot, and a Master Upgrade Template in a Smithing Table
 * Can latch onto the same blocks as the Hookshot
+* _This item can only be crafted_
 
 ## Clawshot ![clawshot](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/73b3f9f8-f4b0-4b47-8c9d-4d906fb8f1ae)
 * A side grade of the Hookshot that is only able to grab claw-able objects and Clawshot Targets
 * Instead of firing directly, it instead has a "charge up" time
+* This can be made with a Claw Upgrade, Hookshot, and a Master Upgrade Template in a Smithing Table
 * Same effective range as the Hookshot
 *The blocks it can grab are determined by the tag "clawshot_blocks" by default this includes iron bars, ladders, vines, cave vines, spore blossoms, glow lichen, lily pads scaffolding, pumpkins, barrels, wooden trapdoors, mangrove roots, hay blocks, spore blossoms, and any of the nether vines
-* This can be made with a Claw Upgrade, Hookshot, and a Master Upgrade Template in a Smithing Table
+* _This item can only be crafted_
 
 ## Goddess Clawshot ![clawshot_goddess](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f05fc609-7dcb-48f5-9d31-b0ff5083daab)
 * An upgraded Clawshot that has double the effective range
 * The effective range is 30 blocks
 * This can be made with a Chain Extender, Clawshot, and a Master Upgrade Template in a Smithing Table
 * Can latch onto the same blocks as the Clawshot
+* _This item can only be crafted_
 
 ## Deku Stick ![deku_stick](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/228390c7-d01f-4254-97fa-ba2f0ea8f577)
 * A large stick that can be used to bludgeon enemies 
 * If you right click the stick on a fire block or campfire you can set it on fire!
 * If the stick is on fire you can right click to instantly burn up cobwebs
+* Can be found as common loot in Villages, Sword Houses, Link's House, Song Ruins, and dungeons
 
 
 ## Lens of Truth ![lens_of_truth](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/1653e4f6-2355-4107-b6d0-82b2d2062a87)
@@ -137,20 +143,22 @@ _These items function more as useful tools for interacting with the world_
 * A pair of mitts that can be used to mine stone and dirt with the same speed as a stone equivalent
 * Can be found in Mineshafts
 * Is able to create pathways similar to a shovel by Right Clicking
+* Able to be found in Mineshafts
 
 ## Mogma Mitts ![mogma_mitts](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/c5df96f6-33cd-47f9-9e1e-2b39eb0d94aa)
 * An upgraded pair of Digging Mitts that are the equivalent of an iron tool, they do however have a quick digging speed
 * Can be crated with Digging Mitts, Master Shard, and a Master Upgrade Template at a Smithing Table
 * Is able to create pathways similar to a shovel by Right Clicking
+* _This item can only be crafted_
 
 ## Wooden Hammer ![hammer](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/cc31188c-aa89-4eb6-acda-5d91376bc4a9)
-* Let's be real, this is a gigantic hammer that has 260 durability
+* A gigantic hammer that has 260 durability
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone via Right Clicking
 * It deals 4.5 hearts with a very slow attack speed, be sure to attack carefully
 * Found in Dungeons
 
 ## Megaton Hammer ![hammer_megaton](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0be2f588-3066-41be-8640-4e7dc6687a65)
-* Let's be real, this is a gigantic metal hammer that has 520 durability
+* A gigantic metal hammer that has 520 durability
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone via Right Clicking
 * It deals 5 hearts with a very slow attack speed, be sure to attack carefully
 * Found in Bastions
@@ -173,6 +181,7 @@ These explosive items all share the function of being able to destroy weak block
 * These can be found in most structures as loot, but are also able to be crafted with 4 Iron and a Bomb Flower
 * The explosion radius is the largest of the bomb types
 * If thrown in the nether they instantly detonate 
+* Found as common loot in most structures
 
 ## Water Bomb ![water_bomb](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/480be5e5-f464-4b75-89a4-1472c9a26d5d)
 * These can be crafted with 4 nautilus shells and a regular bomb
@@ -201,7 +210,7 @@ _Each rod loses 7 durability when meleeing an entity._
 * Right click whilst in the air to safely descend downwards
 * Shift Right Click on the ground to blast a gust of air infront of you
 * Has a special interaction when right clicking the corresponding Sacred Flame
-* Found in Pillager Towers and rarely Mineshafts
+* Found in Pillager Towers, Song Ruins, and rarely Mineshafts
 
 ## Sand Rod ![sand_rod](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/17841156-091d-4684-8245-d5e838219091)
 * Shoots a line of sand of about 7 blocks infront of you!
@@ -229,10 +238,12 @@ _These items all have a function when held in your hand or offhand_
 ## Silver Scale ![scale_silver](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/c36a0ff7-1fe0-47ee-840b-5b07db80a5f7)
 * A silvery scale that when held above the water's surface gives you 3 seconds of water breathing
 * If right clicked under water it gives you a speed boost similar to a Riptide Trident
+* Can be found in Sunken Ships, Buried Treasure, or Arctic Ruins
 
 ## Golden Scale ![scale_gold](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f55981c4-7612-470b-839d-045195576397)
 * A gilded scale that when held above the water's surface gives you 8 seconds of water breathing
 * If right clicked under water it gives you a large speed boost similar to a Riptide Trident!
+* Can be found rarely in Sunken Ships, Buried Treasure, or Arctic Ruins
 
 ## Red Ring ![red_ring](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/259a6b8f-8e23-49a0-9bdd-cbad234caf76)
 * A ring that when held halves any physical damage you take
@@ -255,6 +266,7 @@ _These items are all about directly helping you in combat_
 * OoT style can only be upgraded via a Weapon Smith Villager as a level 2 trade
 * MM style can be upgraded with a Master Upgrade Template and Iron Block in a Smithing Table
 * Can be bought from Weaponsmith Villagers
+* Can be found in Sword Houses, Link's House, Pillager Outposts, Mineshafts, and as a gift from WeaponSmith Villagers
 
 ## Razor Sword ![razor_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/543f7fcf-df1f-4198-bdb7-9540023ef538)
 * An upgraded Kokiri Sword
@@ -268,18 +280,22 @@ _These items are all about directly helping you in combat_
 * An upgraded Razor Sword that deals more damage and has an impressive 1,000 durability
 * This can only be obtained by upgrading with a Razor Sword, Golden Dust, and a Master Upgrade Template at a Smithing Table
 * This sword is very enchantable, having the same enchantibility as a Golden Sword
+* _This item can only be crafted_
 
 ## Hero Sword ![sword_hero](https://github.com/user-attachments/assets/22125002-3218-4489-8974-57d70838e900)
 * An ancient sword that is able to fire Sword Beams when at full health
 * This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 15 or more total hearts
+* Can be found rarely in Sword Houses, Link Houses, or Dungeons
 
 ## White Sword ![sword_white](https://github.com/user-attachments/assets/9c292d24-c03d-4481-ae71-ea341bc62d76)
 * A mystical sword that is able to fire Sword Beams when at full health
 * This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 3 or less total hearts
+* _This item cannot be found_
 
 ## Magic Sword ![sword_magic](https://github.com/user-attachments/assets/4d021b8e-08f5-4e48-8ad9-ade6bcdaad39)
 * A magical sword that is able to fire Sword Beams when at full health
 * This sword is the final upgrade to the Hero Sword line
+* _This item cannot be found_
 
 ## Gloom Sword ![gloom_sword](https://github.com/user-attachments/assets/bad431e1-4f9c-487c-a965-909e05d4fc3b)
 * A dark sword that glows with evil power
@@ -306,7 +322,7 @@ _These items are all about directly helping you in combat_
 * The legendary sword that while at full health and Shift Right Clicking is able to shoot out a sword beam
 * Able to easily clear out Sculk and Sculk related blocks
 * This sword cannot be enchanted through normal means
-* All variants of the Master Sword are immune to being burned
+* _All variants of the Master Sword are immune to being burned_
 
 ## Tempered Master Sword ![sword_tempered](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/5aa012d3-d945-4394-9d08-487c3559f4f9)
 * Can only be obtained via upgrading the Master Sword, Master Ore, and a Master Upgrade Template with a Smithing Table
@@ -321,7 +337,7 @@ _These items are all about directly helping you in combat_
 
 ## Fierce Deity Sword ![sword_fierce](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/78a19593-c920-41b4-a6ab-2425f32a415f)
 * The ultimate weapon! It's able to slash much faster than the average sword and is able to spam sword beams
-* Can be obtained via having the True Master Sword and upgrading it with Fierce Deity Shards
+* Can be obtained via crafting the True Master Sword surrounded by Deity Shards
 * Sword beams cost hunger to cast, while empty on hunger you are unable to shoot them
 
 ## Deku Shield ![deku_shield](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4d5a452f-a1d1-4fbb-9610-c18f344d01d1)
@@ -334,9 +350,15 @@ _These items are all about directly helping you in combat_
 * You are able to craft this shield with Master Ore, A Shield, and a Master Upgrade Template
 
 ## Mirror Shield ![mirror_shield](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/9aba80a6-6819-4dba-8f56-f2bcc4c1ee13)
-* A magical shield that is able to reflect projectiles!
+* A magical shield that is able to reflect some projectiles!
 * This shield reflects most non-physical projectiles including Fireballs, Snowballs, Potions, and Wither Skulls
 * This shield is unable to reflect the following projectiles Arrows (any form), Tridents, Boomerangs, and the Deku Leaf gust projectiles. This is controlled by the tag "cannot_reflect".
 * It however takes extra damage from any physical attacks you may block
 * It can be found rarely in Desert Pyramids or End Cities
-* You are able to craft this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template
+* You are able to forge this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template in a Smithing Table
+
+## Balanced Mirror Shield ![balanced_mirror_shield](https://github.com/user-attachments/assets/39a39852-2da7-42be-8b20-5d92548d43bd)
+* A perfected shield that can reflect all projectiles
+* This shield is perfectly made for combat and does not receive any penalty for blocking physical attacks
+* It must be forged with Refined Master Ore, Mirror Shield, and a Master Upgrade Template in a Smithing Table 
+* _This item can only be crafted_
