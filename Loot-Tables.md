@@ -8,6 +8,7 @@ All loot percentages from structures can be found here
 * Light Arrow 8%
 * Lens of Truth 10%
 * Hero's Bow 12%
+* Hero Sword 5%
 * Blue Potion 12%
 * Boomerang 15%
 * Stamina Potion 30%
@@ -121,6 +122,12 @@ All loot percentages from structures can be found here
 * Fire Arrow 55%
 * Ice Arrow 55%
 * Lightning Arrow 65%
+* Dark Hat 10%
+* Dark Tunic 8%
+* Dark Pants 10%
+* Dark Boots 10%
+* Gloom Clump 10%
+* Gloom Container 1%
 
 ## End Cities
 * Deity Shard 3%
@@ -162,7 +169,9 @@ These are all the items that pertain to Villages and Villagers
 * Goron Tunic 15%
 * Zora Tunic 16%
 * Deku Shield 45%
-* Champion Tunic 45%
+* Hylian Hood 34%
+* Hylian Trousers 65%
+* Champion's Tunic 45%
 * Kokiri Boots 55%
 * Kokiri Pants 65%
 * Kokiri Hat 65%
@@ -212,8 +221,12 @@ This list contains the Item being sold, the price of the item, and the level req
 * Deku Mask, 20 Emeralds, Level 4
 * Goron Mask, 22 Emeralds, Level 5
 * Zora Mask, 28 Emeralds, Level 5
+* Postman's Hat, 35 Emeralds, Level 5
 
-
+## Wandering Trader
+* Spooky Mask, 16 Emeralds, Rare Trade
+* Gerudo Mask, 12 Emeralds, Rare Trade
+* Skull Mask, 13 Emeralds, Rare Trade
 
 ***
 
