@@ -16,6 +16,8 @@ Here are some useful links, pertaining to the mod.
 
 [Armor](https://github.com/Kamtheman56/Zelda_Mod/wiki/Armor): Info on every piece of armor in the mod.
 
+[Mobs](https://github.com/Kamtheman56/Zelda_Mod/wiki/Mobs): Info on all of the mobs added in this mod.
+
 [Structures](https://github.com/Kamtheman56/Zelda_Mod/wiki/Structures-and-World-Generation): Every structure, where they can generate, and world generation things like Bomb Flowers and Master Ore.
 
 [Spoilers](https://github.com/Kamtheman56/Zelda_Mod/wiki/Spoilers): It's a secret to everyone!
