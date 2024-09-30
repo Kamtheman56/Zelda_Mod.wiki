@@ -352,7 +352,7 @@ _These items are all about directly helping you in combat_
 ## Mirror Shield ![mirror_shield](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/9aba80a6-6819-4dba-8f56-f2bcc4c1ee13)
 * A magical shield that is able to reflect some projectiles!
 * This shield reflects most non-physical projectiles including Fireballs, Snowballs, Potions, and Wither Skulls
-* This shield is unable to reflect the following projectiles Arrows (any form), Tridents, Boomerangs, and the Deku Leaf gust projectiles. This is controlled by the tag "cannot_reflect".
+* This shield is **unable to reflect** the following projectiles Arrows (any form), Tridents, Boomerangs, and the Deku Leaf gust projectiles. This is controlled by the tag "cannot_reflect".
 * It however takes extra damage from any physical attacks you may block
 * It can be found rarely in Desert Pyramids or End Cities
 * You are able to forge this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template in a Smithing Table
