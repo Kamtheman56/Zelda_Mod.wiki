@@ -35,11 +35,11 @@ After this locate a Wisdom Temple found in Mangrove Swamp biomes. Once you have 
 
 Next you'll want to locate a Power Temple found exclusively in the Nether. Once you have platformed your way to the top of this temple, you'll find the Power Flame. Right click this flame to receive Smite 3 the final enchantment.
 
-Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams. The improved sword beams deal 4 damage.
+Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. The previous enchantments now become Smite III, Sweeping Edge III, and Looting III. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams. The improved sword beams deal 4 damage.
 
 # Creating the Reforged Sword
-This is an arduous task that can be used to create an even more powerful sword than the True Master Sword. However this process requires a lot of materials and there's no reverting it once you start!
-To begin you must first break the Master Sword. This can be done by depleting it's durability in any way. The easiest way to do so is to clear out Sculk related blocks to quickly drain it's durability. Doing so will give you the Damaged Master Sword a bit of a decayed blade with weak attack power, it is from this point onward unable to fire sword beams until the final upgrade. After this you must break the Damaged Master Sword in a similar method to above, doing so will give you the Master Dagger.
+This is an arduous task that can be used to create an even more powerful sword than the True Master Sword. This process requires a lot of work and once you start the forging process it is impossible to go back!
+To begin you must first break the Master Sword. This can be done by depleting it's durability in any way. The easiest way to do so is to clear out Sculk or Gloom related blocks to quickly drain it's durability. Doing so will give you the Damaged Master Sword a bit of a decayed blade with weak attack power, it is from this point onward unable to fire sword beams until the final upgrade. After this you must break the Damaged Master Sword in a similar method to above, doing so will give you the Master Dagger.
 
 From this point onwards we will be combining the Master Dagger variants with multiple materials until the final upgrade.
 
@@ -56,7 +56,7 @@ The third upgrade is a bit different, requiring the Gilded Sword and 7 Master Or
 ![streamlined](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/1bf25300-cba5-4d44-bbb1-ef33121366cf)
 
 The final upgrade is quite expensive. Requiring 4 blocks of netherite, a netherite sword, and 3 Refined Master Ore. 
-This being the last upgrade makes it such an expensive one! The Sword deals 15 damage, has double the swing speed of a regular sword, and is able to cast Omega Sword Beams. The Omega Sword Beams call lightning down on whomever they hit! This sword is unbreakable.
+This being the last upgrade makes it such an expensive one! The Sword deals 15 damage, has double the swing speed of a regular sword, and is able to cast Omega Sword Beams. The Omega Sword Beams call lightning down on whomever they hit! This sword is unbreakable. The Reforged Sword is able to be enchanted in a way similar to that of the Golden Master Sword. By swinging it through the three Goddess Flames you are able to enchant it with the following enchantments: Courage Flame for Knockback III, Wisdom Flame for Fire Aspect III, and Power Flame for Sharpness III.
 
 ![Reforged_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4b182e35-cb09-4162-9153-68369ee78c87)
 
@@ -95,5 +95,7 @@ This mask is a bit unique in terms of function as there aren't any descriptions 
 * Pig: Right clicking a pig will play a spooky sound and transform it into a Pork Block. This block can be right clicked to play an oink!
 * Creeper: Right clicking a Creeper causes it to ignite and be sent skyward. It will shortly explode in the air if done in an open enough area. Be careful to not do this indoors.
 * Villager: Right clicking a Villager causes it to revert back into a child. It's professions are kept and remembered.
+* Creeper: Ignite this mob and send it flying upward like a firework. Be careful as this explosion can still explode blocks.
+* RabbitL: Right click to delete this mob from the world. How cruel :(
 * Any other mob: Right clicking causes them to be lit on fire. Perhaps more effects will be added in the future?
 
