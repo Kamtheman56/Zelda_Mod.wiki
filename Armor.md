@@ -46,6 +46,9 @@ _This contains info on what all of the armors do and some tips on how to use the
 ## Hylian Hood
 * A simple cloth hood that provides a small defense bonus
 
+## Hylian Trousers
+* Simple brown pants made of cloth. They can be crafted with Kokiri Pants and Brown Dye.
+
 ## Water Dragon's Scale
 * A sidegrade for the Zora Tunic, this scale allows you to crouch to get a boost while swimming underwater
 * Boosting consumes oxygen whilst underwater
