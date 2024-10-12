@@ -7,7 +7,7 @@ _These items all fire some sort of projectile!_
 
 ## Slingshot ![slingshot](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/52325c95-7761-4537-ba80-1a5af6dee28e)
 * An item that can shoot various seeds!
-* Bomb Flower Seeds work as makeshift explosives
+* Bomb Flower Seeds work as non-griefable explosive rounds
 * Deku Nuts deal the most damage when shot, but are a bit heavier
 * All vanilla seeds behave the same, dealing the same amount of damage
 * The seeds are able to activate all button types
