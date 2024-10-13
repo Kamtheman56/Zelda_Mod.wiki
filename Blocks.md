@@ -128,8 +128,9 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 
 ## Jars
 * A storage container that can easily be broken with any sword or projectile
+* When broken drops all of it's contents, but the jar itself can be collected with a Silk Touch pickaxe
 * Can hold up to one stack or 64 items
-* Comes in Brown, Red, Blue, and Lime variants
+* Comes in all 16 colors!
 * Crafted with a Flower Pot and the respective dye
 
 # Ocarina Blocks
@@ -248,8 +249,9 @@ _Blocks that don't quite have a category._
 
 ## Time Bricks
 * A blue type of brick that can be crafted with any Stone Brick variant and Blue Dye.
-* Comes in all of the regular types of blocks you would expect. Including Cracked, Mossy, Stairs, and Slabs.
+* Comes in all of the regular types of blocks you would expect. Including Cracked, Mossy, Stairs, Walls, and Slabs.
 * Requires a Pickaxe to mine
+* Variants are made the exact same way as Vanilla Stone Bricks are handeled
 
 ## Gloom Vein
 * A decorative gloom block similar to Sculk Veins
