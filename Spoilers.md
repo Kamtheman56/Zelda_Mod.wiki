@@ -96,6 +96,7 @@ This mask is a bit unique in terms of function as there aren't any descriptions 
 * Creeper: Right clicking a Creeper causes it to ignite and be sent skyward. It will shortly explode in the air if done in an open enough area. Be careful to not do this indoors.
 * Villager: Right clicking a Villager causes it to revert back into a child. It's professions are kept and remembered.
 * Creeper: Ignite this mob and send it flying upward like a firework. Be careful as this explosion can still explode blocks.
-* RabbitL: Right click to delete this mob from the world. How cruel :(
+* Rabbit: Right click to delete this mob from the world. How cruel :(
+* Snow Golems: Right clicking one causes them to die leaving behind a Clay Pumpkin.
 * Any other mob: Right clicking causes them to be lit on fire. Perhaps more effects will be added in the future?
 
