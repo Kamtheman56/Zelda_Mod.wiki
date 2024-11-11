@@ -81,7 +81,7 @@ This mask is obtained similarly to the Romani Mask. Simply crouch + right click 
 Simply right click a Wither Skeleton with a Wither Skeleton Skull to obtain this mask. This challenge is a bit more difficult than the others, so you'd be wise to wear armor!
 
 ## Gibdo Mask
-The final mask with a special obtaining method. This mask is obtained very similarly to curing a Zombie Villager. By splashing a Husk with a Potion of Weakness and right clicking it with a Golden Apple, the Husk will transform into the Gibdo Mask.
+The final mask with a special obtaining method. This mask is obtained very similarly to curing a Zombie Villager. By splashing a Husk with a Potion of Weakness and right clicking it with any Music Disc, the Ocarina, or any Goat Horn and the Husk will transform into the Gibdo Mask. Doing this with the Ocarina will play the Song of Healing!
 
 # Mask of Truth 
 This mask grants the hidden effect of Luck 2 whilst worn. Happy hunting!
@@ -97,6 +97,6 @@ This mask is a bit unique in terms of function as there aren't any descriptions 
 * Villager: Right clicking a Villager causes it to revert back into a child. It's professions are kept and remembered.
 * Creeper: Ignite this mob and send it flying upward like a firework. Be careful as this explosion can still explode blocks.
 * Rabbit: Right click to delete this mob from the world. How cruel :(
-* Snow Golems: Right clicking one causes them to die leaving behind a Clay Pumpkin.
+* Snow Golems: Right clicking one causes them to perish leaving behind a Clay Pumpkin.
 * Any other mob: Right clicking causes them to be lit on fire. Perhaps more effects will be added in the future?
 
