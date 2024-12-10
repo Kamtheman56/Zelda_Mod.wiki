@@ -49,19 +49,21 @@ _These items all fire some sort of projectile!_
 ### Fire Arrows![fire_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f57a32ab-526b-4fb4-b521-9b3cb164cf15)
 * These magical arrows are able to light enemies on fire, blocks, and melt through ice
 * They deal 1.5 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
+* Can be crafted with Fire Chu Jelly and an arrow
 * Can be found in most structures and as a rare Skeleton Drop
 * Obtainable as a rare bartering trade from Piglins
 
 ### Ice Arrows ![ice_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/054ed6d6-aeaf-4ee3-8b7d-1cb4706ea8b6)
 * These magical arrows are able to generate platforms of ice if shot into water. These platforms will not stay long and will disappear after a while
 * They deal 1.5 hearts of damage and give enemies the frozen status (_same as being in powdered snow_) for 2 seconds
-* These deal the most damage to snow golems
+* Can be crafted with Ice Chu Jelly and an arrow
 * Can be found in most structures and as a rare Skeleton drop
 
 ### Lightning Arrows ![lightning_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/43463e49-e79e-4903-8ac7-a5915c7fe42e)
 * These arrows function best if fired when raining or if the target is in the water. If so they will deal increased electrical damage
 * If fired during rain or a thunderstorm whilst the sky is visible will summon a bolt of lightning where this arrow lands
 * They deal 1.5 hearts of damage unless striking an enemy in the water in which case they will deal around 5
+* Can be crafted with Electric Chu Jelly and an arrow
 * Can be found in most structures and as a rare Skeleton drop
 
 ### Bomb Arrows ![bomb_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/76eece0f-b9d0-43d9-8acc-65999e675f2d)
