@@ -219,6 +219,26 @@ _Each rod loses 7 durability when meleeing an entity._
 * Removes no durability when digging sand!
 * Effective at digging sand
 * Found in Desert Pyramids
+# Bag Items
+_Convenient storage containers for all of your extra items. These can only be obtained via the Mysterious Trader. These items all come in Small, Medium, and Large Varieties._
+
+## Bomb Bags ![bomb_bag_alt](https://github.com/user-attachments/assets/545e1c31-d9cd-4b38-9549-16e0d2a54466)
+* A handy bag used for storing many bombs!
+* Can be right clicked to toss a bomb if you have any stored inside of it
+* Can be Shift + Right Clicked to change the stack of items currently selected inside
+* Can hold any combination of Water Bombs, Bomb Flowers, or regular Bombs
+* The small variant can hold 64 items, medium 96 items, and the large variant 128
+
+## Quivers ![quiver_full](https://github.com/user-attachments/assets/3903c7b1-83d3-45f8-840c-dd9d7efabb2d)
+* A handy item used for storing all kinds of arrows!
+* Can be shift right clicked to swap currently selected arrow type
+* The small variant can hold 144, medium 208, and large 448
+* **There is a current bug causing these to visually glitch while using the Supplementaries Mod**
+
+## Wallets ![wallet_small](https://github.com/user-attachments/assets/90576898-5d6b-4621-8b46-64487722a112)
+* A quality pouch used for storing all kinds of money!
+* Can be used to store all emerald type items as well as Korok Seeds
+* The small variant can hold 144, medium 272, and large 512
 
 # Held Items
 _These items all have a function when held in your hand or offhand_
