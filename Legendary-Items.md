@@ -42,6 +42,10 @@ _These items all fire some sort of projectile!_
 * When combined with the Hawkeye any arrows fired from this Bow are perfectly straight with no randomness
 * Can be found in Dungeons, Jungle Temples, Pillager Mansions, or rarely in Village Chests
 
+## Reinforced Hero's Bow ![reinforced_bow](https://github.com/user-attachments/assets/abf9e950-8871-443c-8078-dcd252099424)
+* An upgraded Hero's Bow that has increased durability and fires arrows faster
+* Can only be crafted via a Master Upgrade Template, Hero's Bow, and Refined Master Ore in a Smithing Table
+
 ### Fire Arrows![fire_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f57a32ab-526b-4fb4-b521-9b3cb164cf15)
 * These magical arrows are able to light enemies on fire, blocks, and melt through ice
 * They deal 1.5 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
@@ -218,7 +222,31 @@ _Each rod loses 7 durability when meleeing an entity._
 * Found in Desert Temples
 * Removes no durability when digging sand!
 * Effective at digging sand
+* Has a special interaction with Courage Flames
 * Found in Desert Pyramids
+
+## Inferno Rod ![rod_inferno](https://github.com/user-attachments/assets/ca0933d8-a7c4-4b82-b28b-c585dd0266c0)
+* Conjure a flamethrower like inferno infront of you by holding right click!
+* Can only be crafted via a Master Upgrade Template, Fire Rod, and Refined Master Ore in a Smithing Table
+* Has a special interaction when right clicking the corresponding Sacred Flame
+
+## Blizzard Rod ![rod_blizzard](https://github.com/user-attachments/assets/51208e11-c8da-4b8c-a14f-fd2f39170104)
+* An upgraded Ice Rod that is able to shoot three icy blasts instead of one
+* Can only be crafted via a Master Upgrade Template, Ice Rod, and Refined Master Ore in a Smithing Table
+* Has a special interaction when right clicking the corresponding Sacred Flame
+
+## Hurricane Rod ![rod_hurricane](https://github.com/user-attachments/assets/27da8b84-8f25-4f74-979a-9cf81bc89dbd)
+* An upgraded Tornado Rod that while on the ground can shoot you upwards about 14 blocks, this gives you a small amount of slow fall at the peak!
+* Right click whilst in the air to safely descend downwards
+* Shift Right Click on the ground to blast a gust of air infront of you
+* Can only be crafted via a Master Upgrade Template, Tornado Rod, and Refined Master Ore in a Smithing Table
+* Has a special interaction when right clicking the corresponding Sacred Flame
+
+## Sandstorm Rod
+* An upgraded Sand Rod that has increased durability and mines sand type blocks much faster
+* Has a special interaction with Courage Flames
+* Can only be crafted via a Master Upgrade Template, Sand Rod, and Refined Master Ore in a Smithing Table
+
 # Bag Items
 _Convenient storage containers for all of your extra items. These can only be obtained via the Mysterious Trader. These items all come in Small, Medium, and Large Varieties._
 
