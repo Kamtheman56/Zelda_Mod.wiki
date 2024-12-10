@@ -4,60 +4,75 @@ _These are all the miscellaneous items located in the mod, from treasures to pot
 Wonderous and rare treasures that can be found throughout the world
 
 ## Blue Emerald 
-
-* Currently unobtainable in survival
-* Can be used to craft Blue Emerald Blocks and will have a use in the future
+* A unique currency that can only be obtained via the Mysterious Trader 
+* Worth 5 Emeralds
+* Able to be obtained via trading Korok Seeds and is unable to be crafted
+* Can be used to craft Blue Emerald Blocks
 
 ## Red Emerald 
+* A unique currency that can be obtained via crafting 4 Blue Emeralds together
+* Worth 20 Emeralds
+* Can be used to craft Red Emerald Blocks
 
-* Currently unobtainable in survival
-* Can be used to craft Red Emerald Blocks and will have a use in the future
+## Purple Emerald
+* A unique currency that can be obtained via crafting 2 Red Emeralds and 2 Blue Emeralds together
+* Worth 50 emeralds
+* Can be used to craft Purple Emerald Blocks
+
+## Silver Emeralds
+* A unique currency that can be obtained via crafting 2 Purple Emeralds together
+* _Worth 100 Emeralds!_
+* Can be used to craft Silver Emerald Blocks
+
+## Gold Emeralds
+* A unique currency that can be obtained via crafting 3 Silver Emeralds together
+* _Worth 300 Emeralds!!_
+* Can be used to craft Gold Emerald Blocks
 
 ## Master Shard 
-
 * A fragment of Master Ore that can only be obtained via mining Master Ore in the world
 * Can be used to duplicate Master Upgrade Templates
 
 ## Master Ore* 
-
 * A refined clump of Master Shards that can be used for upgrading items within the mod
 * Can only be made with 4 Master Shards and 5 Diamonds in a Crafting Table
 * *_Not to be confused with the actual block, this is an item_
 
 ## Refined Master Ore 
-
 * Further refined Master Ore that is used for upgrading only the top quality items
 * Can only be crafted with three Master Shards, Master Ore, three Netherite Scraps, and a Netherite Ingot
 
 ## Gold Dust 
-
 * A refined gilded dust that can only be found via archaeology as rare loot from Trail Ruins
 * This can be used to upgrade the Razor Sword into the Gilded Sword
 
 ## Chain Extender 
-
 * Can be used to upgrade the Hookshot into the Longshot 
 * Can be used to upgrade the Clawshot into the Goddess Clawshot
 * Can be found via fishing as a treasure or rarely from slaying Pillagers
 
 ## Claw Upgrade 
-
 * Can be used to upgrade the Hookshot into the Clawshot
 * Can be found via fishing as a treasure, archaeology, or rarely from slaying Pillagers
 
 ## Deity Shard 
-
 * A fragment of the Fierce Deity Sword it can only be found in Ancient Cities with a 1% chance
 * Can use 8 surrounding the True Master Sword to craft the Fierce Deity Sword
 
 ## Bomb Flower Seeds 
-
 * A odd seed that can be planted to grow Bomb Flowers
 * These work just like any crop and must be planted near water to grow
 * Can be found from breaking Wild Bomb Flowers or rarely from fishing as junk
 
-## Master Upgrade Templates
+## Chu Jellies
+* These delicious looking jellies are dropped from all variety of Chuchus
+* The normal and ice variants are able to be consumed to extinguish the player if they're on fire
+* Fire jelly can be consumed to remove any frost (powdered snow effect) from the player
+* Fire jelly can be used to craft a Heart Potion by surrounding a Glass Bottle in a crafting square
+* Electric jelly can be consumed for a small amount of hunger and a 60% chance for Speed I for 6 seconds
+* All variants can be used to craft Chu Blocks
 
+## Master Upgrade Templates
 * The only way to upgrade items in the mod! 
 * Can be found rarely from fishing or from archaeology in Trail Ruins
 * Can be duplicated with one Cobblestone and seven Master Shards in a Crafting Table
