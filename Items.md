@@ -66,6 +66,7 @@ Wonderous and rare treasures that can be found throughout the world
 
 ## Chu Jellies
 * These delicious looking jellies are dropped from all variety of Chuchus
+* Each variant can be crafted with an arrow to create the matching Magical Arrow Type
 * The normal and ice variants are able to be consumed to extinguish the player if they're on fire
 * Fire jelly can be consumed to remove any frost (powdered snow effect) from the player
 * Fire jelly can be used to craft a Heart Potion by surrounding a Glass Bottle in a crafting square
