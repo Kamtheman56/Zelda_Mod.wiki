@@ -181,6 +181,10 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Can be sold by Fletcher Villagers as a level 5 trade 
 * _This mask is not required to craft the Fierce Deity Mask_
 
+## Korok Mask
+* Koroks instantly trust you and begin to follow you around
+* This affect is not applied whilst in Creative Mode
+
 
 # Boss Masks
 These masks are necessary for creating the Fierce Deity Mask. The masks themselves have no effect and are unable to be worn, think of them more like trophies. All of these recipes are shapeless and must be made in a Crafting Table.
