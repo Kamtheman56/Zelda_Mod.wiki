@@ -4,7 +4,8 @@ Located here are all of the mobs that are in Legendary Armory.
 ![Deku Scrubs keyart s](https://github.com/user-attachments/assets/da2925d5-76b5-43ab-830f-faab318f5f41)
 
 
-Deku Scrubs are wooded creatures that are considered hostile to the player and will attack from afar if engaged. These mobs do not spawn naturally in the world and can only be found in the Note Ruins. They are fond of any Deku Flower type block and will seek them out when available. Deku Scrubs are known to not like wolves and will run from them if nearby. They come in two varieties the green variant is the default and is known as a "Deku Scrub", whilst the red variant is a bit heartier and is known as a "Mad Scrub". Wearing a Deku Mask makes these mobs very curious, they'll begin following the player and are no longer hostile. Their individual stats are listed below.
+Deku Scrubs are wooded creatures that are considered hostile to the player and will attack from afar if engaged. They are fond of any Deku Flower type block and will seek them out when available. Deku Scrubs are known to not like wolves and will run from them if nearby. Deku Scrubs are also known to have a lifelong rivalry with Koroks and are known to hunt them down. They come in two varieties the green variant is the default and is known as a "Deku Scrub", whilst the red variant is a bit heartier and is known as a "Mad Scrub". Wearing a Deku Mask makes these mobs very curious, they'll begin following the player and are no longer hostile. Their individual stats are listed below.
+* Deku are able to spawn in Dark Forest, Swamp, and Mangrove Swamp Biomes.
 * Deku Scrub: 3 Hearts, Knockback Resistance 8%, Attack Damage 2 Hearts
 * Mad ScrubL 6 Hearts, Knockback Resistance 8%, Attack Damage 4 Hearts, Armor 8
 
@@ -20,7 +21,37 @@ These armored foes are tough as nails and are considered a moderate challenge. T
 # Keese
 ![Keese keyart s](https://github.com/user-attachments/assets/291a2bac-75dd-427f-bfe2-68fa85458e22)
 
-These winged baddies are a weak mob that is more of a pest than anything else. Keese will circle any enemy before attempting to dive bomb following by rapid weak hits. These enemies are incredibly frail and work best in large groups, beware when they swarm you! Keese do not naturally spawn and can only be found in Chasms. Their stats are listed down below.
-* Keese: 1 Heart, Knockback Resistance -4%, Attack Damage, 1 Heart, Attack Knockback .8%
+These winged baddies are a weak mob that is more of a pest than anything else. Keese will circle any enemy before attempting to dive bomb following by rapid weak hits. These enemies are incredibly frail and work best in large groups, beware when they swarm you! Their stats are listed down below.
+* Keese are able to spawn naturally in the world below Y Level 15 in the following biomes: Forests, Flower Forests, Birch Forests, Old Growth Birch Forests, Dark Forests, Grove, and Plains biomes. 
+* Keese: 1 Heart, Knockback Resistance -4%, Attack Damage 1 Heart, Attack Knockback .8%
+
+# Chuchus 
+![Chuchu](https://github.com/user-attachments/assets/8664272f-bdb9-4dec-8306-76b956d38839)
+
+These sentient jellies are a mid tier mob very similar to slimes. Chus will try to overwhelm you by using group tactics as just like with slimes, when slain they will split into smaller versions of themselves. Chus come in four different varieties including Blue, Fire, Ice, and Electric with each having their own differences. 
+* Blu Chus are able to spawn in _Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Dark Forest, and Plains biomes._ These chus have no special attributes but are the most common!
+* Fire Chus spawn exclusively in the Nether in _Nether Wastes, Soul Sand Valleys, Crimson Forests, Warped Forests, and Basalt Deltas._ Fire Chus are able to set the player on fire if coming into direct contact with them.
+* Ice Chus spawn in _Snowy Plains, Ice Spikes, Frozen Peaks, Jagged Peaks, Snowy Slopes, Frozen Oceans, Deep Frozen Oceans, Groves, Frozen Rivers, Snowy Taigas, and Snowy Beaches_. When coming into contact they will apply the same effect as being submerged in Powdered Snow.
+* Electric Chus the final variant spawn exclusively in _Desert and Badlands biomes._ These creatures apply slowness when coming into contact with them, making them dangerous in large groups!
+* Each chu drops a specific jelly that can be used for potions, blocks, eaten, as well as crafting elemental arrows! 
+
+* Chu Stats: 3 Hearts + _Size_, Attack Damage 1 Heart + _Size_
+
+
+# Skulltula
+![Skulltula keyart](https://github.com/user-attachments/assets/851e7351-44dc-4e59-bb1b-2d6b57d3ae77)
+
+Armored with the skulls of their victims, Skulltula make for resiliant foes. These foes are akin to Spiders except they are hostile regardless of the time of day. Their stats are listed below.
+* Skulltula spawn in the following biomes below Y 15 Forests, Flower Forests, Birch Forests, Old Growth Birch Forests, Dark Forests, Grove, and Plains biomes. 
+* Skulltula Stats: 14 Hearts, Knockback Resistance .8, Attack Damage 2.5, Armor 8
+
+# Koroks
+![Korok keyart](https://github.com/user-attachments/assets/08f4b864-4881-47d2-99d7-9d9b0ae65d76)
+
+Koroks are mysterious forest dwelling beings that dwell rarely in the natural world. Koroks are fond of sweet treats and when offered them will mysteriously conjure a Korok Seed from "somewhere". Koroks have two tiers of items they like, being "Small" and "Large". Small items will grant the player a singular seed before needing to wait to give the Korok another treat. Large items grant the player three Korok Seeds before needing to wait. Koroks can be lured if holding an Apple or Cookie as they are unable to resist the sweet aroma. They come in seven different varieties including Oak, Birch, Acacia, Dark, Cherry, Jungle, and Mushroom. Koroks have also been known to dance if given the opportunity to! Koroks are able to spawn rarely in a variety of biomes.
+
+* Small Items: Sugar, Honeycombs, Honey Bottles, Cookies, Apples, and Melon Slices
+* Large Items: Golden Apples, Cake, Enchanted Golden Apples, and Super Mushrooms
+* Can spawn in Savanna, Windswept Savanna, Savanna Plateau, Desert, Windswept Hills, Birch Forest, Old Growth Birch Forest, Snowy Slopes, Cherry Grove, Jungle, Sparse Jungle, Bamboo Jungle, Swamp, Mushroom Fields, Plains, and Forest biomes.
 
 _More to come!_
