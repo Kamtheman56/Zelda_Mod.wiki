@@ -184,6 +184,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 ## Korok Mask
 * Koroks instantly trust you and begin to follow you around
 * This affect is not applied whilst in Creative Mode
+* Can be found in Forest Havens or obtained from the Mysterious Trader
 
 
 # Boss Masks
