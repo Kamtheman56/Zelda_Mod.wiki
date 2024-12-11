@@ -52,9 +52,12 @@ This house is a replica of Link's house from Botw and Totk. Outside you can find
 
 When first entering the house there are stairs located to your right. Underneath the stairs is a stockpile of chests and barrels that contain some loot. The barrels pull from the Fletcher Villager loot table and are likely to contain magical arrow types. The chest pulls from a separate loot table that is more likely to contain multiple arrow types. 
 
-As you go up the stairs you will notice a bed with a chest next to it. The chest contains a Champion's Tunic, Kokiri Pants, and matching boots. If you dig under the bed area there is a hollowed out room containing a Kokiri Sword (OoT) inside a sword pedestal.
+As you go up the stairs you will notice a bed with a chest next to it. The chest can contain some starting gear as well as rarely a Kokiri Tunic or Champion's Tunic. If you dig under the bed area there is a hollowed out room containing a Kokiri Sword or Hero Sword inside a sword pedestal.
 
 If you head out back there is a small room likely to contain food and more arrows. There is also a chance for there to be a well near the back of the house. At the very bottom of the well there is a wall made up of Secret Stone that you can detonate to unlock a hidden chest. This pulls from it's own loot table. It's likely to contain Stamina Potions, Heart Potions, fishing rods, emeralds, slingshots, and arrows.
+
+# Forest Haven
+A large forest structure that is home to the Koroks. This large structure is incredibly rare and can only spawn in biomes marked as Forests. This forest is home to many chests as well as many Koroks. Inside of the homes there is a good chance to find a secret lurking underneath the carpets.
 
 # Tower
 This tower is not unlike the ones seen in Breath of the Wild, coming in 6 different variations this tower hosts treasure atop it.
@@ -73,6 +76,12 @@ A poor abandoned clock tower, it's almost as if it's wreckage from some kind of 
 ![clock tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/bf0bbaa5-b5d9-433d-bfcb-60ce3ff7ba02)
 
 Located within the basement there's a chance for a secret extra room to spawn. This room is blocked off by secret stone and has a high chance to contain Gold Dust.
+
+
+# Note Ruins
+An overgrown ruins that is host to many Deku. Outside there are ruins that contain some kind of music related block, including Note Stones and Sun Stones. There are generally Deku Flowers and a Monster Spawner containing Deku nestled under the outside ruins. Following a path there is a wooded fortress presumably built by the Deku themselves. This fortress contains three floors with the basement generally having a high chance of spawning an Ocarina in the chest. Atop the fortress there is a chest that has a high chance to spawn a Heart Container. You are able to find Deku Leaves, Tornado Rods, Kokiri Armor, Deku Shields, Sticks, Nuts, Slingshots, and the Ocarina here.
+
+
 
 # The Master Sword Pedestal
 This Legendary sword can only be found in biomes marked as Jungle Biomes. Again should work for any modded biomes.
