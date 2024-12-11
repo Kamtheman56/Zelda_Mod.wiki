@@ -81,13 +81,14 @@ This mask is obtained similarly to the Romani Mask. Simply crouch + right click 
 Simply right click a Wither Skeleton with a Wither Skeleton Skull to obtain this mask. This challenge is a bit more difficult than the others, so you'd be wise to wear armor!
 
 ## Gibdo Mask
-The final mask with a special obtaining method. This mask is obtained very similarly to curing a Zombie Villager. By splashing a Husk with a Potion of Weakness and right clicking it with any Music Disc, the Ocarina, or any Goat Horn and the Husk will transform into the Gibdo Mask. Doing this with the Ocarina will play the Song of Healing!
+This mask is obtained very similarly to curing a Zombie Villager. By splashing a Husk with a Potion of Weakness and right clicking it with any Music Disc, the Ocarina, or any Goat Horn and the Husk will transform into the Gibdo Mask. Doing this with the Ocarina will play the Song of Healing!
+
+## Korok Mask
+This mask is obtained very similarly to the Gibdo Mask, in that by splashing a Korok with a regeneration potion and right clicking it with the Ocarina it will transform into the Korok Mask. Doing this will play Saria's Song!
 
 # Mask of Truth 
 This mask grants the hidden effect of Luck 2 whilst worn. Happy hunting!
 
-## Mask Trader
-The Mask Trader can be obtained by placing a Mask Block next to an eligible Villager. Doing so will transform it into the Mask Trader and allow you to purchase Masks from him.
 
 # Majora's Mask
 This mask is a bit unique in terms of function as there aren't any descriptions for it in game. This mask allows you to fly with a speed much faster than Creative Mode's flight. When taking this mask off mid flight it will briefly give you blindness and send you safely to the nearest spot on the ground. Wearing this Mask makes you take double damage to any magic based damage. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
