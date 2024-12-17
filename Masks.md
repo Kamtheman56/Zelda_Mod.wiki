@@ -52,6 +52,14 @@ _This page contains info on the many masks included in the mod. The masks must b
 * This mask has a 1% chance to spawn in Ancient Cities 
 * _The method for obtaining this is currently WIP and will be changed in the future_
 
+# Starter Masks
+_These masks are just made to be easy to obtain in order to summon the Mask Trader easier! They have no effect and are purely aesthetical. These masks are not necessary for creating the Fierce Deity Mask._
+
+All of these masks can be found in the Clock Tower structure or be purchased from the Wandering Trader as a rare trade.
+* Gerudo Mask
+* Skull Mask
+* Spooky Mask
+
 # Masks
 _This is where the rest of the masks lie. They are not as complex as the transformation masks, but they do all grant some unique feature or use while worn! There are no duds here._
 
