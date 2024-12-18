@@ -66,6 +66,9 @@ The Fierce Deity Sword is the ultimate sword within the mod and is incredibly ha
 
 This sword is crafted with the True Master Sword in the middle surrounded by 8 Fierce Deity Shards in a Crafting Table. This sword has double the attack speed of an average sword and is able to spam sword beams at the cost of hunger. This sword is unbreakable.
 
+# Magic Boomerang
+To obtain this mighty weapon you must give an Allay your regular Boomerang. Doing so will cause it to transform into the magical variant.
+
 # Obtaining special Masks
 
 ## Romani Mask
