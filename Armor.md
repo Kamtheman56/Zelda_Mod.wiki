@@ -4,30 +4,30 @@ _This contains info on what all of the armors do and some tips on how to use the
 ## Kokiri Armor
 * The essential outfit for any adventurer!
 * Complete with boots, hat, and pants
-* This armor can be repaired with green wool in an anvil
 * Slightly weaker than Chainmail but stronger than Leather
 * Can be crafted with a piece of matching Leather Armor and the respective colored Wool
+* This armor can be repaired with green wool in an anvil
 
 ## Zora Armor
 * While wearing the tunic this armor grants you water breathing
 * Comes complete with a matching hat! The hat is only an aesthetic choice
 * Matching hat can be crafted with a Kokiri Hat and Blue Dye
-* This armor can be repaired with nautilus shells in an anvil
 * Slightly weaker than Chainmail but stronger than Leather
+* This armor can be repaired with Nautilus Shells in an anvil
 
 ## Goron Armor
 * While wearing the tunic this armor grants you fire resistance
 * Also has a matching hat! Again this is only an aesthetical choice
 * Matching hat can be crafted with a Kokiri Hat and Red Dye
-* This armor can be repaired with magma cream in an anvil
 * Slightly weaker than Chainmail but stronger than Leather
+* This armor can be repaired with Magma Cream in an Anvil
 
 ## Dark Armor
 * A mysterious dark armor set that grants immunity to Gloom. 
 * The full set grants a bonus to movement speed at night
 * Can be crafted with any respective Kokiri piece surrounded by Gloom Clumps
-* Can be repaired with Gloom Clumps in an anvil
 * Around the same defense as Iron
+* Can be repaired with Gloom Clumps in an anvil
 
 ## Champion's Tunic
 * A stronger armor fit for any proper knight, comparable to iron armor
