@@ -3,7 +3,7 @@ _This page contains info on the many masks included in the mod. The masks must b
 # Transformation Masks
   _These masks are the most complicated within the mod and have a wider range of abilities than the average mask._
 
-## Deku Mask 
+## Deku Mask ![mask_deku](https://github.com/user-attachments/assets/d545965c-72be-4ffb-acee-147299581be4)
 * Become a platforming champ with high jumps, water running, and unique moves
 * Run on water for a short time. This is controlled with the Deku Effect being used as a pseudo timer. The effect is removed once you fall in water, are not on solid ground, or run out. This can be reset by standing on a Lily Pad or by touching solid ground.
 * Crouch jump to perform a high jump! This lets you jump about 3.5 blocks
@@ -13,7 +13,7 @@ _This page contains info on the many masks included in the mod. The masks must b
 * Your lightweight frame allows you to stand on Drip Leaves
 * Can be found rarely in Jungle Temples
 
-## Goron Mask 
+## Goron Mask ![mask_goron](https://github.com/user-attachments/assets/5ec5ef3f-48df-4212-bffc-0fba8c85da7a)
 * Become a hardy speed demon with the ability to build up momentum
 * Build up momentum whilst running to build into a boosted sprint
 * Crouch in midair to slam downward
@@ -25,7 +25,7 @@ _This page contains info on the many masks included in the mod. The masks must b
 * Smash through weak blocks by walking over them IE glass, cracked stone bricks, ice, and secret stone
 * To build momentum you must do a continuous sprint until the Goron status effect is removed. Once removed you'll burst into a high speed sprint and have reduced friction whilst sprinting.
 
-## Zora Mask 
+## Zora Mask ![mask_zora](https://github.com/user-attachments/assets/67877d08-2475-4e53-a2bc-f0d8a98d45bf)
 * Become a swimming pro with enhanced underwater mobility
 * Crouch while underwater to sink to the bottom and walk normally
 * Breathe underwater and have access to night vision whilst swimming
@@ -35,20 +35,20 @@ _This page contains info on the many masks included in the mod. The masks must b
 * Standing on Ice, Blue Ice, Packed Ice, or Snow will begin to give you the freezing effect
 * **Lightning damage is deadly with this mask on**
 
-## Fierce Deity Mask 
+## Fierce Deity Mask ![mask_fierce](https://github.com/user-attachments/assets/e338a9f1-72b3-44de-909e-4409ab0fd456)
 * Become the ultimate warrior as the ultimate reward for collecting every mask
-* Gain Strength 10
 * Can only be crafted by obtaining every other mask in the game
-* Become immune to negative potion effects
+* Gain Strength 6, but have Strength 10 whilst wielding the Fierce Deity Sword
+* Become immune to Darkness, Slowness, Weakness, Hunger, Blindness, and Wither effects
 * Receive an extra 2 blocks of attack reach
-* Become even more powerful while wielding the Fierce Deity Sword
+* Take reduced damage from Magic Damage and Wither Damage sources
 
-# **Majora's Mask** 
+# **Majora's Mask** ![mask_majora](https://github.com/user-attachments/assets/567bc764-0891-43b7-b0f2-6f4eaf551c92)
 * The ultimate mask containing otherworldly powers...
 * Grants the ability to fly much faster than Creative mode whilst wearing
 * If the mask is taken off during flight you will teleport down to the ground safely
-* Right click mobs for unique interactions. Specifically the Pig, Creeper, and Villagers all have a unique interaction
-* Vulnerable to magic damage whilst wearing
+* Right click mobs for unique interactions. Specifically the Pig, Creeper, Snowman and Villagers all have a unique interaction
+* Take increased damage from Magic Damage and Wither Damage sources
 * This mask has a 1% chance to spawn in Ancient Cities 
 * _The method for obtaining this is currently WIP and will be changed in the future_
 
@@ -199,13 +199,13 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 These masks are necessary for creating the Fierce Deity Mask. The masks themselves have no effect and are unable to be worn, think of them more like trophies. All of these recipes are shapeless and must be made in a Crafting Table.
 
 ## Odolwa's Mask
- To create this mask you must combine the Postman's Hat, All Night Mask, Blast Mask, Stone Mask, and Great Fairy Mask. 
+ To create this mask you must combine the _Postman's Hat, All Night Mask, Blast Mask, Stone Mask, and Great Fairy Mask_. 
 
 ## Goht's Mask
- To create this mask you must combine the Keaton Mask, Bremen Mask, Bunny Hood, Don Gero's Mask, and the Mask of Scents. 
+ To create this mask you must combine the _Keaton Mask, Bremen Mask, Bunny Hood, Don Gero's Mask, and the Mask of Scents_. 
 
 ## Gyorg's Mask
- To create this mask you must combine Romani's Mask, Troupe Leader's Mask, Kafei's Mask, Couple's Mask, and the Mask of Truth.
+ To create this mask you must combine _Romani's Mask, Troupe Leader's Mask, Kafei's Mask, Couple's Mask, and the Mask of Truth_.
 
 ## Twinmold Mask
- To create this mask you must combine Kamaro's Mask, Gibdo Mask, Garo's Mask, Captain's Mask, and the Giant's Mask.
+ To create this mask you must combine _Kamaro's Mask, Gibdo Mask, Garo's Mask, Captain's Mask, and the Giant's Mask_.
