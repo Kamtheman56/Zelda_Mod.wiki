@@ -37,6 +37,7 @@ _Blocks that have some unique interaction with the world, players, or items._
 * Can be interacted with freely
 * If you have 15 (or more) Hearts while placing any sword with the tag "broken_master_sword" it will revert to the original Master Sword. 
 By default this tag includes the Damaged Master Sword and Master Dagger.
+* Can be duplicated by surrounding this block with 8 Quartz in a Crafting Table.
 
 ## Ancient Sword Pedestal
 * A deepslate sword pedestal that can be crafted by surrounding a Sword Pedestal with Cobbled Deepslate
