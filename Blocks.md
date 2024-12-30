@@ -179,6 +179,7 @@ _Blocks that don't quite have a category._
 * Explode when struck by any projectile
 * Have a small chance to drop Bomb Flowers or Bomb Flower Seeds
 * Can be placed upon any surface, including walls and ceilings!
+* When broken with Shears has a chance to drop the Wild Bomb Flower block
 
 ## Heart Flowers
 * Grant the entity that enters them a singular heart of healing
