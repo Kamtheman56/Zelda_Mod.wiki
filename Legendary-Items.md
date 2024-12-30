@@ -123,13 +123,13 @@ _These items function more as useful tools for interacting with the world_
 * A side grade of the Hookshot that is only able to grab claw-able objects and Clawshot Targets
 * Instead of firing directly, it instead has a "charge up" time
 * This can be made with a Claw Upgrade, Hookshot, and a Master Upgrade Template in a Smithing Table
-* Same effective range as the Hookshot
+* The effective range is 25 blocks
 *The blocks it can grab are determined by the tag "clawshot_blocks" by default this includes iron bars, ladders, vines, cave vines, spore blossoms, glow lichen, lily pads scaffolding, pumpkins, barrels, wooden trapdoors, mangrove roots, hay blocks, spore blossoms, and any of the nether vines
 * _This item can only be crafted_
 
 ## Goddess Clawshot ![clawshot_goddess](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f05fc609-7dcb-48f5-9d31-b0ff5083daab)
 * An upgraded Clawshot that has double the effective range
-* The effective range is 30 blocks
+* The effective range is 40 blocks
 * This can be made with a Chain Extender, Clawshot, and a Master Upgrade Template in a Smithing Table
 * Can latch onto the same blocks as the Clawshot
 * _This item can only be crafted_
@@ -403,7 +403,7 @@ _These items are all about directly helping you in combat_
 * A magical shield that is able to reflect some projectiles!
 * This shield reflects most non-physical projectiles including Fireballs, Snowballs, Potions, and Wither Skulls
 * This shield is **unable to reflect** the following projectiles Arrows (any form), Tridents, Boomerangs, and the Deku Leaf gust projectiles. This is controlled by the tag "cannot_reflect".
-* It however takes extra damage from any physical attacks you may block
+* It unfortunately takes extra damage from any physical attacks you may block
 * It can be found rarely in Desert Pyramids or End Cities
 * You are able to forge this shield with Refined Master Ore, Hylian Shield, and a Master Upgrade Template in a Smithing Table
 
