@@ -173,16 +173,18 @@ _Blocks that interact with specifically the Ocarina item_
 # Miscellaneous 
 _Blocks that don't quite have a category._
 
-## Bomb Flowers
+## Wild Bomb Flowers
 * Generate underground from 0 -> -45
 * Explode when struck by any projectile
 * Have a small chance to drop Bomb Flowers or Bomb Flower Seeds
+* Can be placed upon any surface, including walls and ceilings!
 
 ## Heart Flowers
 * Grant the entity that enters them a singular heart of healing
 * Can be put in Flower Pots
 * Can be crouched through to ignore it's effects
 * Once used, must be bonemealed to restore the flower
+* Can be picked up with Shears that have Silk Touch
 
 ## Primo Heart Flowers
 * Premium Heart Flowers that have a Yellow Heart
@@ -190,11 +192,13 @@ _Blocks that don't quite have a category._
 * Can be put in Flower Pots
 * Can be crouched through to ignore it's effects
 * Once used, must be bonemealed to restore the flower
+* Can be picked up with Shears that have Silk Touch
 
 ## Stamina Fruit
 * Grants the entity that enters them about half their hunger bar
 * Can be crouched through to ignore it's effects
 * Once used, must be bonemealed to restore the fruit
+* Can be picked up with Shears that have Silk Touch
 
 ## Deku Flower
 * Can be crouched on with the Deku Mask to leap great distances
@@ -267,4 +271,15 @@ _Blocks that don't quite have a category._
 * Made with 9 Red Emeralds
 * Can be used with Beacons
 
+## Purple Emerald Block
+* Made with 9 Purple Emeralds
+* Can be used with Beacons
+
+## Silver Emerald Block
+* Made with 9 Silver Emeralds
+* Can be used with Beacons
+
+## Gold Emerald Block
+* Made with 9 Gold Emeralds
+* Can be used with Beacons
 
