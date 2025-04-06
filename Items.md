@@ -190,7 +190,7 @@ Strange looking items that seem to be from another world
 
 * A minty mushroom that heals one heart when consumed
 * Grants two hearts of Absorption
-* Grants two minutes of Resistance
+* Grants two minutes of Regeneration
 * Comparable to a Golden Apple, but can be consumed much quicker
 * Can be found via the Mask of Scents. See the Mask section for more details
 
