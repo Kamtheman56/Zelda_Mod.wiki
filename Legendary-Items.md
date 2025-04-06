@@ -195,6 +195,11 @@ These explosive items all share the function of being able to destroy weak block
 * In water however they have the same radius as a regular bomb and are the only bombs to function in water
 * Can be used to craft two Bomb Arrows instead of one at a time
 
+## Bombchus ![bombchu](https://github.com/user-attachments/assets/59618deb-76e5-4649-8891-df4f4496aeab)
+* These can be crafted with slimeballs, redstone, and a bomb
+* These special bombs are able to stick to walls and ceilings!
+* They cannot be used to craft Bomb Arrows
+
 # Magical Rods
 _Rods with unique effects, they vary from being a weapon to a tool. Either way they're very fragile and ill equipped for close quarters._
 _Each rod loses 7 durability when meleeing an entity._
