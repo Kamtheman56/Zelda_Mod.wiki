@@ -110,24 +110,24 @@ All loot percentages from structures can be found here
 * Water Bomb 28%
 
 ## Ancient City
+* Gloom Container 1%
 * Majora's Mask 3%
-* Lens of Truth 35%
 * Ancient Arrow 3%
+* Dark Tunic 8%
 * Deity Shard 10%
+* Dark Hat 10%
+* Dark Pants 10%
+* Dark Boots 10%
+* Gloom Clump 10%
 * Blue Potion 15%
 * Light Arrow 25%
 * Ice Rod 30%
+* Lens of Truth 35%
 * Heart Potion 35%
 * Stamina Potion 35%
 * Fire Arrow 55%
 * Ice Arrow 55%
 * Lightning Arrow 65%
-* Dark Hat 10%
-* Dark Tunic 8%
-* Dark Pants 10%
-* Dark Boots 10%
-* Gloom Clump 10%
-* Gloom Container 1%
 
 ## End Cities
 * Deity Shard 3%
@@ -138,7 +138,6 @@ All loot percentages from structures can be found here
 ## Ruined Portals
 * Goron Hat 16%
 * Goron Tunic 23%
-
 
 ## Nether Fortress
 * Goron Tunic 12%
