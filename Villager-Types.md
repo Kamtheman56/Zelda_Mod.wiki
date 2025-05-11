@@ -4,17 +4,18 @@ _This page contains info on all villager professions added as well as their pote
  An essential villager profession for obtaining all of the masks available in the mod! This villager's work station are Mask Blocks
 
 ### Level 1 Trades
+* 4 Emeralds -> Spooky Mask
 * 6 Emeralds -> Keaton Mask
 * 6 Emeralds -> Gero Mask
 * 6 Emeralds -> Gerudo Mask
-* 4 Emeralds -> Spooky Mask
 * 6 Emeralds -> Skull Mask
 
 ### Level 2 Trades
-* 8 Emeralds -> Couple's Mask
+* 3 Emeralds -> Troupe Leader's Mask
 * 6 Emeralds -> Kamaro's Mask
 * 7 Emeralds -> Mask of Scents
-* 3 Emeralds -> Troupe Leader's Mask
+* 8 Emeralds -> Couple's Mask
+
 
 ### Level 3 Trades
 * 14 Emeralds -> Blast Mask
@@ -35,8 +36,8 @@ _This page contains info on all villager professions added as well as their pote
 A strange villager that seems to have an obsession with different types of gems. This villager profession will let you exchange Korok Seeds for different types of Emeralds as well as bags. The preferred work station are Emerald Blocks.
 
 ### Level 1 Trades
-* 8 Korok Seeds -> 1 Blue Emerald
 * 2 Blue Emeralds -> 8 Bombs
+* 8 Korok Seeds -> 1 Blue Emerald
 
 ### Level 2 Trades
 * 2 Blue Emeralds -> Small Wallet
