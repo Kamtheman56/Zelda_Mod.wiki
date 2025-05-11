@@ -4,9 +4,11 @@ Located here are all of the mobs that are in Legendary Armory.
 ![deku](https://github.com/user-attachments/assets/9d082e9e-5621-4c79-914a-f839cca85298)
 
 Deku Scrubs are wooded creatures that are considered hostile to the player and will attack from afar if engaged. They are fond of any Deku Flower type block and will seek them out when available. Deku Scrubs are known to not like wolves and will run from them if nearby. Deku Scrubs are also known to have a lifelong rivalry with Koroks and are known to hunt them down. They come in two varieties the green variant is the default and is known as a "Deku Scrub", whilst the red variant is a bit heartier and is known as a "Mad Scrub". Wearing a Deku Mask makes these mobs very curious, they'll begin following the player and are no longer hostile. Their individual stats are listed below.
-* Deku are able to spawn in Dark Forest, Swamp, and Mangrove Swamp Biomes.
+* Deku are able to spawn in **Dark Forest, Swamp, and Mangrove Swamp Biomes**.
+
 * Deku Scrub: 3 Hearts, Knockback Resistance 8%, Attack Damage 2 Hearts
-* Mad ScrubL 6 Hearts, Knockback Resistance 8%, Attack Damage 4 Hearts, Armor 8
+
+* Mad Scrub: 6 Hearts, Knockback Resistance 8%, Attack Damage 4 Hearts, Armor 8
 
 
 # Dark Nuts
