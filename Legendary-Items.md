@@ -59,7 +59,7 @@ _These items all fire some sort of projectile!_
 * Can be crafted with Ice Chu Jelly and an arrow
 * Can be found in most structures and as a rare Skeleton drop
 
-### Lightning Arrows ![lightning_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/43463e49-e79e-4903-8ac7-a5915c7fe42e)
+### Shock Arrows ![lightning_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/43463e49-e79e-4903-8ac7-a5915c7fe42e)
 * These arrows function best if fired when raining or if the target is in the water. If so they will deal increased electrical damage
 * If fired during rain or a thunderstorm whilst the sky is visible will summon a bolt of lightning where this arrow lands
 * They deal 1.5 hearts of damage unless striking an enemy in the water in which case they will deal around 5
@@ -119,7 +119,7 @@ _These items function more as useful tools for interacting with the world_
 * Can latch onto the same blocks as the Hookshot
 * _This item can only be crafted_
 
-## Clawshot ![clawshot](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/73b3f9f8-f4b0-4b47-8c9d-4d906fb8f1ae)
+## Clawshot ![clawshot](https://github.com/user-attachments/assets/b697fa0b-9998-4830-b9b6-52b60e0c18ac)
 * A side grade of the Hookshot that is only able to grab claw-able objects and Clawshot Targets
 * Instead of firing directly, it instead has a "charge up" time
 * This can be made with a Claw Upgrade, Hookshot, and a Master Upgrade Template in a Smithing Table
@@ -127,7 +127,7 @@ _These items function more as useful tools for interacting with the world_
 *The blocks it can grab are determined by the tag "clawshot_blocks" by default this includes iron bars, ladders, vines, cave vines, spore blossoms, glow lichen, lily pads scaffolding, pumpkins, barrels, wooden trapdoors, mangrove roots, hay blocks, spore blossoms, and any of the nether vines
 * _This item can only be crafted_
 
-## Goddess Clawshot ![clawshot_goddess](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f05fc609-7dcb-48f5-9d31-b0ff5083daab)
+## Goddess Clawshot ![clawshot_goddess](https://github.com/user-attachments/assets/aa47a77d-cd93-47d8-9ba7-845181ed4e4b)
 * An upgraded Clawshot that has double the effective range
 * The effective range is 40 blocks
 * This can be made with a Chain Extender, Clawshot, and a Master Upgrade Template in a Smithing Table
@@ -249,7 +249,7 @@ _Each rod loses 7 durability when meleeing an entity._
 * Can only be crafted via a Master Upgrade Template, Tornado Rod, and Refined Master Ore in a Smithing Table
 * Has a special interaction when right clicking the corresponding Sacred Flame
 
-## Sandstorm Rod
+## Sandstorm Rod ![rod_sandstorm](https://github.com/user-attachments/assets/20669004-08eb-457c-9a76-4a777c55c5e3)
 * An upgraded Sand Rod that has increased durability and mines sand type blocks much faster
 * Has a special interaction with Courage Flames
 * Can only be crafted via a Master Upgrade Template, Sand Rod, and Refined Master Ore in a Smithing Table
