@@ -16,7 +16,8 @@ Deku Scrubs are wooded creatures that are considered hostile to the player and w
 
 These armored foes are tough as nails and are considered a moderate challenge. These mobs do not spawn naturally in the world and can only be found in Chasms. They're as mysterious as they are tough and not much is known about them besides their armor offering them great protection. At the cost of this protective armor these guys are slower than your average mob. The dark variant known as "Dark Knights" are even more powerful and are a major foe. Darknuts are known for their slow attacks, so it's best to block their hit before counter attacking. Their individual stats are listed below.
 * Darknut: 17.5 Hearts, Knockback Resistance 3%, Attack Damage 5 Hearts, Attack Knockback 5%, Armor 10
-* Darknight 27 Hearts, Knockback Resistance 3%, Attack Damage 6 Hearts, Attack Knockback 5%, Armor 20
+
+* Darknight: 27 Hearts, Knockback Resistance 3%, Attack Damage 6 Hearts, Attack Knockback 5%, Armor 20
 
 # Keese
 ![Keese keyart s](https://github.com/user-attachments/assets/291a2bac-75dd-427f-bfe2-68fa85458e22)
