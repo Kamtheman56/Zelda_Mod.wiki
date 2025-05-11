@@ -25,7 +25,8 @@ These winged baddies are a weak mob that is more of a pest than anything else. K
 * Keese: 1 Heart, Knockback Resistance -4%, Attack Damage 1 Heart, Attack Knockback .8%
 
 # Chuchus 
-![Chuchu](https://github.com/user-attachments/assets/8664272f-bdb9-4dec-8306-76b956d38839)
+![chuchu](https://github.com/user-attachments/assets/30ba7377-7ad9-470b-ad46-51a8476eb96b)
+
 
 These sentient jellies are a mid tier mob very similar to slimes. Chus will try to overwhelm you by using group tactics as just like with slimes, when slain they will split into smaller versions of themselves. Chus come in four different varieties including Blue, Fire, Ice, and Electric with each having their own differences. 
 * Blu Chus are able to spawn in _Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Dark Forest, and Plains biomes._ These chus have no special attributes but are the most common!
@@ -38,14 +39,17 @@ These sentient jellies are a mid tier mob very similar to slimes. Chus will try 
 
 
 # Skulltula
-![Skulltula keyart](https://github.com/user-attachments/assets/851e7351-44dc-4e59-bb1b-2d6b57d3ae77)
+![skulltula small](https://github.com/user-attachments/assets/e8acceea-d37b-48aa-ae30-30c2e08480d2)
+
 
 Armored with the skulls of their victims, Skulltula make for resiliant foes. These foes are akin to Spiders except they are hostile regardless of the time of day. Their stats are listed below.
 * Skulltula spawn in the following biomes below Y 15 Forests, Flower Forests, Birch Forests, Old Growth Birch Forests, Dark Forests, Grove, and Plains biomes. 
 * Skulltula Stats: 14 Hearts, Knockback Resistance .8, Attack Damage 2.5, Armor 8
 
 # Koroks
-![Korok keyart](https://github.com/user-attachments/assets/08f4b864-4881-47d2-99d7-9d9b0ae65d76)
+![korok](https://github.com/user-attachments/assets/00782923-3726-4f8d-873d-047e34612a54)
+
+
 
 Koroks are mysterious forest dwelling beings that dwell rarely in the natural world. Koroks are fond of sweet treats and when offered them will mysteriously conjure a Korok Seed from "somewhere". Koroks have two tiers of items they like, being "Small" and "Large". Small items will grant the player a singular seed before needing to wait to give the Korok another treat. Large items grant the player three Korok Seeds before needing to wait. Koroks can be lured if holding an Apple or Cookie as they are unable to resist the sweet aroma. They come in seven different varieties including Oak, Birch, Acacia, Dark, Cherry, Jungle, and Mushroom. Koroks have also been known to dance if given the opportunity to! Koroks are able to spawn rarely in a variety of biomes.
 
