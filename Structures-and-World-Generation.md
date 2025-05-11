@@ -105,7 +105,7 @@ As you descend down the stairs you enter a large room with chests in the corner 
 
 Near the back end of the temple there are some Blocks of Time that require the Ocarina to navigate through or a lot of patience! This Dungeon is designed to test your skills, so it's best to take caution.
 
-## Sky Ruins
+## Gloom Hole
 An overgrown ruin that appears to have fallen from the sky. Located in the very center is a chasm comprised entirely of Gloom. **This is designed as a true test of skill and made to be quite difficult.**
 
 Upon descending the tunnel you are greeted with a linear pathway and zombie spawners. Looking up you'll notice some Clawshot blocks as well as Jars that contain randomized loot. The jars can contain Emeralds, Arrows, or Seeds.
