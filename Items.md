@@ -6,7 +6,7 @@ Wonderous and rare treasures that can be found throughout the world
 ## Blue Emerald 
 * A unique currency that can only be obtained via the Mysterious Trader 
 * Worth 5 Emeralds
-* Able to be obtained via trading Korok Seeds and is unable to be crafted
+* Able to be obtained via trading Korok Seeds and are unable to be crafted
 * Can be used to craft Blue Emerald Blocks
 
 ## Red Emerald 
