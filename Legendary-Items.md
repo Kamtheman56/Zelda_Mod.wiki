@@ -390,7 +390,7 @@ _These items are all about directly helping you in combat_
 * This can only be obtained via going on an epic quest! See the spoilers section for details
 * Sword beams deal 4 hearts of damage instead of 2
 
-## Fierce Deity Sword ![sword_fierce](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/78a19593-c920-41b4-a6ab-2425f32a415f)
+## Fierce Deity Sword ![sword_fierce_deity](https://github.com/user-attachments/assets/b3f5eec7-3603-4688-85cb-dc36282a204f)
 * The ultimate weapon! It's able to slash much faster than the average sword and is able to spam sword beams
 * Can be obtained via crafting the True Master Sword surrounded by Deity Shards
 * Sword beams cost hunger to cast, while empty on hunger you are unable to shoot them
