@@ -9,17 +9,17 @@ These explosive flowers generate naturally within caves in the world. When struc
  Swamp, Mangrove Swamps, Savanna, Savanna Plataeu, Windswept Savanna, Jungle, Sparse Jungle, Cherry Grove, Meadow, Dark Forest, Plains, Stony Peaks, Jagged Peaks, Stony Shore, Snowy Slopes, Snowy Plains, and Snowy Beach. 
 
 ## Heart Flowers
-Taking on the appearance of a red heart shaped flower, these love filled flowers heal any entity that walks into them a singular heart. Doing so consumes the flower leaving behind the stem. Bonemeal this plant in order to have it regrow the flower. If you crouch while walking through them you can leave the undisturbed for someone else to claim later.
+Taking on the appearance of a red heart shaped flower, these love filled flowers heal any entity that walks into them a singular heart. Doing so consumes the flower leaving behind the stem. These plants will naturally regenerate over time, but can be bonemealed to speed this process up. If you crouch while walking through them you can leave the undisturbed for someone else to claim later.
 These flowers are only able to spawn rarely in Meadow, Flower Forest, and Windswept Forest biomes.
 
 ## Primo Heart Flowers
-These premium yellow heart shaped flowers are love filled and grant any entity that walks into them Absorption 2. Doing so consumes the flower leaving behind the stem. Bonemeal this plant in order to have it regrow the flower. These can only spawn very rarely in Sunflower Fields biomes.
+These premium yellow heart shaped flowers are love filled and grant any entity that walks into them Absorption 2. Doing so consumes the flower leaving behind the stem. These plants will naturally regenerate over time, but can be bonemealed to speed this process up. These can only spawn very rarely in Sunflower Fields biomes.
 
 ## Stamina Fruit
-A rare green fruit that takes on the appearance of a glowing green ground cabbage. When walking through these they restore about half a hunger bar and consume the fruit leaving behind leaves. Bonemeal this plant to regrow the fruit. If crouching while passing through you'll leave these plants intact. These rare plants can only spawn in Lush Cave biomes. 
+A rare green fruit that takes on the appearance of a glowing green ground cabbage. When walking through these they restore about half a hunger bar and consume the fruit leaving behind leaves. These plants will naturally regenerate over time, but can be bonemealed to speed this process up. If crouching while passing through you'll leave these plants intact. These rare plants can only spawn in Lush Cave biomes. 
 
 ## Deku Flowers
-These large flat flowers have a hole in the center with a few multicolored pink, gold, or even blue leaves. These plants on their own aren't able to do much, but when combined with the Deku Mask allow the player to leap great heights. The pink and gold variants can spawn somewhat sparsely in Swamp biomes. The blue variant is made via crafting only and allows anyone to gain a jump boost whilst standing on it.
+These large flat flowers have a hole in the center with a few multicolored pink, gold, or even blue leaves. These plants on their own aren't able to do much, but when combined with the Deku Mask allow the player to leap great heights. The pink and gold variants can spawn somewhat sparsely in Swamp biomes. The blue variant is made via crafting only and allows anyone to gain a jump boost whilst standing on it. Landing on any variant of this plant will negate fall damage.
 
 ## Master Ore
 
@@ -38,11 +38,11 @@ This house is actually a reference to the older mod called Zelda Sword Skills. T
 
 
 
-When first entering this house you'll notice a Crafting Table, Bed, and Chest. Inside this chest there is a guaranteed set of Kokiri Armor, Kokiri Sword (OoT), and a Deku Shield. If you locate the ladder next to the door you're easily able to access the attic which contains a chest with a small amount of food in it.
+When first entering this house one might expect it could still be lived in! But alas it has long since been abandoned. This house can contain decent starting loot such as swords, shields, potions, and a random assortment of armor. Up above in the attic there's a long since abandoned chest.
 
-Outside there's a 40% chance for there to be a hidden chest underneath the fireplace. 
+Outside there's a 40% chance for there to be a hidden chest underneath the campfire.
 
-There is a small chance for there to be a secret basement located underneath the Crafting Table. Underneath the table there are 4 variations that can spawn each containing different loot. A basement with a regular dungeon chest, one containing the Kokiri Sword (MM) and a Super Mushroom, another containing a cracked wall made of Secret Stone with a large chest behind it, and finally a blank basement. Note it is more common for this structure to not contain any basement and is a rare chance of it spawning with one.
+There is a small chance for this house to have a hidden basement underneath the Crafting Table. There are quite a few variants such as one containing a hidden chest, a sword pedestal, or being full of mushrooms! There are plenty of surprises waiting for you.
 
 ## Familiar House
 This house is a replica of Link's house from Botw and Totk. Outside you can find a tree and a campfire designed to help make it easier to spot from far distances. This house can spawn in any biome that is marked as a Plains biome. Ideally it should also work with any modded biomes as well. It is a complex sandstone house, featuring two floors, furniture inside, a few storage rooms, as well as multiple chests.
@@ -63,13 +63,13 @@ A large forest structure that is home to the Koroks. This large structure is inc
 This tower is not unlike the ones seen in Breath of the Wild, coming in 6 different variations this tower hosts treasure atop it.
 ![tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/e98a5316-1b3f-4685-a997-a1fd68bd1433)
 
-The tower is able to spawn in any Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes. This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Pillager Outposts, Master Sword Pedestals, Clock Towers, Arctic Ruins, Sky Ruins, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. the chest atop can contain basic starter gear, like Kokiri Swords, Deku Shields, heart potions, empty maps, compasses, paper, arrows, and bomb arrows.
+The tower is able to spawn in any Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes. This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Pillager Outposts, Master Sword Pedestals, Clock Towers, Arctic Ruins, Chasms, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. The chest atop can contain basic starter gear such as basic swords, Deku Shields, potions, empty maps, compasses, arrows, specialized arrows, and rarely the Paraglider.
 
 # Graveyards
 These spooky dungeons spawn in Plains biomes and take the appearance of a poorly kept graveyard. In the center of the graveyard is a small stone structure that has a ladder leading downward.
 ![Graveyard'](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/10dd622d-2f8e-4f1b-a8b5-86c1db77bb53)
 
-Taking the ladder down will take the player into the main dungeon area. There is a central room containing a chest with a guaranteed map to a Master Sword pedestal as well as some starting gear. Located on the right is a tunnel that leads you to a large combat room. Inside this room are 4 chests that can contain some iron tools, a chance for a low tier mask, and some general loot. Very decent for letting the player obtain a mask early or if you're looking to find a Master Sword right away.
+Despite being a small dungeon, this structure will always contain a map to a Master Sword Pedestal. Inside of this crypt you are able to find mostly undead creatures
 
 # Abandoned Clock Tower
 A poor abandoned clock tower, it's almost as if it's wreckage from some kind of big impact. Regardless this structure has decayed and contains a monster spawner beneath. Inside the basement is a guaranteed mask being either a Spooky, Skull, Troupe, Keaton, Gerudo, or Deku Mask. 
@@ -77,20 +77,23 @@ A poor abandoned clock tower, it's almost as if it's wreckage from some kind of 
 
 Located within the basement there's a chance for a secret extra room to spawn. This room is blocked off by secret stone and has a high chance to contain Gold Dust.
 
+# Temple of Time
+A long since abandoned Temple that perhaps was used to conduct ceremonies many moons ago. While having seen better days, this Temple can spawn mobs even in daylight due to the darkness. Located deep within the Temple is a sword pedestal that can rarely contain the Master Sword or a random sword. This structure has quite a few chests that contain some above average starting gear. Such as enchanted leather or chainmail armor, enchanted tools, and at the very top of this structure a high chance for a Paraglider.
+
 
 # Note Ruins
 An overgrown ruins that is host to many Deku. Outside there are ruins that contain some kind of music related block, including Note Stones and Sun Stones. There are generally Deku Flowers and a Monster Spawner containing Deku nestled under the outside ruins. Following a path there is a wooded fortress presumably built by the Deku themselves. This fortress contains three floors with the basement generally having a high chance of spawning an Ocarina in the chest. Atop the fortress there is a chest that has a high chance to spawn a Heart Container. You are able to find Deku Leaves, Tornado Rods, Kokiri Armor, Deku Shields, Sticks, Nuts, Slingshots, and the Ocarina here.
 
 
 
-# The Master Sword Pedestal
+# The Master Sword Shrine
 This Legendary sword can only be found in biomes marked as Jungle Biomes. Again should work for any modded biomes.
 
 
 ![sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/a6179276-09bb-4375-bd6f-d39c54c274c8)
 
 
-This is a small pedestal with a few Nightshade flowers surrounding it. The pedestal is likely to contain the Master Sword, but there is a 5% chance it will spawn with the Damaged Master Sword.
+A lone pedestal in the woods, this structure has a few variants. Including containing Koroks, logs, various flower patches, and of course a 5% chance to have the Damaged Master Sword in the pedestal.
 
 The pedestal is unbreakable and immovable until you unlock it. To unlock the pedestal you must insert the three Goddess pearls, upon inserting the final one the pedestal will light up and the Master Sword will be freed. After this you are free to move it as you wish and insert any sword you deem worthy.
 
@@ -105,12 +108,12 @@ As you descend down the stairs you enter a large room with chests in the corner 
 
 Near the back end of the temple there are some Blocks of Time that require the Ocarina to navigate through or a lot of patience! This Dungeon is designed to test your skills, so it's best to take caution.
 
-## Gloom Hole
+## Chasm
 An overgrown ruin that appears to have fallen from the sky. Located in the very center is a chasm comprised entirely of Gloom. **This is designed as a true test of skill and made to be quite difficult.**
 
 Upon descending the tunnel you are greeted with a linear pathway and zombie spawners. Looking up you'll notice some Clawshot blocks as well as Jars that contain randomized loot. The jars can contain Emeralds, Arrows, or Seeds.
 
-Continuing further down the hall reveals two zombie spawners as well as a chest hidden in the middle section. Going further up the stairs reveals a bridge connecting to a large room. This large room is a combat room that has quite a few variants. Darknuts, Zombies, Zombies and Skeletons. There are Sky Stone Mural blocks that can be Right Clicked to illuminate the room, it's recommended to put torches up immediately. There is a hallway on the right side connecting to another large room. This second room is full of Keese Spawners as well as multiple barrels containing loot. In the center of this room is another Gloom hole that leads to a singular chest. This chest will always contain a Heart Piece and either a Gloom sword or a Gloom Club.
+
 
 
 # Temples
@@ -124,27 +127,21 @@ This decayed Temple is designed to be the easiest structure to conquer of the th
 
 Outside the temple there is a chance for a campfire to spawn, this campfire is designed to make it easier to spot from far distance. Stamina Fruits have a chance to generate on the outside of the temple as well as in the campfire field. There is also a small tower of Chiseled Stone bricks that have a 10% chance of generating with a chest underneath. This chest pulls from the Villager Loot Table.
 
-Inside the temple there are three floors. The ground floor is only designed as a hub. On the top floor there are flower pots which can contain Primo Heart Flowers or regular Heart Flowers. If you head down the stairwell after clearing the leaves you'll be taken to a small underground maze like room. Inside this room you are able to find the Sacred Flame of Courage. 
+While this Temple is designed to be easy, it features a unique labyrinth underneath host to all kinds of traps and enemies. After descending downward, the path to the flame is straight ahead. All other paths will take you further into this dungeon and are likely to contain all kinds of treasure.
 
-_The underground section of this structure is likely to change with future updates._
 
 ## Wisdom Temple
 This ziggurat inspired structure is the middle structure and designed to be more of a maze. It's able to spawn in Mangrove Swamps. It takes the appearance of a large Mud Brick and Sandstone structure with a set of stairs ascending to the top on opposing sides. At the very top of this structure there lies an opening with what looks like a Sandstone well. This structure is the largest vertical structure in the mod. **This structure will require a form of water breathing or a lot of patience.**
 
 ![2024-03-24_14 40 21](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0dc5cde2-4148-49cc-acc2-8bc9f02064cd)
 
-
-This structure has many floors inside of it and is designed as a deep underwater labyrinth. Upon entering you'll notice a well like structure within the base floor. This contains a vast amount of water and is used to access the deeper parts of the dungeon. As you descend downward you'll enter what appears to be a hub-like area that has 4 exits. If you try to dig down the area will be made completely of secret stone and contain a small hidden room with a chest. This chest can contain the Zora Tunic, Silver scale, Water Breathing Potions, and quite a few valuable materials. As you descend downward in a clockwise fashion, the passages will get smaller. Eventually after reaching the bottom there will be an opening containing the Sacred Flame of Wisdom.
+This structure is a long vertical dungeon, that is a true test of your navigational ability. Whilst underwater the main path is downward, this will take you towards the Sacred Flame. Exploring in any other direction is likely to lead you to a generous amount of treasure.
 
 ## Power Temple
-The final temple in the mod. This large castle like structure is only found within the Nether dimension and is unable to be found in the over world. It is made of Blackstone, Deep slate, Magma Blocks, and lots of lava.
+The final temple in the mod. This large salamander like structure is only found within the Nether dimension and is unable to be found in the over world. It is designed as a true test of strength and is comprised of Blackstone, Deep slate, Magma Blocks, and lots of lava.
 
 ![power temple](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/98e0d4d1-db47-4935-b7e0-f6b95d3d0ec6)
 
-The entrance to the temple contains a small platforming challenge as the bricks are decayed and there are many hazardous pitfalls. The walls also are spewing lava and can make it difficult to move around carefully. If you happen to have a hookshot there are multiple targets in the dungeon that can make it easier to navigate around. Without it, it's recommended to have some sort of blocks to build with.
-
-As you continue further in the path will diverge into two different directions. You can take the left path which will lead you to a large open room full of lava. This room contains multiple pillars and is more of a vertical platforming area. There are roughly 2 chests that contain loot similar to Piglin Bastions as well as a Blaze spawner. If you look up on this left path you will notice an overhang as well as a hookshot target. Continuing this route will lead you to the Sacred Flame of Power.
-
-If you continue straight at the crossroads instead you will enter a large combat arena full of multiple chests and Blaze spawners. This room can be dangerous if you aren't prepared with Fire Resistance or healing potions. The chests in here all use variations of the Bastion loot able and uniquely are able to have the Pendant of Power spawn as well. This is a good opportunity to find the Fire Rod, Hammers, various potions, and tools.
+Being the final Temple, this dungeon has a main path that's dead ahead. This path will lead you to a combat encounter with Darknuts before bringing you to the Sacred Flame. Exploring to either side route will lead you towards many encounters with monsters and high chances for treasure.
 
 Within the walls of most of this structure are large pockets of lava that are designed to keep players from digging through. You may still be able to cheese it with a lot of patience or fire resistance.
