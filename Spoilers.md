@@ -5,13 +5,13 @@ This page contains spoilers about the inner workings of the mod and is designed 
 
 # How to obtain the Master Sword
 To unlock the Master Sword you must first obtain the three Goddess Pearls. The first Pearl you should located is Farore's Pearl. This Pearl 
-can be found with a 55% chance to spawn in Jungle Temples or a .08% chance to spawn in Desert Temples. 
+can be found with a 55% chance to spawn in Jungle Temples or a .08% chance to spawn in Desert Temples. This pearl is always guaranteed to be found in Courage Temples.
 
-The second Pearl is Nayru's Pearl. This Pearl has a 55% chance to drop from Elder Guardians or a .08% chance to spawn in Abandoned Shipwrecks. 
+The second Pearl is Nayru's Pearl. This Pearl has a 55% chance to drop from Elder Guardians or a .08% chance to spawn in Abandoned Shipwrecks. This pearl is always guaranteed to be found in Wisdom Temples.
 
-Finally you must locate Din's Pearl. It can be found with a 65% chance in Stronghold crossing chests as well as a .08% chance from Dungeons. This Pearl can be the hardest to locate due to the rare nature of Strongholds.
+Finally you must locate Din's Pearl. It can be found with a 65% chance in Stronghold crossing chests as well as a .08% chance from Dungeons.  This pearl is guaranteed to be found in Power Temples located in the Nether. This Pearl can be the hardest to locate due to the rare nature of Strongholds.
 
-After this the Master Sword can only spawn in any biome marked as a Jungle. While it is resting in the locked pedestal it is unable to be mined, interacted with, or moved to any capacity. In order to unlock the pedestal you must right click the pedestal with three Goddess Pearls. Being Farore's Pearl, Nayru's Pearl, and Din's Pearl. After doing so the pedestal will unlock and will begin to glow in it's center. This will give you the Master Sword and the ability to move the pedestal as you please! The Master Sword is not unbreakable however and has a 1800 durability. At full health the Master Sword is able to shoot a sword beam by crouch + right clicking. This sword beam deals 2 damage.
+After this the Master Sword can only spawn in any biome marked as a Jungle. While it is resting in the locked pedestal it is unable to be mined, interacted with, or moved to any capacity. In order to unlock the pedestal you must right click the pedestal with three Goddess Pearls. Being Farore's Pearl, Nayru's Pearl, and Din's Pearl. After doing so the pedestal will unlock and will begin to glow in it's center. This will give you the Master Sword and the ability to move the pedestal as you please! The Master Sword is not unbreakable however and has a 1800 durability. When "broken" the Master Sword will revert to a damaged form that can be repaired. This is similar to how Elytra function when broken. At full health the Master Sword is able to shoot a sword beam by swinging your sword. This sword beam deals 2 damage.
 
 # Upgrading the Master Sword
 The Master Sword is able to be upgraded a total of 3 separate times.
