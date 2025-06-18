@@ -15,7 +15,7 @@ Deku Scrubs are wooded creatures that are considered hostile to the player and w
 ![darknut](https://github.com/user-attachments/assets/b8c79086-3785-4c7e-96e3-dcab7760d766)
 
 These armored foes are tough as nails and are considered a moderate challenge. These mobs do not spawn naturally in the world and can only be found in Chasms. They're as mysterious as they are tough and not much is known about them besides their armor offering them great protection. At the cost of this protective armor these guys are slower than your average mob. The dark variant known as "Dark Knights" are even more powerful and are a major foe. Darknuts are known for their slow attacks, so it's best to block their hit before counter attacking. Their individual stats are listed below.
-* Darknuts are able to only spawn in **Chasms**.
+* Darknuts only spawn in **Chasms**.
 
 * Darknut: 17.5 Hearts, Knockback Resistance 3%, Attack Damage 5 Hearts, Attack Knockback 5%, Armor 10
 
@@ -24,8 +24,13 @@ These armored foes are tough as nails and are considered a moderate challenge. T
 # Keese
 ![keese](https://github.com/user-attachments/assets/81e9d5de-9766-423a-8c34-4ca6c852387e)
 
-These winged baddies are a weak mob that is more of a pest than anything else. Keese will circle any enemy before attempting to dive bomb following by rapid weak hits. These enemies are incredibly frail and work best in large groups, beware when they swarm you! Their stats are listed down below.
-* Keese are able to spawn naturally in the world below Y Level 15 in the following biomes: Forests, Flower Forests, Birch Forests, Old Growth Birch Forests, Dark Forests, Grove, and Plains biomes. 
+These winged baddies are a weak mob that is more of a pest than anything else. Keese will circle any enemy before attempting to dive bomb following by rapid weak hits. These enemies are incredibly frail and work best in large groups, beware when they swarm you! Keese come in four different varieties being Normal, Fire, Ice, and Electric. As Keese are sensitive to sunlight, all varieties are able to spawn underground below Y-Level 15. The Fire Keese are exempt from this rule as the entire Nether is underground. Their stats are listed down below.
+
+* Keese are able to spawn in Forests, Flower Forests, Birch Forests, Old Growth Birch Forests, Dark Forests, Grove, and Plains biomes. 
+* Fire Keese are able to spawn in _Nether Wastes, Soul Sand Valleys, Crimson Forests, Warped Forests, Basalt Deltas, and Power Temples._ Fire Keese will set the player ablaze if they make physical contact.
+* Ice Keese spawn in _Snowy Plains, Ice Spikes, Frozen Peaks, Jagged Peaks, Snowy Slopes, Frozen Oceans, Deep Frozen Oceans, Groves, Frozen Rivers, Snowy Taigas, and Snowy Beaches_. Coming into contact with them will give you the same effect as touching Powdered Snow.
+* Electric Keese are the final variant and can be found in _Desert and Badlands biomes._ These creatures apply slowness when coming into contact with them, making them dangerous in large groups!
+
 * Keese: 1 Heart, Knockback Resistance -4%, Attack Damage 1 Heart, Attack Knockback .8%
 
 # Chuchus 
@@ -46,7 +51,7 @@ These sentient jellies are a mid tier mob very similar to slimes. Chus will try 
 ![skulltula small](https://github.com/user-attachments/assets/e8acceea-d37b-48aa-ae30-30c2e08480d2)
 
 
-Armored with the skulls of their victims, Skulltula make for resiliant foes. These foes are akin to Spiders except they are hostile regardless of the time of day. Their stats are listed below.
+Armored with the skulls of their victims, Skulltula make for resilient foes. These foes are akin to Spiders except they are hostile regardless of the time of day. Their stats are listed below.
 * Skulltula spawn in the following biomes below Y 15 Forests, Flower Forests, Birch Forests, Old Growth Birch Forests, Dark Forests, Grove, and Plains biomes. 
 * Skulltula Stats: 14 Hearts, Knockback Resistance .8, Attack Damage 2.5, Armor 8
 
