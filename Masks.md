@@ -81,6 +81,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Crouch to create an explosion centered around you
 * The explosion deals a fixed amount of damage to the player being 5 hearts
 * If you use a shield whilst exploding you can negate all damage to yourself!
+* If you block while exploding in the air, you'll perform a bomb jump!
 * This mask has a cool down after detonating 
 * Can be found rarely in Mineshafts
 
@@ -163,16 +164,15 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Can be found rarely in Mineshafts
 
 ## Troupe Leader's Mask  
-* Crouch while wearing to cry your heart out
-* Everyone needs a good cry every once in a while
+* Crouch while wearing to cry your heart out. Everyone needs a good cry every once in a while
 * Can be obtained from the Mask Trader
 
 ## Mask of Truth 
 * This mask allows you to communicate with dogs by right clicking them
 * Reveals all invisible entities whilst wearing
 * Some say you're extra lucky while wearing this mask...
-* _Check spoilers for more info_
 * Can be obtained from the Mask Trader
+* _Check spoilers for more info_
 
 ## Mask of Scents
 * This mask allows you crawl around on Dirt, Course Dirt, Mycelium, and Podzol whilst it is not raining
@@ -184,7 +184,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 ## Hawkeye Mask
 * A combat oriented mask that works best with bows
 * When using a bow with the mask equipped your vision will be enhanced and zoom in whilst aiming
-* When combined with the Hero's Bow your arrows will fly perfectly straight with no randomness
+* When combined with any bow unique to this mod your arrows will fly perfectly straight with no randomness
 * Should work with modded bows as long as they extend the BowItem class
 * Can be sold by Fletcher Villagers as a level 5 trade 
 * _This mask is not required to craft the Fierce Deity Mask_
@@ -193,6 +193,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * Koroks instantly trust you and begin to follow you around
 * This affect is not applied whilst in Creative Mode
 * Can be found in Forest Havens or obtained from the Mysterious Trader
+* _This mask is not required to craft the Fierce Deity Mask_
 
 
 # Boss Masks
