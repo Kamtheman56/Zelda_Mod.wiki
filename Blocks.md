@@ -82,19 +82,20 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 * A Golden Eye that can only be activated by being hit with a projectile
 * Stays toggled until repowered or hit again
 * When it's eye is closed it emits a redstone signal to all neighboring blocks
+* Can be placed in all directions
 * Can be freely toggled in Creative Mode
 * Crafted with 4 Gold Ingots and an Observer
 
 ## Locked Door
 * An Iron Door with a large lock chaining it
 * Can not be opened or interacted with except for a Small Key
-* Creative only
+* _Creative only_
 
 ## Locked Boss Door
 * A Golden Door with a large lock chaining it
 * Can not be opened or interacted with except for a Big Key
 * Small keys have no effect on this door
-* Creative only
+* _Creative only_
 
 ## Shock Switch
 * A small switch that lights up when struck or interacted with
@@ -126,6 +127,13 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 ## Rusted Timed Pressure Switch
 * Functions identically to the Timed Pressure Switch but can only be triggered whilst wearing Heavy Boots or the Goron Mask
 * Can be crafted with a Rusted Pressure Switch and a Clock
+
+## Spike Blocks
+* Functions similarly to drip stone in that falling on top of them will result in massive damage
+* Touching these blocks will inflict damage, best to avoid them!
+* Can be toggled using a Redstone signal
+* Cannot be crafted and must be acquired through using an Iron Pick or greater with Silk Touch. Any other form of mining will result in an Iron Nugget being dropped
+* Can only be found in structures in the mod including Courage Temples, Wisdom Temples, and Power Temples
 
 ## Jars
 * A storage container that can easily be broken with any sword or projectile
@@ -185,7 +193,7 @@ _Blocks that don't quite have a category._
 * Grant the entity that enters them a singular heart of healing
 * Can be put in Flower Pots
 * Can be crouched through to ignore it's effects
-* Once used, must be bonemealed to restore the flower
+* Once used, it will randomly tick until a new fruit reappears
 * Can be picked up with Shears that have Silk Touch
 
 ## Primo Heart Flowers
@@ -193,17 +201,18 @@ _Blocks that don't quite have a category._
 * Grant the entity that enters them two hearts of Absorption
 * Can be put in Flower Pots
 * Can be crouched through to ignore it's effects
-* Once used, must be bonemealed to restore the flower
+* Once used, it will randomly tick until a new fruit reappears
 * Can be picked up with Shears that have Silk Touch
 
 ## Stamina Fruit
 * Grants the entity that enters them about half their hunger bar
 * Can be crouched through to ignore it's effects
-* Once used, must be bonemealed to restore the fruit
+* Once used, it will randomly tick until a new fruit reappears
 * Can be picked up with Shears that have Silk Touch
 
 ## Deku Flower
 * Can be crouched on with the Deku Mask to leap great distances
+* Negates fall damage when fallen on
 
 ## Blue Deku Flower
 * Grants a jump boost when stood on
