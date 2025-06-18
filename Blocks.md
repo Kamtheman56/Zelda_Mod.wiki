@@ -135,6 +135,10 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 * Cannot be crafted and must be acquired through using an Iron Pick or greater with Silk Touch. Any other form of mining will result in an Iron Nugget being dropped
 * Can only be found in structures in the mod including Courage Temples, Wisdom Temples, and Power Temples
 
+## Shiekah Tech Block
+* Functions as compact vertical redstone
+* Cannot be crafted but can be found in various dungeons such as the Courage Temple, Wisdom Temple, and Power Temple
+
 ## Jars
 * A storage container that can easily be broken with any sword or projectile
 * When broken drops all of it's contents, but the jar itself can be collected with a Silk Touch pickaxe
