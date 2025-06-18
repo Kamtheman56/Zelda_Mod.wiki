@@ -67,7 +67,7 @@ _This contains info on what all of the armors do and some tips on how to use the
 * Can be repaired with Din's Pearl in an Anvil
 
 ## Roc's Cape
-* A cape that grants you jump boost while worn and the ability to fly for a few seconds like an Elytra
+* A cape that grants you jump boost while worn and the ability to fly similar to an Elytra
 * Can only be obtained via upgrading a Leather Chestplate with a Roc's Feather _lvl 2_ and a Master Upgrade Template in a Smithing Table
 * Can be repaired with Roc's Feathers in an Anvil
 
@@ -77,7 +77,7 @@ _Equipment specifically for your feet that grants a unique ability_
 ## Heavy Boots
 * Incredibly heavy boots that make you unable to swim when they're being worn
 * Although you can't swim you can sprint under water!
-* Allows you to smash through fragile blocks while being worn. Those being Ice, Glass, and Secret Stone
+* Allows you to smash through fragile blocks while being worn. Those being Ice, Glass, and Secret Stone. This can be ignored if you sneak whilst on a smashable block.
 * Can be repaired with Iron Ingots in an Anvil
 
 ## Hover Boots
