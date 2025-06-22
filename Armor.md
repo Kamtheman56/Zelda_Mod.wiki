@@ -96,6 +96,10 @@ _This contains info on what all of the armors do and some tips on how to use the
 
 ![roc cape](https://github.com/user-attachments/assets/9307ba1f-5a39-4e5c-972c-40dec4d9f60f)
 
+## Darknut Helmets ![darknut_helmet](https://github.com/user-attachments/assets/ad8602dd-e70f-44fb-b895-95e25f1aad65)
+* These unique helmets offer a mighty amount of protection, however they are quite hard to get.
+* Are only able to be dropped by Darknuts if slain by a Charged Creeper explosion
+
 
 # Boots
 _Equipment specifically for your feet that grants a unique ability_
