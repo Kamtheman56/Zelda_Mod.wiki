@@ -22,17 +22,17 @@ _These items all fire some sort of projectile!_
 * A low damage projectile that causes slowness on any enemies it hits
 * When fired by a slingshot it deals the most damage
 
-## Boomerang ![boomerang](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/8dfa7c3a-e3ef-471e-adac-452f00058146)
+## Boomerang ![boomerang](https://github.com/user-attachments/assets/dd3a81a3-030d-49d3-b222-5e9aaeddb7b1)
 * A returning projectile that deals 1 heart of damage and is able to pick up items
 * The regular boomerang has a cooldown of 35 seconds to prevent it from being spammed
 * Functioning more as a tool, it is able to flick levers and activate buttons
 * Can be found from Dungeons, Jungle Temples, or rarely from Archaeology
 
-### Magic Boomerang ![magic_boomerang](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/ff3ace57-c8af-49f4-b015-545b65beac09)
+### Magic Boomerang ![boomerang_magic](https://github.com/user-attachments/assets/5214e148-1ec3-461e-a069-67c679e8a6f8)
 * A Boomerang that has been enhanced by an Allay's magic, it deals 2x the damage and is able to fly through the water
 * This item can only be obtained via upgrading a regular Boomerang check out Spoilers for more info
 
-### Gale Boomerang ![boomerang_gale](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/1fe6abc6-d7d8-4797-86e3-55723a2ba98a)
+### Gale Boomerang ![boomerang_gale](https://github.com/user-attachments/assets/0152c15d-4590-4919-8406-2f6ec23ca382)
 * A windy Boomerang that is able to pick up mobs and items to bring them closer, it's a bit of a double edged sword in that regard
 * This item is only obtained via using a Boomerang, Deku Leaf, and a Master Upgrade Template in a Smithing Table
 
@@ -77,7 +77,7 @@ _These items all fire some sort of projectile!_
 * Deal 25 Hearts of damage to boss type enemies including the Wither, Ender Dragon, and Warden
 * Can be found very rarely in Dungeons, Mineshafts, and Ancient Cities
 
-### Ancient Arrows ![ancient_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/dd4b2ee7-fbe7-4114-bfd9-a36a5d1fa0c7)
+### Ancient Arrows ![arrow_ancient](https://github.com/user-attachments/assets/9a1ca473-ce26-4e6b-bbdc-884380a4dde9)
 * The _rarest_ arrow type, these are able to one shot any non-boss entity
 * They still do about 1/5 of the Wither and Enderdragon's health bar!
 * Can only be found rarely in Ancient Cities with a 1% chance
@@ -157,13 +157,13 @@ _These items function more as useful tools for interacting with the world_
 * Is able to create pathways similar to a shovel by Right Clicking
 * _This item can only be crafted_
 
-## Wooden Hammer ![hammer](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/cc31188c-aa89-4eb6-acda-5d91376bc4a9)
+## Wooden Hammer ![hammer](https://github.com/user-attachments/assets/2c790ef9-2083-48d9-8dbe-200d2e3233e6)
 * A gigantic hammer that has 260 durability
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone via Right Clicking
 * It deals 4.5 hearts with a very slow attack speed, be sure to attack carefully
 * Found in Dungeons
 
-## Megaton Hammer ![hammer_megaton](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0be2f588-3066-41be-8640-4e7dc6687a65)
+## Megaton Hammer ![hammer_megaton](https://github.com/user-attachments/assets/7853650f-d272-44ee-b654-43f736adad72)
 * A gigantic metal hammer that has 520 durability
 * It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone via Right Clicking
 * It deals 5 hearts with a very slow attack speed, be sure to attack carefully
@@ -176,20 +176,20 @@ _These items function more as useful tools for interacting with the world_
 # Bombs
 These explosive items all share the function of being able to destroy weak blocks and enemies
 
-## Bomb Flowers ![bomb_flower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0278682f-7c58-4b29-af6e-da079c61f344)
+## Bomb Flowers ![bomb_flower](https://github.com/user-attachments/assets/6eba3242-58ab-4503-91af-38a4b2de2130)
 * These are found only when breaking Bomb Flowers crops, either the wild or farmed variant
 * The wild variant has a 30% chance to drop a Bomb Flower
 * The farmed variant is guaranteed to drop one when fully grown
 * The explosion radius is the second smallest of the bomb types
 * If thrown in the nether they instantly detonate 
 
-## Bombs ![bomb](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4ecd3042-668e-4185-bdb0-88b16dcde04c)
+## Bombs ![bomb](https://github.com/user-attachments/assets/c012f65f-b96b-48f4-b80c-e7f147124319)
 * These can be found in most structures as loot, but are also able to be crafted with 4 Iron and a Bomb Flower
 * The explosion radius is the largest of the bomb types
 * If thrown in the nether they instantly detonate 
 * Found as common loot in most structures
 
-## Water Bomb ![water_bomb](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/480be5e5-f464-4b75-89a4-1472c9a26d5d)
+## Water Bomb ![water_bomb](https://github.com/user-attachments/assets/42baae93-0abc-4682-b099-a2ff56e2340a)
 * These can be crafted with 4 nautilus shells and a regular bomb
 * On land the explosion radius is incredibly pitiful, definitely not worth using
 * In water however they have the same radius as a regular bomb and are the only bombs to function in water
@@ -390,7 +390,7 @@ _These items are all about directly helping you in combat_
 * This can only be obtained via going on an epic quest! See the spoilers section for details
 * Sword beams deal 4 hearts of damage instead of 2
 
-## Fierce Deity Sword ![sword_fierce_deity](https://github.com/user-attachments/assets/b3f5eec7-3603-4688-85cb-dc36282a204f)
+## Fierce Deity Sword ![sword_fierce_deity](https://github.com/user-attachments/assets/14b072d2-4d94-4c62-b718-25215b9c5901)
 * The ultimate weapon! It's able to slash much faster than the average sword and is able to spam sword beams
 * Can be obtained via crafting the True Master Sword surrounded by Deity Shards
 * Sword beams cost hunger to cast, while empty on hunger you are unable to shoot them
