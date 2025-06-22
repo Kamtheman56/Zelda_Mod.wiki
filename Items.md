@@ -33,14 +33,20 @@ Wonderous and rare treasures that can be found throughout the world
 * A fragment of Master Ore that can only be obtained via mining Master Ore in the world
 * Can be used to duplicate Master Upgrade Templates
 
+![Master Upgrade Template](https://github.com/user-attachments/assets/f4feb643-d74f-420d-820c-4917228f76d3)
+
 ## Master Ore* ![master_ore](https://github.com/user-attachments/assets/18caffcf-0c9f-47a0-9c65-f606ac4159aa)
 * A refined clump of Master Shards that can be used for upgrading items within the mod
 * Can only be made with 4 Master Shards and 5 Diamonds in a Crafting Table
+
+![master ore](https://github.com/user-attachments/assets/59b7b104-82a4-4303-a13a-04754983f819)
 * *_Not to be confused with the actual block, this is an item_
 
 ## Refined Master Ore ![refined_master_ore](https://github.com/user-attachments/assets/1eb33938-b532-4daa-a470-1232925fb8ce)
 * Further refined Master Ore that is used for upgrading only the top quality items
 * Can only be crafted with three Master Shards, Master Ore, three Netherite Scraps, and a Netherite Ingot
+
+![refined master ore](https://github.com/user-attachments/assets/d873fd53-a48b-4af6-9cca-ff313cbc3755)
 
 ## Gold Dust ![gold_dust_s](https://github.com/user-attachments/assets/009b903e-3a8f-46b8-aaf6-c141663357c4)
 * A refined gilded dust that can only be found via archaeology as rare loot from Trail Ruins
@@ -78,6 +84,7 @@ Wonderous and rare treasures that can be found throughout the world
 * Can be found rarely from fishing or from archaeology in Trail Ruins
 * Can be duplicated with one Cobblestone and seven Master Shards in a Crafting Table
 
+![Master Upgrade Template](https://github.com/user-attachments/assets/52a30ba2-4d3a-4669-83c4-9051b4013bbe)
 
 # Goddess Pearls
 _Pearls proving your Courage, Wisdom, and Power_
@@ -107,6 +114,9 @@ _Magical items that are able to permanently alter your health_
 * A heart shaped rock
 * Four can be combined to craft a Heart Container
 
+![heart container](https://github.com/user-attachments/assets/73b95498-df40-4b04-abd9-eda01dc2b005)
+
+
 ## Heart Container ![heart_container](https://github.com/user-attachments/assets/5d135f31-aba3-4e25-9112-a51f5223f564)
 * A mystical object overflowing with life energy
 * Can be consumed to permanently increase your maximum hearts by one
@@ -116,15 +126,19 @@ _Magical items that are able to permanently alter your health_
 * A mystical object overflowing with life energy
 * Can be consumed to permanently increase your maximum hearts even further than that of the Heart Container
 * Can be used to increase your maximum hearts to a total of 30 (+20)
-* Can be crafted with a Heart Container (H), Gold Block (G), and Primo Flowers (P) in this pattern
-     PGP
-     GHG
-     PGP
+* Can be crafted with a Heart Container, Gold Blocks, and Primo Heart Flowers
+
+![primo heart container](https://github.com/user-attachments/assets/e3a101a0-f486-4a07-914a-1162bb10db66)
+
+ 
 
 ## Gloom Container ![heart_gloom](https://github.com/user-attachments/assets/92d49e5f-e5bd-474b-a977-2ab86765ed74)
 * A dark object that emanates evil energy
 * Can be consumed to permanently decrease your maximum hearts by one to a minimum of one heart
-* Can be crafted by surrounding a Heart Container with Gloom Clumps
+* Can be crafted by surrounding a Heart Piece with Gloom Clumps
+
+![gloom container](https://github.com/user-attachments/assets/f627570f-624b-43c0-b276-60f10bc877d8)
+
 
 # Potions
 _Special drinks that can grant unique abilities_
@@ -133,17 +147,27 @@ _Special drinks that can grant unique abilities_
 * A red potion that heals 5 hearts when consumed
 * Can be crafted with 4 Heart Flowers and a Glass Bottle in a Crafting Table
 
+![Heart Potion](https://github.com/user-attachments/assets/f3174b60-4119-4e55-a9cb-2d3cd1989cf9)
+
+
 ## Stamina Potion ![stamina_potion](https://github.com/user-attachments/assets/1b786e1e-06a4-4d55-bd54-e2c98eca6427)
 * A green potion that fully restores hunger when consumed
 * Can be crafted with 4 Stamina Fruit and a Glass bottle in a Crafting Table
+
+![Stamina Potion](https://github.com/user-attachments/assets/45b93d8e-3b91-4d6a-b657-9457e528031d)
 
 ## Blue Potion ![blue_potion](https://github.com/user-attachments/assets/c31e9af8-d039-4a7e-9aab-d995fe74b6b5)
 * A very rare blue potion that fully restores hearts and hunger when consumed
 * Can be crafted via combining a Stamina and Heart Potion together
 
+![blue potion](https://github.com/user-attachments/assets/10d8a493-f149-4524-b894-aee20d4644e4)
+
+
 ## Pumpkin Soup ![pumpkin_soup](https://github.com/user-attachments/assets/a2646b1e-67d1-40a9-8d82-f3c35ace7a01)
 * While not a potion this delicious soup can restore 5 hunger shanks when consumed
 * Can be crafted with a glass bottle, raw salmon, and a pumpkin
+
+![pumpkin soup](https://github.com/user-attachments/assets/47437880-ca93-4d7b-a233-42490fba8e4b)
 
 ## Baked Apple ![baked_apple](https://github.com/user-attachments/assets/7f6ba672-335a-43da-9015-102118ce8b92)
 * A cooked apple that restores 2 1/2 hunger shanks
@@ -155,7 +179,7 @@ _Special drinks that can grant unique abilities_
 * Has half the consumption time compared to other potions in the game
 
 ## Chateau Romani ![milk_magic](https://github.com/user-attachments/assets/7f4a7eb7-fa82-4e3c-9b14-a15c39e02cd6)
-* A very rare drink that can only be obtained via special means
+* A very rare drink that can only be obtained via special means. Check spoilers for more info.
 * This fully restores your hunger shanks and gives you 30 saturation points (_nearly double a golden carrot_)
 
 ## Revitalizing Potion ![shield_potion](https://github.com/user-attachments/assets/42a17c43-ebbf-4eec-954e-010716571e97)
