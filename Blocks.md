@@ -1,21 +1,21 @@
 _These are all the blocks you can find in the mod._
 
-## Mask Block
+## Mask Block ![mask_block_active](https://github.com/user-attachments/assets/4e841137-4a7a-4dfa-9847-b5a802ab4160)
 * Work station for the Mask Trader Villager
 * Made with 8 Stone surrounding a Mask of any type
 * Can be activated with the Ocarina to emit a redstone signal of 15
 
-## Secret Stone
+## Secret Stone ![secret_stone](https://github.com/user-attachments/assets/bcbae97a-9abc-43fb-823f-d6635c0e15a4)
 * Incredibly durable stone that is hard to mine with a pickaxe
 * Best to be exploded by TNT, Bombs, or smashing with a Hammer
 * Often indicates a secret is behind it!
 
-## Master Ore
+## Master Ore ![master_ore](https://github.com/user-attachments/assets/55bacc47-9308-4d75-b588-bbb2a034fa86)
 * Requires a Diamond Pickaxe to mine
 * Drops a singular Master Shard when mined
 * Can be found in Deepslate variants as well
 
-## Gloom Block
+## Gloom Block ![gloom_block small](https://github.com/user-attachments/assets/242c4733-1dac-42c8-81be-c65208f235c0)
 * A block comprised of pure malice, standing ontop of it has the chance to give the Gloom effect
 * Can be broken with the Master Sword, otherwise is incredibly difficult to mine
 
@@ -54,14 +54,14 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 ![ancient sword pedestal](https://github.com/user-attachments/assets/a5c7eeaf-635b-4c79-a9d9-fc1bb0159230)
 
 
-## Hookshot Target
+## Hookshot Target ![hook_target2](https://github.com/user-attachments/assets/67967a10-308a-4455-82d9-2294e0326f33)
 * Block that always lets Hookshots grapple towards it
 * Requires a pickaxe to mine
 * Can be crafted with 4 Lapiz Lazuli, 4 Iron Bars, and Redstone
 
 ![hookshot target](https://github.com/user-attachments/assets/f7fa31e3-0a02-442d-8ed6-987152623b68)
 
-## Clawshot Target
+## Clawshot Target ![hook_target](https://github.com/user-attachments/assets/f429debe-8cfc-4ecf-8fe4-871bcbd9b090)
 * Block that always lets Clawshots grapple towards it
 * Can be crafted with 4 Copper, 4 Iron Bars, and Lapiz Lazuli
 * Requires a pickaxe to mine
@@ -146,21 +146,21 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 
 ![Rusted Pressure Switch](https://github.com/user-attachments/assets/4ba73053-3058-4a64-b77f-76b18b90c797)
 
-## Rusted Timed Pressure Switch
+## Rusted Timed Pressure Switch ![pressure_switch_rusted](https://github.com/user-attachments/assets/26178c0c-97f1-4f27-823c-b25a9478f9dc)
 * Functions identically to the Timed Pressure Switch but can only be triggered whilst wearing Heavy Boots or the Goron Mask
 * Can be crafted with a Rusted Pressure Switch and a Clock
 
 ![timed rusted pressure switch](https://github.com/user-attachments/assets/e16a2bb2-d71c-4899-a648-36cae4bfbd22)
 
 
-## Spike Blocks
+## Spike Blocks ![spike profile](https://github.com/user-attachments/assets/01cda533-bed4-405d-9d0c-928493e7941d)
 * Functions similarly to drip stone in that falling on top of them will result in massive damage
 * Touching these blocks will inflict damage, best to avoid them!
 * Can be toggled using a Redstone signal
 * Cannot be crafted and must be acquired through using an Iron Pick or greater with Silk Touch. Any other form of mining will result in an Iron Nugget being dropped
 * Can only be found in structures in the mod including Courage Temples, Wisdom Temples, and Power Temples
 
-## Shiekah Tech Block
+## Shiekah Tech Block 
 * Functions as compact vertical redstone
 * Cannot be crafted but can be found in various dungeons such as the Courage Temple, Wisdom Temple, and Power Temple
 
@@ -173,12 +173,12 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 
 ![Jar](https://github.com/user-attachments/assets/545e419b-2355-4c11-8f45-f0ac50b8b561)
 
-## Locked Door
+## Locked Door ![locked_door](https://github.com/user-attachments/assets/c1f4ba01-2b6b-4384-8be5-e9541e622fdd)
 * An Iron Door with a large lock chaining it
 * Can not be opened or interacted with except for a Small Key
 * _Creative only_
 
-## Locked Boss Door
+## Locked Boss Door ![locked_boss_door](https://github.com/user-attachments/assets/63515253-5c02-43a3-be4a-b974056e1fd8)
 * A Golden Door with a large lock chaining it
 * Can not be opened or interacted with except for a Big Key
 * Small keys have no effect on this door
@@ -187,16 +187,16 @@ By default this tag includes the Damaged Master Sword and Master Dagger.
 # Ocarina Blocks
 _Blocks that interact with specifically the Ocarina item_
 
-## Time Block
+## Time Block ![time_block](https://github.com/user-attachments/assets/fc5240fd-868c-43c6-a5f8-0ba96c09d0d6)
 * A mysterious block that is incredibly durable
 * Interact while using the Ocarina to play the Song of Time and to turn this block transparent
 * Whilst transparent this block can be walked through! This effect can be reversed
 
-## Sun Stone
+## Sun Stone ![sun_stone](https://github.com/user-attachments/assets/51c7fe72-b5eb-4871-9ffa-f1f4c45e47b5)
 * A block depicting both the Sun and the Moon
 * Interact with the Ocarina to play the Sun's Song and change the time of day to either nighttime or daytime
 
-## Note Stone
+## Note Stone ![note_stone](https://github.com/user-attachments/assets/f2aa4b81-cc6b-4100-a451-44231734913d)
 * A block depicting a humble song note
 * Interact with the Ocarina to play the Song of Storms and change the weather. This toggles between storming and sunny weather
 
@@ -216,7 +216,7 @@ _Blocks that interact with specifically the Ocarina item_
 * A gravesight depicting a typical Zora instrument
 * Interact wit the Ocarina to play the Song of Healing and receive a Zora Mask. Doing so consumes the grave
  
-## Zelda Stone
+## Zelda Stone ![zelda_stone_inactive](https://github.com/user-attachments/assets/e9c9cb07-a6e6-4843-b1dc-9bbdd42c0bca)
 * A mysterious block adorned with the Royal Family's crest.
 * Interact with the Ocarina to play Zelda's Lullaby. This causes the block to emit a redstone signal of 15
 * This effect can be reversed 
@@ -227,21 +227,21 @@ _Blocks that interact with specifically the Ocarina item_
 # Miscellaneous 
 _Blocks that don't quite have a category._
 
-## Wild Bomb Flowers
+## Wild Bomb Flowers ![wild_bomb_flower](https://github.com/user-attachments/assets/2b81cdc6-3904-4c9e-b852-7af8e8e16bc4)
 * Generate underground from 0 -> -45
 * Explode when struck by any projectile
 * Have a small chance to drop Bomb Flowers or Bomb Flower Seeds
 * Can be placed upon any surface, including walls and ceilings!
 * When broken with Shears has a chance to drop the Wild Bomb Flower block
 
-## Heart Flowers
+## Heart Flowers ![heart_flower](https://github.com/user-attachments/assets/3aca0840-93e5-4e5e-aa85-835ea79b4701)
 * Grant the entity that enters them a singular heart of healing
 * Can be put in Flower Pots
 * Can be crouched through to ignore it's effects
 * Once used, it will randomly tick until a new fruit reappears
 * Can be picked up with Shears that have Silk Touch
 
-## Primo Heart Flowers
+## Primo Heart Flowers ![primo_flower](https://github.com/user-attachments/assets/feecc43c-4fe6-4cdb-8838-06db02a84394)
 * Premium Heart Flowers that have a Yellow Heart
 * Grant the entity that enters them two hearts of Absorption
 * Can be put in Flower Pots
@@ -249,7 +249,7 @@ _Blocks that don't quite have a category._
 * Once used, it will randomly tick until a new fruit reappears
 * Can be picked up with Shears that have Silk Touch
 
-## Stamina Fruit
+## Stamina Fruit ![stamina_fruit](https://github.com/user-attachments/assets/30ea9b30-4353-4661-96d4-44a0d673a317)
 * Grants the entity that enters them about half their hunger bar
 * Can be crouched through to ignore it's effects
 * Once used, it will randomly tick until a new fruit reappears
@@ -271,47 +271,47 @@ _Blocks that don't quite have a category._
 
 ![gold deku flower](https://github.com/user-attachments/assets/7f0e83fd-3f98-4eb9-96c2-5c6b0f8cedc7)
 
-## Blue Nightshade
+## Blue Nightshade ![nightshade](https://github.com/user-attachments/assets/c535a516-0888-46de-a63f-cc4090b2fd2b)
 * Can be put in Flower Pots
 
-## Sundelion
+## Sundelion ![sundelion](https://github.com/user-attachments/assets/ab47555b-e791-47a0-96b2-27bf15502b5c)
 * Can be put in Flower Pots
 
-## Pork Block
+## Pork Block ![pork_block](https://github.com/user-attachments/assets/6a06ec0c-fd7d-4ddf-8e4d-e164e9976703)
 * Seems to oink when interacted with!
 
 ## Carmine Froglight
 * A red type of Froglight
 * Obtained by eating Magma Cubes with the Don Gero Mask on
 
-## Flames of Courage
+## Flames of Courage ![courage_flame](https://github.com/user-attachments/assets/12460422-2350-4d6d-ae95-a63eb9611308)
 * Hard to break flames that only generate naturally in Courage Temples
 * Can be used to upgrade the Master Sword
 * Grants Tornado Rods Mending
 
-## Flames of Wisdom
+## Flames of Wisdom ![wisdom_flame](https://github.com/user-attachments/assets/4edc5b78-e325-4fcc-be9e-4414935654b8)
 * Hard to break flames that only generate naturally in Wisdom Temples
 * Can be used to upgrade the Master Sword
 * Grants Ice Rods Mending
 
-## Flames of Power
+## Flames of Power ![power_flame](https://github.com/user-attachments/assets/515062f8-6f60-44bd-ba47-d92064bd770d)
 * Hard to break flames that only generate naturally in Power Temples
 * Can be used to upgrade the Master Sword
 * Grants Fire Rods Mending
 
-## Courage Block
+## Courage Block ![pearl_courage](https://github.com/user-attachments/assets/67b3f127-eb8d-47b0-ab98-3c68b2610736)
 * Made from 9 Farore Pearls
 * Can be used with Beacons
 
-## Wisdom Block
+## Wisdom Block ![pearl_wisdom](https://github.com/user-attachments/assets/79aeda93-7d6c-41fc-9ba6-828c017e626d)
 * Made with 9 Nayru Pearls
 * Can be used with Beacons
 
-## Power Block
+## Power Block ![pearl_power](https://github.com/user-attachments/assets/65c53220-5dd7-4c07-84c6-6cfe19780653)
 * Made with 9 Din Pearls
 * Can be used with Beacons
 
-## Time Bricks
+## Time Bricks ![time_bricks](https://github.com/user-attachments/assets/b9c71966-a5f1-4b4b-940a-8055cd8b67eb)
 * A blue type of brick that can be crafted with any Stone Brick variant and Blue Dye.
 * Comes in all of the regular types of blocks you would expect. Including Cracked, Mossy, Stairs, Walls, and Slabs.
 * Requires a Pickaxe to mine
@@ -326,23 +326,23 @@ _Blocks that don't quite have a category._
 ## Malice Block
 * Creative only block that functions identically to Gloom Blocks, but creates red particles around it
 
-## Blue Emerald Block
+## Blue Emerald Block ![blue_emerald_block](https://github.com/user-attachments/assets/190813bc-f78b-4efe-bb74-89183a1f3c55)
 * Made with 9 Blue Emeralds
 * Can be used with Beacons
 
-## Red Emerald Block
+## Red Emerald Block ![red_emerald_block](https://github.com/user-attachments/assets/2f35ba32-e1c6-4111-837e-dbd9de542658)
 * Made with 9 Red Emeralds
 * Can be used with Beacons
 
-## Purple Emerald Block
+## Purple Emerald Block ![purple_emerald_block](https://github.com/user-attachments/assets/d4ab258d-93e0-4345-83ad-f8b6e79f9ce7)
 * Made with 9 Purple Emeralds
 * Can be used with Beacons
 
-## Silver Emerald Block
+## Silver Emerald Block ![silver_emerald_block](https://github.com/user-attachments/assets/88ee0eae-0420-41b6-879f-4a2573b9b07b)
 * Made with 9 Silver Emeralds
 * Can be used with Beacons
 
-## Gold Emerald Block
+## Gold Emerald Block ![gold_emerald_block](https://github.com/user-attachments/assets/d6a89716-1f8b-460c-b003-e2e7885891cc)
 * Made with 9 Gold Emeralds
 * Can be used with Beacons
 
