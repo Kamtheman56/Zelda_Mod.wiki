@@ -74,6 +74,8 @@ To obtain this mighty weapon you must give an Allay your regular Boomerang. Doin
 ## Romani Mask
 The easiest mask to obtain via non-exploring means. This mask is obtained by feeding a cow a golden apple, note it must be the non-enchanted variant. Once you have done so the cow will drop Romani's Mask as a way of solidifying your friendship.
 
+While wearing this mask you are able to use a bottle to milk a cow. However if you try this while it is raining or during a storm you will instead receive a bottle of Chateau Romani.
+
 ## Bunny Hood
 A bit more complicated than the Romani Mask. This mask must be obtained by using a Splash Potion of Speed on a rabbit and giving it speed of any kind. After this you must feed the rabbit a golden carrot, causing the rabbit to transform into the Bunny Hood. 
 
