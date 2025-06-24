@@ -258,18 +258,11 @@ _Blocks that don't quite have a category._
 ## Deku Flower
 * Can be crouched on with the Deku Mask to leap great distances
 * Negates fall damage when fallen on
+* Comes in all 16 colors! Can be combined with any dye for the corresponding color.
+* Gold Deku Flowers allow the Deku Mask to jump much higher when crouched over
+* Blue Deku Flowers always grant the user a Jump Boost. Functioning more like a jump pad.
 
-## Blue Deku Flower
-* Grants a jump boost when stood on
-* Can be crafted from Blue Dye and a Deku Flower
-
-![blue deku flower](https://github.com/user-attachments/assets/a1a4c9e6-f7d7-4055-b045-1144cc020c61)
-
-## Gold Deku Flower
-* Grants a very large jump boost when crouched on with the Deku Mask
-* Can be crafted with Yellow Dye and a Deku Flower
-
-![gold deku flower](https://github.com/user-attachments/assets/7f0e83fd-3f98-4eb9-96c2-5c6b0f8cedc7)
+![new deku flower](https://github.com/user-attachments/assets/3a987627-28bb-41df-8591-bdb19174f915)
 
 ## Blue Nightshade ![nightshade](https://github.com/user-attachments/assets/c535a516-0888-46de-a63f-cc4090b2fd2b)
 * Can be put in Flower Pots
