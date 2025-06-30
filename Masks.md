@@ -67,6 +67,7 @@ _This is where the rest of the masks lie. They are not as complex as the transfo
 * A nocturnal mask that only grants you power at night
 * Gain Night Vision whilst wearing it at night
 * Able to found rarely in Strongholds
+* Resets your insomnia (Phantom) counter when worn. Mine through the night!
 * You are unable to sleep, I wouldn't try it...
 
 ## Bunny Hood 
