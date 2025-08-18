@@ -28,7 +28,8 @@ The most useful page, this has info on where to find everything in the mod. Incl
 * ### [Structures](https://github.com/Kamtheman56/Zelda_Mod/wiki/Structures-and-World-Generation)
  Every structure, where they can generate, and world generation things like Bomb Flowers and Master Ore.
 
-* ### [Spoilers](https://github.com/Kamtheman56/Zelda_Mod/wiki/Spoilers): It's a secret to everyone!
+* ### [Spoilers](https://github.com/Kamtheman56/Zelda_Mod/wiki/Spoilers)
+** It's a secret to everyone!**
 
 ***
 
