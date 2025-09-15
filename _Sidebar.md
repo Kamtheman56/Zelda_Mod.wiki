@@ -1,3 +1,3 @@
-* Items
-* Masks
-* Getting Started
+#  Items
+#  Masks
+#  Getting Started
