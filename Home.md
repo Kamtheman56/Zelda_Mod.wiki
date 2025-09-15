@@ -32,11 +32,4 @@ The most useful page, this has info on where to find everything in the mod. Incl
  **It's a secret to everyone!**
 
 
-***
-
-
-
-_Note: This wiki contains spoilers and is subject to change with future updates._
-
-
 
