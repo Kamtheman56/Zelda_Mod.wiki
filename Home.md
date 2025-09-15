@@ -1,5 +1,7 @@
-# Welcome to the Legendary Armory wiki!
+<img width="1010" height="323" alt="Legendary armory" src="https://github.com/user-attachments/assets/9907065e-fefb-4d82-8197-3980abadedf5" />
 
+
+> [!TIP]
 **Legendary Armory is a mod best spent adventuring and experiencing the mod as spoiler free as possible.** But if you find yourself stuck or need to look up something specific then you can find some useful info here!
 
 # Features
