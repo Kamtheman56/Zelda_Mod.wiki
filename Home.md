@@ -32,6 +32,3 @@ The most useful page, this has info on where to find everything in the mod. Incl
 
 * ### [Spoilers](https://github.com/Kamtheman56/Zelda_Mod/wiki/Spoilers)
  **It's a secret to everyone!**
-
-
-
