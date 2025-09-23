@@ -130,6 +130,8 @@ This dungeon is the only structure to contain Gloom and Gloom related blocks. In
 
 # Temples
 _These large structures are quite rare and each contain a Sacred Flame used for powering up the Master Sword. While they are not mainly a source of loot they can contain some loot inside of them._
+> [!TIP]
+All Temples are guaranteed to contain a Heart Piece
 
 ## Courage Temple
 This decayed Temple is designed to be the easiest structure to conquer of the three dungeons. It's able to spawn in any Forest biome. It is a large church like structure made of Stone Brick variantions, CobbleStone, Cobwebs, and has blue windows. However the elements have taken to it, with large chunks taken out, a decayed roof, and a large tree growing through it, this temple has seen better days. 
