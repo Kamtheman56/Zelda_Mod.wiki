@@ -67,9 +67,10 @@ Inside of each Korok house there's a chance for a secret room to spawn underneat
 
 # Tower
 This tower is not unlike the ones seen in Breath of the Wild, coming in 6 different variations this tower hosts treasure atop it.
+
 ![tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/e98a5316-1b3f-4685-a997-a1fd68bd1433)
 
-The tower is able to spawn in any Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes. This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Pillager Outposts, Master Sword Pedestals, Clock Towers, Arctic Ruins, Chasms, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. The chest atop can contain basic starter gear such as basic swords, Deku Shields, potions, empty maps, compasses, arrows, specialized arrows, and rarely the Paraglider.
+The tower is able to spawn in any _Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes._ This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Pillager Outposts, Master Sword Pedestals, Clock Towers, Arctic Ruins, Chasms, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. The chest atop can contain basic starter gear such as basic swords, Deku Shields, potions, empty maps, compasses, arrows, specialized arrows, and rarely the Paraglider.
 
 > [!TIP]
 Towers always contain a map to another structure.
