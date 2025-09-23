@@ -19,7 +19,9 @@ These premium yellow heart shaped flowers are love filled and grant any entity t
 A rare green fruit that takes on the appearance of a glowing green ground cabbage. When walking through these they restore about half a hunger bar and consume the fruit leaving behind leaves. These plants will naturally regenerate over time, but can be bonemealed to speed this process up. If crouching while passing through you'll leave these plants intact. These rare plants can only spawn in Lush Cave biomes. 
 
 ## Deku Flowers
-These large flat flowers have a hole in the center with a few multicolored pink, gold, or even blue leaves. These plants on their own aren't able to do much, but when combined with the Deku Mask allow the player to leap great heights. The pink and gold variants can spawn somewhat sparsely in Swamp biomes. The blue variant is made via crafting only and allows anyone to gain a jump boost whilst standing on it. Landing on any variant of this plant will negate fall damage.
+These large flat flowers have a hole in the center with a few multicolored pink, gold, or even blue leaves. These plants on their own aren't able to do much, but when combined with the Deku Mask allow the player to leap great heights. The pink and gold variants can spawn somewhat sparsely in Swamp biomes. 
+
+The other variants can be made via crafting with their respective dyes.
 
 ## Master Ore
 
@@ -32,7 +34,7 @@ Master Ore is a reddish pink ore that generates naturally within the overworld. 
 _These basic structures function as a way to get started in the mod. Designed to be easy to find, they can also work as primitive starting bases._
 
 ## Abandoned House
-This house is actually a reference to the older mod called Zelda Sword Skills. This house can spawn in any biome that is marked as a Tiaga biome. So ideally it should work with modded biomes as well. It is a simple spruce house that can contain a fireplace out front as well as a few chests. The house consists of three floors with a base floor, attic, and a hidden basement.
+This house is actually a reference to the older mod called Zelda Sword Skills. This house can spawn in any biome that is marked as a Tiaga biome. It is a simple spruce house that can contain a fireplace out front as well as a few chests. The house consists of three floors with a base floor, attic, and a hidden basement.
 
 ![abandoned house](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/3494b713-efc9-4563-b471-96b30a23ecb7)
 
@@ -42,6 +44,7 @@ When first entering this house one might expect it could still be lived in! But 
 
 Outside there's a 40% chance for there to be a hidden chest underneath the campfire.
 
+> [!TIP]
 There is a small chance for this house to have a hidden basement underneath the Crafting Table. There are quite a few variants such as one containing a hidden chest, a sword pedestal, or being full of mushrooms! There are plenty of surprises waiting for you.
 
 ## Familiar House
@@ -57,7 +60,10 @@ As you go up the stairs you will notice a bed with a chest next to it. The chest
 If you head out back there is a small room likely to contain food and more arrows. There is also a chance for there to be a well near the back of the house. At the very bottom of the well there is a wall made up of Secret Stone that you can detonate to unlock a hidden chest. This pulls from it's own loot table. It's likely to contain Stamina Potions, Heart Potions, fishing rods, emeralds, slingshots, and arrows.
 
 # Forest Haven
-A large forest structure that is home to the Koroks. This large structure is incredibly rare and can only spawn in biomes marked as Forests. This forest is home to many chests as well as many Koroks. Inside of the homes there is a good chance to find a secret lurking underneath the carpets.
+A large forest structure that is home to the Koroks. This large structure is incredibly rare and can only spawn in biomes marked as Forests. This forest is home to many chests as well as many Koroks.
+
+> [!TIP]
+Inside of each Korok house there's a chance for a secret room to spawn underneath the carpets.
 
 # Tower
 This tower is not unlike the ones seen in Breath of the Wild, coming in 6 different variations this tower hosts treasure atop it.
@@ -65,11 +71,14 @@ This tower is not unlike the ones seen in Breath of the Wild, coming in 6 differ
 
 The tower is able to spawn in any Plains, Tiaga, Savanna, Mountain, Forest, Hill, Badlands, and Desert biomes. This is done via tags so it should be compatible with modded biomes as well. If you're able to climb to the top of the tower, you'll be guaranteed to find an Explorer's Map that can lead to quite a few places. Leading to Jungle Temples, Desert Pyramids, Pillager Outposts, Master Sword Pedestals, Clock Towers, Arctic Ruins, Chasms, Graveyards, Courage Temples, Power Temples, and Wisdom Temples these are a great resource for those looking for some direction in the mod. The chest atop can contain basic starter gear such as basic swords, Deku Shields, potions, empty maps, compasses, arrows, specialized arrows, and rarely the Paraglider.
 
+> [!TIP]
+Towers always contain a map to another structure.
+
 # Graveyards
 These spooky dungeons spawn in Plains biomes and take the appearance of a poorly kept graveyard. In the center of the graveyard is a small stone structure that has a ladder leading downward.
 ![Graveyard'](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/10dd622d-2f8e-4f1b-a8b5-86c1db77bb53)
 
-Despite being a small dungeon, this structure will always contain a map to a Master Sword Pedestal. Inside of this crypt you are able to find mostly undead creatures
+Despite being a small dungeon, this structure will always contain a map to a Master Sword Pedestal. Inside of this crypt you are able to find mostly undead creatures.
 
 # Abandoned Clock Tower
 A poor abandoned clock tower, it's almost as if it's wreckage from some kind of big impact. Regardless this structure has decayed and contains a monster spawner beneath. Inside the basement is a guaranteed mask being either a Spooky, Skull, Troupe, Keaton, Gerudo, or Deku Mask. 
@@ -106,13 +115,16 @@ An iced over ruins that is a difficult dungeon that should require some prep tim
  Hidden under the circle of ice is a long tunnel that drops into a water source. Following below leads to an underground structure comprised of Ice, Packed Ice, and variants of Time Bricks. **This dungeon is very dark and it is recommended to bring torches or another light source.**
 As you descend down the stairs you enter a large room with chests in the corner as well as Stray spawners. You can either continue to the right staircase or dig your way down through the ice in the floor. Continuing down to the bottom room reveals a large chest likely to contain a dungeon item such as an Ice Rod, Zora Tunic, Flippers, or Hookshot.
 
-Near the back end of the temple there are some Blocks of Time that require the Ocarina to navigate through or a lot of patience! This Dungeon is designed to test your skills, so it's best to take caution.
+Near the back end of the temple there are some Blocks of Time that require the Ocarina to navigate through or a lot of patience! 
+
+> [!TIP] 
+This Dungeon is designed to test your skills, so it's best to take caution.
 
 ## Chasm
-An overgrown ruin that appears to have fallen from the sky. Located in the very center is a chasm comprised entirely of Gloom. **This is designed as a true test of skill and made to be quite difficult.**
-
-Upon descending the tunnel you are greeted with a linear pathway and zombie spawners. Looking up you'll notice some Clawshot blocks as well as Jars that contain randomized loot. The jars can contain Emeralds, Arrows, or Seeds.
-
+An overgrown ruin that appears to have fallen from the sky. Located in the very center is a chasm comprised entirely of Gloom. 
+This dungeon is the only structure to contain Gloom and Gloom related blocks. Inside you'll find Darknuts and Dark Knights patrolling the corridors.
+> [!TIP]
+**This dungeon is designed as a true test of skill and made to be quite difficult.**
 
 
 
@@ -131,11 +143,14 @@ While this Temple is designed to be easy, it features a unique labyrinth underne
 
 
 ## Wisdom Temple
-This ziggurat inspired structure is the middle structure and designed to be more of a maze. It's able to spawn in Mangrove Swamps. It takes the appearance of a large Mud Brick and Sandstone structure with a set of stairs ascending to the top on opposing sides. At the very top of this structure there lies an opening with what looks like a Sandstone well. This structure is the largest vertical structure in the mod. **This structure will require a form of water breathing or a lot of patience.**
+This ziggurat inspired structure is the middle structure and designed to be more of a maze. It's able to spawn in Mangrove Swamps. It takes the appearance of a large Mud Brick and Sandstone structure with a set of stairs ascending to the top on opposing sides. At the very top of this structure there lies an opening with what looks like a Sandstone well.
 
 ![2024-03-24_14 40 21](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0dc5cde2-4148-49cc-acc2-8bc9f02064cd)
 
 This structure is a long vertical dungeon, that is a true test of your navigational ability. Whilst underwater the main path is downward, this will take you towards the Sacred Flame. Exploring in any other direction is likely to lead you to a generous amount of treasure.
+
+> [!TIP]
+**This Temple will require a form of water breathing or a lot of patience.**
 
 ## Power Temple
 The final temple in the mod. This large salamander like structure is only found within the Nether dimension and is unable to be found in the over world. It is designed as a true test of strength and is comprised of Blackstone, Deep slate, Magma Blocks, and lots of lava.
@@ -144,4 +159,5 @@ The final temple in the mod. This large salamander like structure is only found 
 
 Being the final Temple, this dungeon has a main path that's dead ahead. This path will lead you to a combat encounter with Darknuts before bringing you to the Sacred Flame. Exploring to either side route will lead you towards many encounters with monsters and high chances for treasure.
 
+> [!TIP]
 Within the walls of most of this structure are large pockets of lava that are designed to keep players from digging through. You may still be able to cheese it with a lot of patience or fire resistance.
