@@ -64,7 +64,7 @@ This being the last upgrade makes it such an expensive one! The Sword deals 15 d
 # Fierce Deity Sword
 The Fierce Deity Sword is the ultimate sword within the mod and is incredibly hard to obtain. After obtaining the True Master Sword you must obtain 8 Fierce Deity Shards. The best way to obtain these are Ancient Cities with a 3% chance within each chest. Outside of this you can look in Pillager Mansions or End Ships all with a 1% chance of locating them.
 
-This sword is crafted with the True Master Sword in the middle surrounded by 8 Fierce Deity Shards in a Crafting Table. This sword has double the attack speed of an average sword and is able to spam sword beams at the cost of hunger. This sword is unbreakable.
+This sword is crafted with the Magic Sword in the middle surrounded by 8 Fierce Deity Shards in a Crafting Table. This sword has double the attack speed of an average sword and is able to spam sword beams at the cost of hunger. This sword is unbreakable.
 
 # Magic Boomerang
 To obtain this mighty weapon you must give an Allay your regular Boomerang. Doing so will cause it to transform into the magical variant.
@@ -77,7 +77,7 @@ The easiest mask to obtain via non-exploring means. This mask is obtained by fee
 While wearing this mask you are able to use a bottle to milk a cow. However if you try this while it is raining or during a storm you will instead receive a bottle of Chateau Romani.
 
 ## Bunny Hood
-A bit more complicated than the Romani Mask. This mask must be obtained by using a Splash Potion of Speed on a rabbit and giving it speed of any kind. After this you must feed the rabbit a golden carrot, causing the rabbit to transform into the Bunny Hood. 
+A bit more complicated than the Romani Mask. This mask must be obtained by using a Splash Potion of Speed on a rabbit. After this you must feed the rabbit a golden carrot, causing the rabbit to transform into the Bunny Hood. 
 
 ## Great Fairy Mask
 This mask is obtained similarly to the Romani Mask. Simply crouch + right click an Allay with a golden apple and it will be transformed into the Great Fairy Mask! It would be wise to breed the Allay first before transforming one.
