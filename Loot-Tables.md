@@ -3,23 +3,26 @@ All loot percentages from structures can be found here
 
 ***
 
-## Dungeons
-* Din's Pearl 8%
-* Light Arrow 8%
-* Lens of Truth 10%
-* Hero's Bow 12%
-* Hero Sword 5%
-* Blue Potion 12%
-* Boomerang 15%
-* Stamina Potion 30%
-* Heart Potion 35%
-* Hammer 40%
-* Deku Shield 40%
-* Slingshot 42%
-* Bomb 50%
-* Fire Arrows 55%
-* Ice Arrows 55%
-* Lightning Arrows 55%
+## Monster Spawner Rooms
+
+
+| Treasure  | Percent Chance of Spawning |
+| ------------- | ------------- |
+| Hero's Sword  | 5%  |
+| Din's Pearl  | 8%  |
+| Light Arrow  | 8%  |
+| Lens of Truth  | 10%  |
+| Hero's Bow  | 12%  |
+| Blue Potion  | 12%  |
+| Boomerang  | 15%  |
+| Stamina Potion  | 35%  |
+| Hammer  | 40%  |
+| Deku Shield  | 40%  |
+| Slingshot  | 42%  |
+| Bomb  | 50%  |
+| Fire Arrow  | 55%  |
+| Ice Arrow  | 55%  |
+| Shock Arrow  | 55%  |
 
 ## Mineshafts
 * Blue Potion 5%
