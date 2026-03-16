@@ -176,7 +176,6 @@ _These items function more as useful tools for interacting with the world_
 * A pair of mitts that can be used to mine stone and dirt with the same speed as a stone equivalent
 * Can be found in Mineshafts
 * Is able to create pathways similar to a shovel by Right Clicking
-* Able to be found in Mineshafts
 
 ## Mogma Mitts ![mogma_mitts](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/c5df96f6-33cd-47f9-9e1e-2b39eb0d94aa)
 * An upgraded pair of Digging Mitts that are the equivalent of an iron tool, they do however have a quick digging speed
@@ -188,14 +187,16 @@ _These items function more as useful tools for interacting with the world_
 
 ## Wooden Hammer ![hammer](https://github.com/user-attachments/assets/2c790ef9-2083-48d9-8dbe-200d2e3233e6)
 * A gigantic hammer that has 260 durability
-* It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone via Right Clicking
+* By holding Right Click you are able to charge up an AoE ground slam attack!
+* Is able to pound down Wooden Pegs
 * It deals 4.5 hearts with a very slow attack speed, be sure to attack carefully
 * Found in Dungeons
 
 ## Megaton Hammer ![hammer_megaton](https://github.com/user-attachments/assets/7853650f-d272-44ee-b654-43f736adad72)
 * A gigantic metal hammer that has 520 durability
-* It's able to smash through weak blocks being Cobblestone, Cobbled Deepslate, Cracked Deepslate Bricks, Cracked Stone Bricks, and Secret Stone via Right Clicking
+* By holding Right Click you are able to charge up an AoE ground slam attack!
 * It deals 5 hearts with a very slow attack speed, be sure to attack carefully
+* Can pound down Wooden and Copper Pegs
 * Found in Bastions
 
 ## Paraglider ![paraglider](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/bb84663a-d054-4cbb-b341-856602e83d41)
@@ -430,7 +431,7 @@ _These items are all about directly helping you in combat_
 ![Biggoron sword](https://github.com/user-attachments/assets/58d499d7-83dc-4127-bd33-d674f5105269)
 
 ## Master Sword ![master_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/2d7c9c78-852b-440c-a1f5-27cc9f9ed4f4)
-* The legendary sword that while at full health and Shift Right Clicking is able to shoot out a sword beam
+* The legendary sword that while at full health is able to shoot Sword Beams by Left Clicking.
 * Able to easily clear out Sculk and Sculk related blocks
 * This sword cannot be enchanted through normal means
 * _All variants of the Master Sword are immune to being burned_
