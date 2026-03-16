@@ -37,7 +37,7 @@ These winged baddies are a weak mob that is more of a pest than anything else. K
 ![chuchu](https://github.com/user-attachments/assets/30ba7377-7ad9-470b-ad46-51a8476eb96b)
 
 
-These sentient jellies are a mid tier mob very similar to slimes. Chus will try to overwhelm you by using group tactics as just like with slimes, when slain they will split into smaller versions of themselves. Chus come in four different varieties including Blue, Fire, Ice, and Electric with each having their own differences. 
+These sentient jellies are a mid tier mob very similar to slimes. Chus will try to overwhelm you by using group tactics. Chus come in four different varieties including Blue, Fire, Ice, and Electric with each having their own differences. 
 * Blu Chus are able to spawn in _Forest, Flower Forest, Birch Forest, Old Growth Birch Forest, Dark Forest, and Plains biomes._ These chus have no special attributes but are the most common!
 * Fire Chus spawn exclusively in the Nether in _Nether Wastes, Soul Sand Valleys, Crimson Forests, Warped Forests, and Basalt Deltas._ Fire Chus are able to set the player on fire if coming into direct contact with them.
 * Ice Chus spawn in _Snowy Plains, Ice Spikes, Frozen Peaks, Jagged Peaks, Snowy Slopes, Frozen Oceans, Deep Frozen Oceans, Groves, Frozen Rivers, Snowy Taigas, and Snowy Beaches_. When coming into contact they will apply the same effect as being submerged in Powdered Snow.
