@@ -29,13 +29,13 @@ The Master Sword when combined with a Refined Master Ore Item and Master Upgrade
 ## The True Master Sword
 Once you have obtained the Golden Sword you must locate the three Sacred Flames. These flames can be done in any order you wish, but I recommend going with the order listed below. 
 
- The Courage Flame can be located within a Courage Temple found in forest biomes. Upon locating the flame, right click it with the Golden Master Sword. Doing so will give you the enchantment Sweeping Edge 1.
+ The Courage Flame can be located within a Courage Temple found in forest biomes. Upon locating the flame, right click it with the Golden Master Sword. Doing so will give you the enchantment Sword Spinner. Allowing you to now perform a sword spin by Crouching + Right Click to begin charging.
 
 After this locate a Wisdom Temple found in Mangrove Swamp biomes. Once you have delved into the temple and reached the bottom you'll find the Wisdom Flame. Right click this flame with the Golden Master Sword to receive Unbreaking 2. 
 
 Next you'll want to locate a Power Temple found exclusively in the Nether. Once you have platformed your way to the top of this temple, you'll find the Power Flame. Right click this flame to receive Smite 3 the final enchantment.
 
-Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. The previous enchantments now become Smite III, Sweeping Edge III, and Looting III. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams. The improved sword beams deal 4 damage.
+Once you have conquered the temples and applied the enchantments you'll want to return the Master Sword to any Unlocked Master Sword Pedestal. This must be an Unlocked Master Sword Pedestal and not a crafted Stone Pedestal. Once you do so the sword will transform, revealing the True Master Sword in it's place. The previous enchantments now become Smite III, Sweeping Edge III, Sword Spinner III, and Looting III. Gaining a +3 damage increase from the Golden Master Sword, giving you a total of 12 damage. The sword is unbreakable and is able to cast more powerful sword beams. The improved sword beams deal 4 damage.
 
 # Creating the Reforged Sword
 This is an arduous task that can be used to create an even more powerful sword than the True Master Sword. This process requires a lot of work and once you start the forging process it is impossible to go back!
@@ -72,7 +72,8 @@ To obtain this mighty weapon you must give an Allay your regular Boomerang. Doin
 # Obtaining special Masks
 
 ## Romani Mask
-The easiest mask to obtain via non-exploring means. This mask is obtained by feeding a cow a golden apple, note it must be the non-enchanted variant. Once you have done so the cow will drop Romani's Mask as a way of solidifying your friendship.
+The easiest mask to obtain via non-exploring means. This mask is obtained by feeding a cow a golden apple. 
+(_note it must be the non-enchanted variant._) Once you have done so the cow will drop Romani's Mask as a way of solidifying your friendship.
 
 While wearing this mask you are able to use a bottle to milk a cow. However if you try this while it is raining or during a storm you will instead receive a bottle of Chateau Romani.
 
