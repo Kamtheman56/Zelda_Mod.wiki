@@ -33,7 +33,8 @@ Wonderous and rare treasures that can be found throughout the world
 * A fragment of Master Ore that can only be obtained via mining Master Ore in the world
 * Can be used to duplicate Master Upgrade Templates
 
-![Master Upgrade Template](https://github.com/user-attachments/assets/f4feb643-d74f-420d-820c-4917228f76d3)
+<img width="281" height="135" alt="Master Upgrade Template recipe" src="https://github.com/user-attachments/assets/2ffde7b5-bfbb-4497-95d2-2946f5296db1" />
+
 
 ## Master Ore* ![master_ore](https://github.com/user-attachments/assets/18caffcf-0c9f-47a0-9c65-f606ac4159aa)
 * A refined clump of Master Shards that can be used for upgrading items within the mod
@@ -62,8 +63,12 @@ Wonderous and rare treasures that can be found throughout the world
 * Can be found via fishing as a treasure, archaeology, or rarely from slaying Pillagers
 
 ## Deity Shard ![sword_fragment](https://github.com/user-attachments/assets/779c3ed1-9574-489e-ada4-e3bae7281af3)
-* A fragment of the Fierce Deity Sword it can only be found in Ancient Cities with a 1% chance
-* Can use 8 surrounding the True Master Sword to craft the Fierce Deity Sword
+* A fragment of the Fierce Deity Sword it can only be found in Ancient Cities with a 1% chance.
+* Phantom Ganondorf will always drop 1-3 upon defeat.
+* Can use 8 surrounding the Magic Sword to craft the Fierce Deity Sword.
+
+<img width="272" height="141" alt="fd sword" src="https://github.com/user-attachments/assets/afa8c34d-8d62-40ce-aa62-bab12cba8849" />
+
 
 ## Bomb Flower Seeds ![bomb_seed](https://github.com/user-attachments/assets/56804a16-1427-427a-9548-cbf157fab3b2)
 * A odd seed that can be planted to grow Bomb Flowers
@@ -84,12 +89,13 @@ Wonderous and rare treasures that can be found throughout the world
 * Can be found rarely from fishing or from archaeology in Trail Ruins
 * Can be duplicated with one Cobblestone and seven Master Shards in a Crafting Table
 
-![Master Upgrade Template](https://github.com/user-attachments/assets/52a30ba2-4d3a-4669-83c4-9051b4013bbe)
+<img width="281" height="135" alt="Master Upgrade Template recipe" src="https://github.com/user-attachments/assets/2ffde7b5-bfbb-4497-95d2-2946f5296db1" />
 
 # Goddess Pearls
 _Pearls proving your Courage, Wisdom, and Power_
 
-## Farore's Pearl ![pearl_courage](https://github.com/user-attachments/assets/0b0bd7e9-4d11-401d-b8f7-0731e8c9427f)
+## Farore's Pearl <img width="16" height="16" alt="pearl_courage" src="https://github.com/user-attachments/assets/eff1662d-addd-408f-859a-4cfe6cad9d86" />
+
 * An orb proving your Courage, it is needed for unlocking the Master Sword Pedestal
 * Can be used to create a Courage Block, this can be used for beacons!
 * Can be used to upgrade the Kokiri Tunic into the Champion's Tunic
@@ -101,7 +107,7 @@ _Pearls proving your Courage, Wisdom, and Power_
 * Can be used to upgrade the Zora Tunic into the Water Dragon's Scale
 * Can be found when defeating Elder Guardians or very rarely from Shipwrecks
 
-## Din's Pearl ![pearl_power](https://github.com/user-attachments/assets/3c58712d-b091-4d71-96b5-abec93e5ce69)
+## Din's Pearl <img width="16" height="16" alt="pearl_power" src="https://github.com/user-attachments/assets/060aa26c-34d3-490c-9b9f-f161b793221c" />
 * An orb proving your Power, it is needed for unlocking the Master Sword Pedestal
 * Can be used to create a Power Block, this can be used for beacons!
 * Can be used to upgrade the Goron Tunic into the Fire Shield Earrings
