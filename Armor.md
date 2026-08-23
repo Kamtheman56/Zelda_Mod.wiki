@@ -100,6 +100,14 @@ _This set was modeled, textured, and designed by Daniel RL too!!_
 
 <img width="234" height="130" alt="champion leathers recipe" src="https://github.com/user-attachments/assets/4517e27d-aef3-4613-840d-32c0dd2cc85f" />
 
+## Climber's Gear <img width="16" height="16" alt="climbing_tunic" src="https://github.com/user-attachments/assets/3ef7c114-7550-4d7e-bdbc-79467a18238f" />
+* A unique tunic that grants the wearer increased grip strength, allowing them to scale normally impossible surfaces whilst crouching.
+* Allows the user to crawl up surfaces whilst crouching. This comes at the cost of hunger! This full set grants 12 armor points.
+* Can only be found rarely atop Towers or in Bokoblin Camps.
+
+## Yiga Clan Outfit <img width="16" height="16" alt="yiga_clan_mask" src="https://github.com/user-attachments/assets/52955ea5-461f-4121-a461-15b6d72ae5d2" />
+* An armorset befitting worshippers of the Demon King. Grants the wearer 14 armor points.
+* Can rarely be found in Chasms.
 
 ## Archaic Tunic ![archaic_tunic](https://github.com/user-attachments/assets/bf602d23-e425-447c-b35e-fdd6ecd1bf26)
 * A humble green tunic that can rarely be found in Chasms.
