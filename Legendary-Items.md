@@ -32,7 +32,7 @@ _These items all fire some sort of projectile!_
 
 ### Magic Boomerang ![boomerang_magic](https://github.com/user-attachments/assets/5214e148-1ec3-461e-a069-67c679e8a6f8)
 * A Boomerang that has been enhanced by an Allay's magic, it deals 2x the damage and is able to fly through the water
-* This item can only be obtained via upgrading a regular Boomerang check out Spoilers for more info
+* This item can only be obtained via upgrading a regular Boomerang check out [Spoilers](https://github.com/Kamtheman56/Zelda_Mod/wiki/Spoilers) for more info
 
 
 ### Gale Boomerang ![boomerang_gale](https://github.com/user-attachments/assets/0152c15d-4590-4919-8406-2f6ec23ca382)
@@ -57,38 +57,41 @@ _These items all fire some sort of projectile!_
 
 ![Reinforced Heros bow](https://github.com/user-attachments/assets/68a5e499-ade5-4896-94b5-65e2b343cfef)
 
-### Fire Arrows![fire_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f57a32ab-526b-4fb4-b521-9b3cb164cf15)
+### Fire Arrows <img width="16" height="16" alt="fire_arrow" src="https://github.com/user-attachments/assets/fc7cc979-74b8-4d70-aaf0-f0fa4873efff" />
 * These magical arrows are able to light enemies on fire, blocks, and melt through ice
 * They deal 1.5 hearts of damage and set enemies on fire for 600 ticks or 30 seconds
 * Can be found in most structures and as a rare Skeleton Drop
 * Obtainable as a rare bartering trade from Piglins
 * Can be crafted with Fire Chu Jelly and an arrow
 
-![fire arrow](https://github.com/user-attachments/assets/500c184b-f1f3-4598-ac60-2cfb438b221c)
+<img width="253" height="133" alt="fire arrow crafting" src="https://github.com/user-attachments/assets/da34e51f-f2ce-4c7e-b5dc-0cebdddd8597" />
 
-### Ice Arrows ![ice_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/054ed6d6-aeaf-4ee3-8b7d-1cb4706ea8b6)
+
+### Ice Arrows <img width="16" height="16" alt="ice_arrow" src="https://github.com/user-attachments/assets/0e9255d9-33e3-4411-a0ae-deeb1860d623" />
 * These magical arrows are able to generate platforms of ice if shot into water. These platforms will not stay long and will disappear after a while
 * They deal 1.5 hearts of damage and give enemies the frozen status (_same as being in powdered snow_) for 2 seconds
 * Can be found in most structures and as a rare Skeleton drop
 * Can be crafted with Ice Chu Jelly and an arrow
 
-![ice arrow](https://github.com/user-attachments/assets/59e491ca-cec8-4c06-93ad-78a2607f1b86)
+<img width="259" height="131" alt="ice arrow crafting" src="https://github.com/user-attachments/assets/b2bc9de8-f88e-4d39-abcd-527914a8af6d" />
 
-### Shock Arrows ![lightning_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/43463e49-e79e-4903-8ac7-a5915c7fe42e)
+
+### Shock Arrows <img width="16" height="16" alt="shock_arrow" src="https://github.com/user-attachments/assets/c785db38-df11-48a5-b6a7-e52e8dab3af0" />
 * These arrows function best if fired when raining or if the target is in the water. If so they will deal increased electrical damage
 * If fired during rain or a thunderstorm whilst the sky is visible will summon a bolt of lightning where this arrow lands
 * They deal 1.5 hearts of damage unless striking an enemy in the water in which case they will deal around 5
 * Can be found in most structures and as a rare Skeleton drop
 * Can be crafted with Electric Chu Jelly and an arrow
 
-![shock arrow](https://github.com/user-attachments/assets/d5f8dabc-f3f7-44f8-95fc-4954ad720f96)
+
+<img width="260" height="133" alt="shock arrow crafting" src="https://github.com/user-attachments/assets/21ec8f90-0424-4382-9dbe-df23b2df5320" />
 
 
-### Bomb Arrows ![bomb_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/76eece0f-b9d0-43d9-8acc-65999e675f2d)
+### Bomb Arrows <img width="16" height="16" alt="bomb_arrow" src="https://github.com/user-attachments/assets/95cb1bc1-12ac-4b5c-8cc9-65f940cfe32f" />
 * Able to be crafted with any Bomb type, these arrows cause an explosion wherever they strike
 * The actual explosion is enough to deal 6 hearts to anyone close to the explosion! _Try not to get hit by one_
 
-![bomb arrow](https://github.com/user-attachments/assets/736bee7d-a71f-4024-92ad-80b7bc131be9)
+<img width="270" height="135" alt="bomb arrow recipe" src="https://github.com/user-attachments/assets/cfc304f4-d41f-4598-9fb3-6844d0930553" />
 
 
 ### Light Arrows ![light_arrow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/a789b637-ab5c-4ef8-a9b0-8b62b25356de)
@@ -153,13 +156,18 @@ _These items function more as useful tools for interacting with the world_
 * _This item can only be crafted_
 
 ## Goddess Clawshot ![clawshot_goddess](https://github.com/user-attachments/assets/aa47a77d-cd93-47d8-9ba7-845181ed4e4b)
-* An upgraded Clawshot that has double the effective range
-* The effective range is 40 blocks
-* Can latch onto the same blocks as the Clawshot
-* This can be made with a Chain Extender, Clawshot, and a Master Upgrade Template in a Smithing Table
+* An upgraded Clawshot that has double the effective range.
+* The effective range is 40 blocks.
+* Can latch onto the same blocks as the Clawshot.
+* This can be made with a Chain Extender, Clawshot, and a Master Upgrade Template in a Smithing Table.
 
 ![goddess clawshot](https://github.com/user-attachments/assets/f247b87a-0eb2-49d6-9c11-73a952eda4c3)
 * _This item can only be crafted_
+
+## Gripshot <img width="16" height="16" alt="gripshot" src="https://github.com/user-attachments/assets/fe21d884-083a-472a-ad19-d33ebf451b6e" />
+* An upgraded Goddess Clawshot that is able to grapple onto anything!
+* Can only be upgraded with a Master Upgrade Template, Goddess Clawshot, and Refined Master Ore in a Smithing Table.
+<img width="235" height="133" alt="grip recipe" src="https://github.com/user-attachments/assets/9aeada30-117a-491d-866a-ff23c5c7abf3" />
 
 ## Deku Stick ![deku_stick](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/228390c7-d01f-4254-97fa-ba2f0ea8f577)
 * A large stick that can be used to bludgeon enemies 
