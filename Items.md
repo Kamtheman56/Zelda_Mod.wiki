@@ -5,29 +5,37 @@ Wonderous and rare treasures that can be found throughout the world
 
 ## Blue Emerald ![blue_emerald](https://github.com/user-attachments/assets/46a247cd-3c39-40d4-bc8c-d9f160c22dc6)
 * A unique currency that can only be obtained via the Mysterious Trader 
-* Worth 5 Emeralds
-* Able to be obtained via trading Korok Seeds and are unable to be crafted
-* Can be used to craft Blue Emerald Blocks
+* Worth 5 Emeralds.
+* Able to be obtained via trading Korok Seeds and are unable to be crafted.
+* Can be used to craft Blue Emerald Blocks.
 
 ## Red Emerald ![red_emerald](https://github.com/user-attachments/assets/d043031c-6eed-4ad6-9631-b24e0e4a5142)
-* A unique currency that can be obtained via crafting 4 Blue Emeralds together
-* Worth 20 Emeralds
-* Can be used to craft Red Emerald Blocks
+* A unique currency that can be obtained via crafting 4 Blue Emeralds together.
+* Worth 20 Emeralds.
+* Can be used to craft Red Emerald Blocks.
 
 ## Purple Emerald ![purple_emerald](https://github.com/user-attachments/assets/e3fefc33-0203-4d40-9165-e14be95f37e8)
-* A unique currency that can be obtained via crafting 2 Red Emeralds and 2 Blue Emeralds together
-* Worth 50 emeralds
-* Can be used to craft Purple Emerald Blocks
+* A unique currency that can be obtained via crafting 2 Red Emeralds and 2 Blue Emeralds together.
+* Worth 50 emeralds.
+* Can be used to craft Purple Emerald Blocks.
 
 ## Silver Emeralds ![silver_emerald](https://github.com/user-attachments/assets/6717753f-28e7-4fa4-8195-105db05df20d)
-* A unique currency that can be obtained via crafting 2 Purple Emeralds together
+* A unique currency that can be obtained via crafting 2 Purple Emeralds together.
 * _Worth 100 Emeralds!_
-* Can be used to craft Silver Emerald Blocks
+* Can be used to craft Silver Emerald Blocks.
 
 ## Gold Emeralds ![gold_emerald](https://github.com/user-attachments/assets/c77f6328-4ea5-4f43-8b5f-33d7d64cfa8d)
-* A unique currency that can be obtained via crafting 3 Silver Emeralds together
+* A unique currency that can be obtained via crafting 3 Silver Emeralds together.
 * _Worth 300 Emeralds!!_
-* Can be used to craft Gold Emerald Blocks
+* Can be used to craft Gold Emerald Blocks.
+
+## Korok Seed <img width="16" height="16" alt="korok_seed" src="https://github.com/user-attachments/assets/ce4b53ee-289a-4ceb-b4aa-06515636654d" />
+* A gift given to players by Koroks.
+* Despite having a strange smell, the Mysterious Trader will accept these in exchange for Premium Currencies.
+* Can be cooked and eaten...
+
+## Hetsu's Gift <img width="16" height="16" alt="korok_seed_gift" src="https://github.com/user-attachments/assets/153c4e98-a8bd-4df9-b3eb-3754fdcc2fe5"/>
+* Apparently a well "made" gift...
 
 ## Master Shard ![master_shard](https://github.com/user-attachments/assets/66916ae8-8be2-4a2e-b7ff-2a574fde092c)
 * A fragment of Master Ore that can only be obtained via mining Master Ore in the world
@@ -75,6 +83,13 @@ Wonderous and rare treasures that can be found throughout the world
 * These work just like any crop and must be planted near water to grow
 * Can be found from breaking Wild Bomb Flowers or rarely from fishing as junk
 
+## Monster Guts <img width="16" height="16" alt="monster_guts" src="https://github.com/user-attachments/assets/6d3938e2-7668-4e72-be98-25c4989816a2" />
+* A nasty set of guts that drops from Bokoblins.
+* Can be used in place of Nether Wart in brewing stands.
+* Can be eaten in a pinch...
+
+<img width="340" height="159" alt="brewing " src="https://github.com/user-attachments/assets/d31b5e0a-e960-47e3-8f5a-d722811eaeec" />
+
 ## Chu Jellies ![chu_jelly_blue](https://github.com/user-attachments/assets/03a73434-af66-4a73-8d2a-ffa52247e84b)
 * These delicious looking jellies are dropped from all variety of Chuchus
 * Each variant can be crafted with an arrow to create the matching Magical Arrow Type
@@ -90,6 +105,18 @@ Wonderous and rare treasures that can be found throughout the world
 * Can be duplicated with one Cobblestone and seven Master Shards in a Crafting Table
 
 <img width="281" height="135" alt="Master Upgrade Template recipe" src="https://github.com/user-attachments/assets/2ffde7b5-bfbb-4497-95d2-2946f5296db1" />
+
+## Small Key <img width="16" height="16" alt="key_small" src="https://github.com/user-attachments/assets/b4ec2c37-ea24-45fa-b3ef-31e646fea870" />
+* Creative only item that can be used to unlock locked doors!
+> [!TIP]
+Use this command to give you a key that allows players to unlock doors in Adventure Mode!
+/give @p zeldamod:key_small{CanPlaceOn:["zeldamod:locked_door"]}
+
+## Big Key <img width="16" height="16" alt="key_big" src="https://github.com/user-attachments/assets/66254f44-2a92-4906-95f6-8d7b662d4c09" />
+* Creative only item that can be used to unlock locked boss doors!
+> [!TIP]
+Use this command to give you a key that allows players to unlock doors in Adventure Mode!
+/give @p zeldamod:key_big{CanPlaceOn:["zeldamod:locked_boss_door"]}
 
 # Goddess Pearls
 _Pearls proving your Courage, Wisdom, and Power_
