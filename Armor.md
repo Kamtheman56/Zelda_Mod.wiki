@@ -23,7 +23,8 @@ _This contains info on what all of the armors do and some tips on how to use the
 * The chestplate grants an additional swimming bonus that can be stacked with the Zora Flippers.
 * Can be crafted from the respective Zora piece, Master Ore, and a Master Upgrade Template in a Smithing Table. The leggings can be made with Iron Leggings instead of a Zora Piece.
 <img width="344" height="158" alt="zora armor crafting" src="https://github.com/user-attachments/assets/603d6aa3-b7b6-411d-a1e0-0120b6e87ed6" />
-<img width="343" height="159" alt="zora armor leggings" src="https://github.com/user-attachments/assets/67ab2e84-d9a2-4d77-92bb-5e5ffc0b69c5" />
+<img width="337" height="151" alt="zora armor leggings" src="https://github.com/user-attachments/assets/83769377-ac60-4f3c-b70e-1f70a7a604a7" />
+
 
 _This set was modeled, textured, and designed by Daniel RL_
 
@@ -36,11 +37,11 @@ _This set was modeled, textured, and designed by Daniel RL_
 
 ![goron hat](https://github.com/user-attachments/assets/52a067c0-b154-4e5b-8c21-20d82285e0cf)
 
-## FlameBreaker Set<img width="16" height="16" alt="flamebreaker_chestplate" src="https://github.com/user-attachments/assets/e77205af-a14d-45d1-9209-881ae14bda3b" />
+## FlameBreaker Set <img width="16" height="16" alt="flamebreaker_chestplate" src="https://github.com/user-attachments/assets/e77205af-a14d-45d1-9209-881ae14bda3b" />
 * An upgraded form of the Goron Set that grants ultimate protection. The full set grants 21 points of armor.
 * Can be crafted from the respective Goron piece, Refined Master Ore, and a Master Upgrade Template in a Smithing Table. The leggings and boots can be made with Diamond Armor instead of a Goron Piece.
+<img width="337" height="154" alt="flame breaker chestplate crafting" src="https://github.com/user-attachments/assets/8f6eca7d-7913-41b0-8590-919aa7f90a25" />
 <img width="338" height="156" alt="flame breaker leggings crafting" src="https://github.com/user-attachments/assets/31ab0b3f-c881-465e-ba9b-138450c6d09b" />
-<img width="344" height="158" alt="flame breaker chestplate crafting" src="https://github.com/user-attachments/assets/09c1370e-177d-45ae-8c34-6a624236df1b" />
 
 _This set was modeled, textured, and designed by Daniel RL too!!_
 
@@ -52,6 +53,34 @@ _This set was modeled, textured, and designed by Daniel RL too!!_
 * Can be repaired with Gloom Clumps in an anvil.
 
 <img width="257" height="134" alt="dark tunic" src="https://github.com/user-attachments/assets/88f7f4f4-5069-4fac-ba76-f0bc668f4e8f" />
+
+## Classic Set
+* A stronger tunic for the hardened adventurer. Grants a total of 8 armor points.
+* Comes with matching hat!
+* Can only be forged with a Kokiri Tunic, Master Upgrade Template, and a Master Shard in a Smithing Table.
+
+<img width="340" height="154" alt="classic tunic crafting" src="https://github.com/user-attachments/assets/8d157205-3b33-4823-825e-870e2dd92f14" />
+<img width="337" height="155" alt="classic cap" src="https://github.com/user-attachments/assets/d549285e-101a-4abe-9807-bebe321234f3" />
+
+
+## Blue Mail set <img width="16" height="16" alt="blue_mail_tunic" src="https://github.com/user-attachments/assets/9893a841-e1e2-4d95-983a-ec73ec40574f" />
+* An enhanced set of armor that grants the user fair protection on their journey. This full set grants 11 armor points.
+* Can only be forged with a Classic Tunic, Master Upgrade Template, and Master Ore in a Smithing Table.
+<img width="340" height="155" alt="blue mail crafting" src="https://github.com/user-attachments/assets/61763a60-f7c4-4fde-b9c5-42be4d8f84aa" />
+
+## Red Mail Set <img width="16" height="16" alt="red_mail_tunic" src="https://github.com/user-attachments/assets/e8b12baa-c88a-4877-8cee-a1786e20e52c" />
+* A highly durable set of armor that grants excellent protection to the wearer. This full set grants 12 points of armor and enhanced knockback resistance.
+* Can only be forged with Blue Mail, Master Upgrade Template, and Master Ore in a Smithing Table.
+<img width="335" height="152" alt="red mail craft" src="https://github.com/user-attachments/assets/e76bb6ae-f6ed-4786-bb1e-9807ccf6d22d" />
+
+
+## Purple Mail Set <img width="16" height="16" alt="purple_mail_tunic" src="https://github.com/user-attachments/assets/cb8e0ea8-3bed-448a-b01f-9e1b1545fee1" />
+
+* The final upgrade in the classic series of armor. This grants ultimate protection with a purple flair! The full set grants 14 armor points, knockback resistance, and 6 points of toughness.
+* Can only be forged with Red Mail, Master Upgrade Template, and Refined Master Ore in a Smithing Table.
+<img width="333" height="151" alt="purple mail crafting" src="https://github.com/user-attachments/assets/fec5c21d-490c-49ee-92a8-964727d736b4" />
+
+
 
 ## Champion's Tunic ![champion_tunic](https://github.com/user-attachments/assets/0fc6dd43-28bb-4108-9bae-a4c3ea19777f)
 * A stronger armor fit for any proper knight.
