@@ -277,7 +277,7 @@ _Each rod loses 7 durability when meleeing an entity._
 * Has a special interaction with Courage Flames
 * Found in Desert Pyramids
 
-## Inferno Rod ![rod_inferno](https://github.com/user-attachments/assets/ca0933d8-a7c4-4b82-b28b-c585dd0266c0)
+## Inferno Rod <img width="16" height="16" alt="rod_meteor" src="https://github.com/user-attachments/assets/417a4784-2797-4cd4-a3bf-71679f610de8" />
 * Conjure a flamethrower like inferno infront of you by holding right click!
 * Has a special interaction when right clicking the corresponding Sacred Flame
 * Can only be crafted via a Master Upgrade Template, Fire Rod, and Refined Master Ore in a Smithing Table
@@ -356,15 +356,16 @@ _These items all have a function when held in your hand or offhand_
 * If right clicked under water it gives you a large speed boost similar to a Riptide Trident!
 * Can be found rarely in Sunken Ships, Buried Treasure, or Arctic Ruins
 
-## Red Ring ![red_ring](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/259a6b8f-8e23-49a0-9bdd-cbad234caf76)
+## Red Ring <img width="16" height="16" alt="red_ring" src="https://github.com/user-attachments/assets/bd278683-ff07-47d2-b42a-b7e9b9859f96" />
 * A ring that when held halves any physical damage you take
 * Can be found in Mineshafts
 
-## Blue Ring![blue_ring](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4171bd22-10f7-40be-be12-96f729c5e08b)
+## Blue Ring <img width="16" height="16" alt="blue_ring" src="https://github.com/user-attachments/assets/50e9bf3f-424e-49b0-85a8-1e6ceb6730db" />
+
 * A ring that when held halves any magical damage you take
 * Can be found in Pillager Outposts
 
-## Purple Ring ![purple_ring](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/9f107175-3dac-4e3c-9361-4b3a48ace44a)
+## Purple Ring <img width="16" height="16" alt="purple_ring" src="https://github.com/user-attachments/assets/6c9b1fbd-4e14-4519-93b8-d84c099f78e3" />
 * A ring that when held halves all damage you take
 * This can be obtained via combining a Red and Blue ring together
 
@@ -374,93 +375,109 @@ _These items all have a function when held in your hand or offhand_
 # Combat
 _These items are all about directly helping you in combat_
 
-## Kokiri Sword ![kokiri_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/a011efcd-785a-4318-ba1a-c72af442e1a3)
-* A perfect sword for a beginner 
+## Kokiri Sword ![kokiri_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/a011efcd-785a-4318-ba1a-c72af442e1a3) <img width="16" height="16" alt="kokiri_sword_mm" src="https://github.com/user-attachments/assets/5f001c32-7b89-4560-a5c6-90fbf8d6cf91" />
+
+* A perfect sword for a beginner (4 Damage)
 * Comes in OoT and MM styles
 * OoT style can only be upgraded via a Weapon Smith Villager as a level 2 trade
 * MM style can be upgraded with a Master Upgrade Template and Iron Block in a Smithing Table
 * Can be bought from Weaponsmith Villagers
 * Can be found in Sword Houses, Link's House, Pillager Outposts, Mineshafts, and as a gift from WeaponSmith Villagers
 
-## Razor Sword ![razor_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/543f7fcf-df1f-4198-bdb7-9540023ef538)
-* An upgraded Kokiri Sword
+## Razor Sword <img width="16" height="16" alt="razor_sword" src="https://github.com/user-attachments/assets/e8543af9-5558-4844-9a02-8aa8d78b856f" />
+
+* An upgraded Kokiri Sword (5 Damage, 2.6 Attack Speed)
 * Has a 2.2 attack speed which is much higher than the regular swords
 * This sword only has 200 durability and when broken will always revert to the MM Kokiri Sword
 * You can obtain this also from Weaponsmith Villagers as a level 2 trade, by trading the Kokiri Sword with some emeralds
 * When broken converts to the Kokiri Sword (MM)
 * This can be upgraded with an Iron Block, Kokiri Sword (MM), and a Master Upgrade Template at a Smithing Table
 
-![razor sword](https://github.com/user-attachments/assets/38e22267-c9c7-437c-b5bc-5f4754681753)
+<img width="239" height="130" alt="razor sword recipe" src="https://github.com/user-attachments/assets/5c4a5f2a-8f8e-4d11-8cf0-6c9ca8f4b6f1" />
+
 
 ## Gilded Sword ![sword_gilded](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/cbdfa15c-7ea9-46da-986c-be1ba985e46d)
-* An upgraded Razor Sword that deals more damage and has an impressive 1,000 durability
+* An upgraded Razor Sword that deals more damage and has an impressive 1,000 durability (6 Damage)
 * This sword is very enchantable, having the same enchantibility as a Golden Sword
 * This can only be obtained by upgrading with a Razor Sword, Golden Dust, and a Master Upgrade Template at a Smithing Table
 
-![gilded sword](https://github.com/user-attachments/assets/55cbac2a-aeba-42be-aa30-8c03b4224684)
-* _This item can only be crafted_
+<img width="239" height="130" alt="gilded sword recipe" src="https://github.com/user-attachments/assets/60262d7a-c33c-419f-bfd4-5b1ed27f47e4" />
 
 ## Hero Sword ![sword_hero](https://github.com/user-attachments/assets/22125002-3218-4489-8974-57d70838e900)
-* An ancient sword that is able to fire Sword Beams when at full health
+* An ancient sword that is able to fire Sword Beams when at full health (6 Damage)
 * This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 15 or more total hearts
 * Can be found rarely in Sword Houses, Link Houses, or Dungeons
 
 ## White Sword ![sword_white](https://github.com/user-attachments/assets/9c292d24-c03d-4481-ae71-ea341bc62d76)
-* A mystical sword that is able to fire Sword Beams when at full health
+* A mystical sword that is able to fire Sword Beams when at full health (7 Damage)
 * This sword can be upgraded, by placing it in an Ancient Sword Pedestal while having 3 or less total hearts
 * _This item cannot be found_
 
 ## Magic Sword ![sword_magic](https://github.com/user-attachments/assets/4d021b8e-08f5-4e48-8ad9-ade6bcdaad39)
-* A magical sword that is able to fire Sword Beams when at full health
+* A magical sword that is able to fire Sword Beams when at full health (8 Damage)
 * This sword is the final upgrade to the Hero Sword line
 * _This item cannot be found_
 
 ## Gloom Sword ![gloom_sword](https://github.com/user-attachments/assets/bad431e1-4f9c-487c-a965-909e05d4fc3b)
-* A dark sword that glows with evil power
+* A dark sword that glows with evil power (7 Damage)
 * A weapon that can work in a pinch, it deals 2 hearts of damage to the user for every swing
 * This sword can be rarely found in Ancient Cities and often found in Sky Ruins
 * This weapon can be enchanted with Looting VI by placing it in an Ancient Sword Pedestal with 3 or less total hearts
 
 ## Gloom Club ![gloom_club](https://github.com/user-attachments/assets/2754eb31-9a3d-42f2-ae0c-76a422425d52)
-* A dark club that glows with evil power
+* A dark club that glows with evil power (7 Damage, 0.6 Attack Speed)
 * A weapon that can work in a pinch, it deals 2 hearts of damage to the user for every swing
 * This club can be rarely found in Ancient Cities and often found in Sky Ruins
 * This weapon can be enchanted with Looting VI by placing it in an Ancient Sword Pedestal with 3 or less total hearts
 
 ## Biggoron Knife ![sword_knife](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f58349b1-06ed-44be-aa08-3a48c61eccee)
-* A super large sword that is very fragile
+* A super large sword that is very fragile (10 Damage, 0.7 Attack Speed)
 * This sword deals 5 hearts and has a very long cooldown
 * Can be rarely found in Bastion Treasure Rooms
 
 ## Biggoron Sword ![sword_biggoron](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/f3f669c0-e8a8-493c-a2ea-10510cf6d8ca)
-* A super large sword that is completely unbreakable
+* A super large sword that is completely unbreakable (10 Damage, 0.7 Attack Speed)
 * This can only be obtained by upgrading a Biggoron Knife, Refined Master Ore, and a Master Upgrade Template with a Smithing Table
 
 ![Biggoron sword](https://github.com/user-attachments/assets/58d499d7-83dc-4127-bd33-d674f5105269)
 
+## Goddess Sword <img width="16" height="16" alt="goddess_sword" src="https://github.com/user-attachments/assets/43b94685-0177-4d0c-8a91-1e5f669ec6c6" />
+* A legendary sword that is able to charge a Sword Beam via Right Clicking. (5 Damage)
+* Can be upgraded into the Goddess Longsword via Right Clicking the Flames of Courage.
+* Can be found in the Temple of Time and rarely in Link's House.
+
+## Goddess Longsword <img width="16" height="16" alt="goddess_longsword" src="https://github.com/user-attachments/assets/619e0434-20b9-4961-9959-0aee3f81bff0" />
+* The second form of the Goddess Sword that has increased damage and a shorter charge time for Sword Beams. (6 Damage)
+* Can be upgraded into the Goddess White Sword via Right Clicking the Flames of Wisdom.
+
+## Goddess White Sword <img width="16" height="16" alt="goddess_white_sword" src="https://github.com/user-attachments/assets/dd9321eb-46e5-4039-a5d6-364af202c177" />
+* The third form of the Goddess Sword that has increased durability and a shorter charge time for Sword Beams. (6 Damage)
+* Can be upgraded into the legendary Master Sword via Right Clicking the Flames of Power.
+
+
 ## Master Sword ![master_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/2d7c9c78-852b-440c-a1f5-27cc9f9ed4f4)
-* The legendary sword that while at full health is able to shoot Sword Beams by Left Clicking.
+* The legendary sword that while at full health is able to shoot Sword Beams by Left Clicking. (7 Damage) 
 * Able to easily clear out Sculk and Sculk related blocks
 * This sword cannot be enchanted through normal means
 * _All variants of the Master Sword are immune to being burned_
 
 ## Tempered Master Sword ![sword_tempered](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/5aa012d3-d945-4394-9d08-487c3559f4f9)
-* Can only be obtained via upgrading the Master Sword, Master Ore, and a Master Upgrade Template with a Smithing Table
+* Can only be obtained via upgrading the Master Sword, Master Ore, and a Master Upgrade Template with a Smithing Table (8 Damage)
 
 ![tempered master sword](https://github.com/user-attachments/assets/87eb97e1-2698-43f6-9942-056e95be4a3c)
 
 ## Golden Master Sword ![sword_gold](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/de34577a-c1a9-4690-85c4-7aebbf055062)
-* Can only be obtained via upgrading the Tempered Master Sword, Refined Master Ore, and a Master Upgrade Template with a Smithing Table
+* Can only be obtained via upgrading the Tempered Master Sword, Refined Master Ore, and a Master Upgrade Template with a Smithing Table (9 Damage)
 
 ![golden master sword](https://github.com/user-attachments/assets/441ac750-85ce-4b85-8d71-b2376e1127ea)
 
 ## True Master Sword ![full_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/37fdb446-1dff-46dd-b8f1-626290398ccc)
-* The true form of the Master Sword! It's power shines and is completely unbreakable
-* This can only be obtained via going on an epic quest! See the spoilers section for details
-* Sword beams deal 4 hearts of damage instead of 2
+* The true form of the Master Sword! It's power shines and is completely unbreakable. (12 Damage)
+* This can only be obtained via going on an epic quest! See the spoilers section for details.
+* Sword beams deal four hearts of damage instead of two.
 
 ## Fierce Deity Sword ![sword_fierce_deity](https://github.com/user-attachments/assets/14b072d2-4d94-4c62-b718-25215b9c5901)
-* The ultimate weapon! It's able to slash much faster than the average sword and is able to spam sword beams
+* The ultimate weapon! It's able to slash much faster than the average sword and is able to spam sword beams. (13 Damage, 2.6 Attack Speed)
 * Can be obtained via crafting the Magic Sword surrounded by Deity Shards
 
 ![Fierce Deity Sword](https://github.com/user-attachments/assets/c0ce78de-1c32-402f-944f-f5d4345d7e6a)
