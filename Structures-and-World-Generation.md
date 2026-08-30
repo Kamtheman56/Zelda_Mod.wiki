@@ -62,6 +62,10 @@ If you head out back there is a small room likely to contain food and more arrow
 # Forest Haven
 A large forest structure that is home to the Koroks. This large structure is incredibly rare and can only spawn in biomes marked as Forests. This forest is home to many chests as well as many Koroks.
 
+<img width="947" height="790" alt="forest haven" src="https://github.com/user-attachments/assets/803233dc-975a-43c6-9388-b8ddbda19d3c" />
+
+
+
 > [!TIP]
 Inside of each Korok house there's a chance for a secret room to spawn underneath the carpets.
 
@@ -83,7 +87,8 @@ Despite being a small dungeon, this structure will always contain a map to a Mas
 
 # Abandoned Clock Tower
 A poor abandoned clock tower, it's almost as if it's wreckage from some kind of big impact. Regardless this structure has decayed and contains a monster spawner beneath. Inside the basement is a guaranteed mask being either a Spooky, Skull, Troupe, Keaton, Gerudo, or Deku Mask. 
-![clock tower](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/bf0bbaa5-b5d9-433d-bfcb-60ce3ff7ba02)
+<img width="736" height="485" alt="clock tower" src="https://github.com/user-attachments/assets/5d3e683d-d07c-4fa5-8de1-451e7318a567" />
+
 
 Located within the basement there's a chance for a secret extra room to spawn. This room is blocked off by secret stone and has a high chance to contain Gold Dust.
 
@@ -96,16 +101,24 @@ An overgrown ruins that is host to many Deku. Outside there are ruins that conta
 
 
 
+<img width="755" height="626" alt="Note Ruins" src="https://github.com/user-attachments/assets/e7f68dd7-ce1d-4845-a077-ac6a46095367" />
+
+
+
 # The Master Sword Shrine
-This Legendary sword can only be found in biomes marked as Jungle Biomes. Again should work for any modded biomes.
+This Legendary sword can only be found in biomes marked as Jungle Biomes. 
 
 
-![sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/a6179276-09bb-4375-bd6f-d39c54c274c8)
 
 
-A lone pedestal in the woods, this structure has a few variants. Including containing Koroks, logs, various flower patches, and of course a 5% chance to have the Damaged Master Sword in the pedestal.
+<img width="589" height="452" alt="master sword shrine" src="https://github.com/user-attachments/assets/f5906c90-cd8f-4742-a05d-bb1a5e182b62" />
 
-The pedestal is unbreakable and immovable until you unlock it. To unlock the pedestal you must insert the three Goddess pearls, upon inserting the final one the pedestal will light up and the Master Sword will be freed. After this you are free to move it as you wish and insert any sword you deem worthy.
+
+
+
+A lone pedestal in the woods, this structure has a few variants. Including Korok pods, fallen logs, various flower patches, along with a 5% chance to have the _Damaged Master Sword_ in the pedestal.
+
+The pedestal is **unbreakable** and **immovable** until you unlock it. To unlock the pedestal you must insert the three Goddess Pearls, upon inserting the final one the pedestal will light up and the Master Sword will be freed. After this you are free to move it as you wish and insert any sword you deem worthy.
 
 # Dungeons
 _Larger structures that contain a host of rooms and many chances for loot._
@@ -118,6 +131,11 @@ As you descend down the stairs you enter a large room with chests in the corner 
 
 Near the back end of the temple there are some Blocks of Time that require the Ocarina to navigate through or a lot of patience! 
 
+
+<img width="891" height="575" alt="arctic ruins" src="https://github.com/user-attachments/assets/473d908a-819c-4363-81f8-ecd8fde8a5a8" />
+
+
+
 > [!TIP] 
 This Dungeon is designed to test your skills, so it's best to take caution.
 
@@ -126,6 +144,10 @@ An overgrown ruin that appears to have fallen from the sky. Located in the very 
 This dungeon is the only structure to contain Gloom and Gloom related blocks. Inside you'll find Darknuts and Dark Knights patrolling the corridors.
 > [!TIP]
 **This dungeon is designed as a true test of skill and made to be quite difficult.**
+
+
+<img width="777" height="559" alt="chasm" src="https://github.com/user-attachments/assets/ffa9d47b-96b3-4dc9-91fb-2e4e102818f2" />
+
 
 
 
@@ -163,4 +185,4 @@ The final temple in the mod. This large salamander like structure is only found 
 Being the final Temple, this dungeon has a main path that's dead ahead. This path will lead you to a combat encounter with Darknuts before bringing you to the Sacred Flame. Exploring to either side route will lead you towards many encounters with monsters and high chances for treasure.
 
 > [!TIP]
-Within the walls of most of this structure are large pockets of lava that are designed to keep players from digging through. You may still be able to cheese it with a lot of patience or fire resistance.
+Within the walls of most of this structure are large pockets of lava that are designed to keep players from digging through. You may still be able to cheese it with _a lot of patience or fire resistance_.
