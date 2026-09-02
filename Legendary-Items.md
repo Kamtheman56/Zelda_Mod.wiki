@@ -445,6 +445,7 @@ _These items are all about directly helping you in combat_
 * A legendary sword that is able to charge a Sword Beam via Right Clicking. (5 Damage)
 * Can be upgraded into the Goddess Longsword via Right Clicking the Flames of Courage.
 * Can be found in the Temple of Time and rarely in Link's House.
+* This sword and all variants cannot be enchanted.
 
 ## Goddess Longsword <img width="16" height="16" alt="goddess_longsword" src="https://github.com/user-attachments/assets/619e0434-20b9-4961-9959-0aee3f81bff0" />
 * The second form of the Goddess Sword that has increased damage and a shorter charge time for Sword Beams. (6 Damage)
