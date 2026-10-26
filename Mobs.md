@@ -42,7 +42,7 @@ Tougher Bokoblins sporting a fancy white or gold aesthetic. These creatures whil
 * Drops: 0-2 Arrows, 0-2 Gloom Clumps, 0-2 Bones, 0-2 Raw Porkchop, 0-3 Iron Nuggets, 0-3 Golden Nuggets, Monster Guts (50%).
 
 ## Moblins
-The tanks of Ganon's army! These guys need no weapon and instead charge at you with just their fists and bravado. They unfortunately have a stocky frame which slows them down, so they rely on Bokoblins to create a distraction whilst they lumber towards you.
+The tanks of Ganon's army! These guys need no weapon and instead charge at you with just their fists and bravado. They unfortunately have a stocky frame which slows them down, so they rely on Bokoblins to create a distraction whilst they lumber towards you. 
 * Moblin: 15 Hearts, Knockback Resistance 5%, Attack Damage 3 Hearts, Attack Knockback 4%, Armor 8
 * Drops: 0-3 Leather, 0-2 Gloom Clumps, 0-2 Bones, 0-2 Raw Porkchop, Monster Guts (50%).
 
@@ -105,6 +105,7 @@ Phantom Ganondorf is the Demon King's shade and the first boss in the mod! This 
 * Phantom Ganondorf Stats: 175 Hearts, Knockback Resistance .5, Attack Damage 4, Armor 4
 * Drops: 1-5 Gloom Clumps, Sword Fragment, Gloom Sword, Heart Piece, Gloom Container (40%).
 
-_More to come!_
 
+_More to come!_
+_All mob spawns can individually be turned off via the config._
 
