@@ -19,12 +19,14 @@ The Master Sword is able to be upgraded a total of 3 separate times.
 ## The Tempered Sword
 The Master Sword when combined with a Master Ore Item and Master Upgrade Template in a Smithing Table. This gives the sword a +1 to damage and a durability of 2700.
 
-![Tempered Sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/21a3311c-d39e-4392-9330-8a189340e74b)
+<img width="230" height="133" alt="tempered master sword" src="https://github.com/user-attachments/assets/6060128e-4ea6-4e0c-bfbb-b25727827723" />
+
 
 ## The Golden Sword
 The Master Sword when combined with a Refined Master Ore Item and Master Upgrade Template in a Smithing Table. This gives the sword a +1 to damage and a durability of 3600.
 
-![Golden Sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4505022a-98e3-43dc-9a43-7f83cb1d59ee)
+<img width="227" height="124" alt="golden master sword" src="https://github.com/user-attachments/assets/dde1a008-c5ad-4380-9294-333bc680869b" />
+
 
 ## The True Master Sword
 Once you have obtained the Golden Sword you must locate the three Sacred Flames. These flames can be done in any order you wish, but I recommend going with the order listed below. 
@@ -58,11 +60,12 @@ The third upgrade is a bit different, requiring the Gilded Sword and 7 Master Or
 The final upgrade is quite expensive. Requiring 4 blocks of netherite, a netherite sword, and 3 Refined Master Ore. 
 This being the last upgrade makes it such an expensive one! The Sword deals 15 damage, has double the swing speed of a regular sword, and is able to cast Omega Sword Beams. The Omega Sword Beams call lightning down on whomever they hit! This sword is unbreakable. The Reforged Sword is able to be enchanted in a way similar to that of the Golden Master Sword. By swinging it through the three Goddess Flames you are able to enchant it with the following enchantments: Courage Flame for Knockback III, Wisdom Flame for Fire Aspect III, and Power Flame for Sharpness III.
 
-![Reforged_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/4b182e35-cb09-4162-9153-68369ee78c87)
+
+<img width="253" height="135" alt="Reforged Sword" src="https://github.com/user-attachments/assets/cd4a8357-5c6d-4d09-b964-3c2b71aef033" />
 
 
 # Fierce Deity Sword
-The Fierce Deity Sword is the ultimate sword within the mod and is incredibly hard to obtain. After obtaining the True Master Sword you must obtain 8 Fierce Deity Shards. The best way to obtain these are Ancient Cities with a 3% chance within each chest. Outside of this you can look in Pillager Mansions or End Ships all with a 1% chance of locating them.
+The Fierce Deity Sword is the ultimate sword within the mod and is incredibly hard to obtain. After obtaining the True Master Sword you must obtain 8 Fierce Deity Shards. The best way to obtain these are Ancient Cities with a 3% chance within each chest. Outside of this you can look in Pillager Mansions or End Ships all with a 1% chance of locating them. Phantom Ganondorf despite the difficult boss fight is the best way to farm this material as he is always guaranteed to drop one shard upon defeat.
 
 This sword is crafted with the Magic Sword in the middle surrounded by 8 Fierce Deity Shards in a Crafting Table. This sword has double the attack speed of an average sword and is able to spam sword beams at the cost of hunger. This sword is unbreakable.
 
@@ -97,7 +100,7 @@ This mask grants the hidden effect of Luck 2 whilst worn. Happy hunting!
 
 
 # Majora's Mask
-This mask is a bit unique in terms of function as there aren't any descriptions for it in game. This mask allows you to fly with a speed much faster than Creative Mode's flight. When taking this mask off mid flight it will briefly give you blindness and send you safely to the nearest spot on the ground. Wearing this Mask makes you take double damage to any magic based damage. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
+This mask is a bit unique in terms of function as there aren't any descriptions for it in game. _**It has a 1% chance of spawning in Ancient Cities.**_ This mask allows you to fly with a speed much faster than Creative Mode's flight. When taking this mask off mid flight it will briefly give you blindness and send you safely to the nearest spot on the ground. Wearing this Mask makes you take double damage to any magic based damage. By right clicking certain mobs you will be able to trigger unique effects that are mainly jokes but can be useful. Below are all of the unique ones.
 
 * Pig: Right clicking a pig will play a spooky sound and transform it into a Pork Block. This block can be right clicked to play an oink!
 * Creeper: Right clicking a Creeper causes it to ignite and be sent skyward. It will shortly explode in the air if done in an open enough area. Be careful to not do this indoors.
