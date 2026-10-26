@@ -226,20 +226,20 @@ _Special drinks that can grant unique abilities_
 # Mystery Items
 Strange looking items that seem to be from another world
 
-## Super Mushroom ![mushroom_super](https://github.com/user-attachments/assets/762fe110-2896-4d1c-bfbb-ba8361f87315)
+## Super Mushroom <img width="16" height="16" alt="mushroom_super" src="https://github.com/user-attachments/assets/fae3d188-b681-4e7a-8a93-9c5d81172c3f" />
 * A delicious looking mushroom that heals 5 hearts when consumed
 * Can be eaten very quickly, but does not have much nutritional value
 * Only restores half a hunger shank
 * Can be found via the Mask of Scents. See the Mask section for more details
 
-## 1-UP Mushroom ![mushroom_life](https://github.com/user-attachments/assets/b18cdb5c-34b8-48d9-a81a-730a66121765)
+## 1-UP Mushroom <img width="16" height="16" alt="mushroom_life" src="https://github.com/user-attachments/assets/57669c12-9c2e-4d3c-aaa6-189e1c4b151d" />
 * A minty mushroom that heals one heart when consumed
 * Grants two hearts of Absorption
 * Grants two minutes of Regeneration
 * Comparable to a Golden Apple, but can be consumed much quicker
 * Can be found via the Mask of Scents. See the Mask section for more details
 
-## Mini Mushroom ![mushroom_mini](https://github.com/user-attachments/assets/3bcbf9e9-ae9d-44dc-b082-0050b2ee76cb)
+## Mini Mushroom <img width="16" height="16" alt="mushroom_mini" src="https://github.com/user-attachments/assets/8704d317-8428-4244-bc49-c29928543f0e" />
 * A sour mushroom that does not heal, but grants 8 seconds of low gravity
 * Jump about 8 blocks tall while under the effects of this mushroom
 * You're immune to fall damage while under it's effects
