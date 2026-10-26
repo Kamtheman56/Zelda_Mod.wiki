@@ -4,18 +4,19 @@ Structures are an important aspect of Minecraft as well as Legendary Armory. In 
 # Natural Generation
 These world gen features are able to spawn within the world. They can be a bit hard to find, but generally have useful effects.
 
-## Bomb Flowers
-These explosive flowers generate naturally within caves in the world. When struck by an arrow or any projectile they will automatically detonate so be careful whilst exploring. When harvested they have a 30% chance to drop Bomb Flowers and a 60% chance to drop Bomb Flower seeds. They can spawn anywhere from 0 -> -45 in the following biomes...
+## Bomb Flowers <img width="16" height="16" alt="wild_bomb_flower" src="https://github.com/user-attachments/assets/4651d720-4aab-4e5e-ae52-a9589951793f" />
+These explosive flowers generate naturally within caves in the world. When struck by an arrow or any projectile they will automatically detonate so be careful whilst exploring. These explosions can chain in order to trigger other bomb flowers in the vacinity! When harvested they have a 30% chance to drop Bomb Flowers and a 60% chance to drop Bomb Flower seeds. They can spawn anywhere from 0 -> -45 in the following biomes...
  Swamp, Mangrove Swamps, Savanna, Savanna Plataeu, Windswept Savanna, Jungle, Sparse Jungle, Cherry Grove, Meadow, Dark Forest, Plains, Stony Peaks, Jagged Peaks, Stony Shore, Snowy Slopes, Snowy Plains, and Snowy Beach. 
 
-## Heart Flowers
+## Heart Flowers <img width="16" height="16" alt="heart_flower" src="https://github.com/user-attachments/assets/1383e84a-2b1c-4576-8206-ba23e090cebc" />
 Taking on the appearance of a red heart shaped flower, these love filled flowers heal any entity that walks into them a singular heart. Doing so consumes the flower leaving behind the stem. These plants will naturally regenerate over time, but can be bonemealed to speed this process up. If you crouch while walking through them you can leave the undisturbed for someone else to claim later.
 These flowers are only able to spawn rarely in Meadow, Flower Forest, and Windswept Forest biomes.
 
-## Primo Heart Flowers
+## Primo Heart Flowers <img width="16" height="16" alt="primo_flower" src="https://github.com/user-attachments/assets/ea96fd7b-804b-4ceb-9e4e-9b353ef92616" />
 These premium yellow heart shaped flowers are love filled and grant any entity that walks into them Absorption 2. Doing so consumes the flower leaving behind the stem. These plants will naturally regenerate over time, but can be bonemealed to speed this process up. These can only spawn very rarely in Sunflower Fields biomes.
 
-## Stamina Fruit
+## Stamina Fruit <img width="16" height="16" alt="stamina_fruit" src="https://github.com/user-attachments/assets/883dc42e-14fd-4bbb-ad82-879553c482f3" />
+
 A rare green fruit that takes on the appearance of a glowing green ground cabbage. When walking through these they restore about half a hunger bar and consume the fruit leaving behind leaves. These plants will naturally regenerate over time, but can be bonemealed to speed this process up. If crouching while passing through you'll leave these plants intact. These rare plants can only spawn in Lush Cave biomes. 
 
 ## Deku Flowers
@@ -23,12 +24,12 @@ These large flat flowers have a hole in the center with a few multicolored pink,
 
 The other variants can be made via crafting with their respective dyes.
 
-## Master Ore
+## Master Ore <img width="16" height="16" alt="master_ore" src="https://github.com/user-attachments/assets/2da7d8fa-2813-48bd-9727-368b6aaae356" /><img width="16" height="16" alt="deepslate_masters_ore" src="https://github.com/user-attachments/assets/cf10a24a-863c-402d-881e-a63a1b0d6b55" />
 
 ![Master Ore](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/de255ba7-f790-480e-960e-943dbf6bba53)
 
 
-Master Ore is a reddish pink ore that generates naturally within the overworld. Requiring an Iron Tool tier or higher, this ore drops a singular Master Shard when mined. It can generate anywhere from -30 -> -55 in any overworld biome. 
+Master Ore is a reddish pink ore that generates naturally within the overworld. Requiring an Iron Tool tier or higher, this ore drops a singular Master Shard when mined. It can generate anywhere from Y Level -30 -> -55 in any overworld biome. 
 
 # Starting Structures
 _These basic structures function as a way to get started in the mod. Designed to be easy to find, they can also work as primitive starting bases._
