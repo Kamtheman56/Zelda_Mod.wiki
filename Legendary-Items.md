@@ -17,8 +17,7 @@ _These items all fire some sort of projectile!_
 * An upgraded Slingshot that can shoot three seeds at once
 * To upgrade the Slingshot combine it with a Slime Block and Master Upgrade Template at a Smithing Table
 
-![Scattershot](https://github.com/user-attachments/assets/474dc8f3-0b57-4ffe-a0c7-91bf63b2489c)
-
+<img width="233" height="136" alt="scattershot" src="https://github.com/user-attachments/assets/ba9f6d51-2d11-4ffb-80d7-cbfe587ba936" />
 
 ### Deku Nuts ![deku_nut](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/e507a22d-602f-4cb0-81e6-13784fe2d50c)
 * A low damage projectile that causes slowness on any enemies it hits
@@ -39,23 +38,24 @@ _These items all fire some sort of projectile!_
 * A windy Boomerang that is able to pick up mobs and items to bring them closer, it's a bit of a double edged sword in that regard
 * This item is only obtained via using a Boomerang, Deku Leaf, and a Master Upgrade Template in a Smithing Table
 
-![gale boomerang](https://github.com/user-attachments/assets/0f10fb49-97a9-435e-bf35-5fce0840c85e)
 
+<img width="227" height="130" alt="gale boomerang" src="https://github.com/user-attachments/assets/79536937-f437-4432-b15e-d2ec6d534a23" />
 
 
 ## Hero's Bow ![hero_bow](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/0cc0a7e8-bb27-4c25-8d78-7d7d2fc53ccb)
 * A masterclass bow that is able to fire off magical arrows
-* This item is the only way to be able to use magical arrows in the mod
 * When combined with the Hawkeye any arrows fired from this Bow are perfectly straight with no randomness
 * Can be found in Dungeons, Jungle Temples, Pillager Mansions, or rarely in Village Chests
+* Can also be crafted with a Master Upgrade Template, Master Ore, and a Bow.
 
-![heros bow](https://github.com/user-attachments/assets/2ce4d202-029d-4f0b-b79b-28a1d3f3e292)
+<img width="229" height="130" alt="heros bow" src="https://github.com/user-attachments/assets/2c306de5-0f80-4ebd-a0e9-b6bacf0dfc53" />
+
 
 ## Reinforced Hero's Bow ![reinforced_bow](https://github.com/user-attachments/assets/abf9e950-8871-443c-8078-dcd252099424)
 * An upgraded Hero's Bow that has increased durability and fires arrows faster
 * Can only be crafted via a Master Upgrade Template, Hero's Bow, and Refined Master Ore in a Smithing Table
 
-![Reinforced Heros bow](https://github.com/user-attachments/assets/68a5e499-ade5-4896-94b5-65e2b343cfef)
+<img width="230" height="128" alt="reinforced bow" src="https://github.com/user-attachments/assets/486bda3a-6f94-40ee-8048-1a2ad726f622" />
 
 ### Fire Arrows <img width="16" height="16" alt="fire_arrow" src="https://github.com/user-attachments/assets/fc7cc979-74b8-4d70-aaf0-f0fa4873efff" />
 * These magical arrows are able to light enemies on fire, blocks, and melt through ice
@@ -142,7 +142,8 @@ _These items function more as useful tools for interacting with the world_
 * Can latch onto the same blocks as the Hookshot
 * This can be made with a Chain Extender, Hookshot, and a Master Upgrade Template in a Smithing Table
 
-![longshot](https://github.com/user-attachments/assets/b7f86ceb-955a-4752-b19f-5dfb9cbea426)
+<img width="234" height="126" alt="longshot" src="https://github.com/user-attachments/assets/42ba09a6-5281-4d6a-9ac4-c12fbcdf46e8" />
+
 * _This item can only be crafted_
 
 ## Clawshot ![clawshot](https://github.com/user-attachments/assets/b697fa0b-9998-4830-b9b6-52b60e0c18ac)
@@ -152,7 +153,8 @@ _These items function more as useful tools for interacting with the world_
 *The blocks it can grab are determined by the tag "clawshot_blocks" by default this includes iron bars, ladders, vines, cave vines, spore blossoms, glow lichen, lily pads scaffolding, pumpkins, barrels, wooden trapdoors, mangrove roots, hay blocks, spore blossoms, and any of the nether vines
 * This can be made with a Claw Upgrade, Hookshot, and a Master Upgrade Template in a Smithing Table
 
-![clawshot](https://github.com/user-attachments/assets/98000359-208e-400c-abe4-e585e572a49a)
+<img width="238" height="128" alt="clawshot" src="https://github.com/user-attachments/assets/90036625-1eae-4811-9ea8-6bc0e0bcc21a" />
+
 * _This item can only be crafted_
 
 ## Goddess Clawshot ![clawshot_goddess](https://github.com/user-attachments/assets/aa47a77d-cd93-47d8-9ba7-845181ed4e4b)
@@ -161,7 +163,8 @@ _These items function more as useful tools for interacting with the world_
 * Can latch onto the same blocks as the Clawshot.
 * This can be made with a Chain Extender, Clawshot, and a Master Upgrade Template in a Smithing Table.
 
-![goddess clawshot](https://github.com/user-attachments/assets/f247b87a-0eb2-49d6-9c11-73a952eda4c3)
+<img width="231" height="126" alt="goddess clawshot" src="https://github.com/user-attachments/assets/2d6b3f42-b79b-46dc-bf89-69f7c49a3451" />
+
 * _This item can only be crafted_
 
 ## Gripshot <img width="16" height="16" alt="gripshot" src="https://github.com/user-attachments/assets/fe21d884-083a-472a-ad19-d33ebf451b6e" />
@@ -190,7 +193,7 @@ _These items function more as useful tools for interacting with the world_
 * Is able to create pathways similar to a shovel by Right Clicking
 * Can be crated with Digging Mitts, Master Shard, and a Master Upgrade Template at a Smithing Table
 
-![Mogma Mitts](https://github.com/user-attachments/assets/87450864-0973-4918-ac37-f9da0143899f)
+<img width="224" height="132" alt="mogma mitts" src="https://github.com/user-attachments/assets/23cee28d-1b9c-464e-819c-77fdbf0e2f87" />
 * _This item can only be crafted_
 
 ## Wooden Hammer ![hammer](https://github.com/user-attachments/assets/2c790ef9-2083-48d9-8dbe-200d2e3233e6)
@@ -282,15 +285,14 @@ _Each rod loses 7 durability when meleeing an entity._
 * Has a special interaction when right clicking the corresponding Sacred Flame
 * Can only be crafted via a Master Upgrade Template, Fire Rod, and Refined Master Ore in a Smithing Table
 
-![inferno rod](https://github.com/user-attachments/assets/64ad5ae6-d059-4b28-8607-d2c0cdf6b58c)
-
+<img width="232" height="125" alt="meteor rod" src="https://github.com/user-attachments/assets/a89914e2-8658-41fe-a882-0e0e77a6ecad" />
 
 ## Blizzard Rod ![rod_blizzard](https://github.com/user-attachments/assets/51208e11-c8da-4b8c-a14f-fd2f39170104)
 * An upgraded Ice Rod that is able to shoot three icy blasts instead of one
 * Has a special interaction when right clicking the corresponding Sacred Flame
 * Can only be crafted via a Master Upgrade Template, Ice Rod, and Refined Master Ore in a Smithing Table
 
-![blizzard rod](https://github.com/user-attachments/assets/b7a2401b-843f-434a-951a-a463304777c6)
+<img width="233" height="127" alt="blizzard rod" src="https://github.com/user-attachments/assets/fd3c2ba5-c0e4-48c8-b409-e8850dc5bcdf" />
 
 ## Hurricane Rod ![rod_hurricane](https://github.com/user-attachments/assets/27da8b84-8f25-4f74-979a-9cf81bc89dbd)
 * An upgraded Tornado Rod that while on the ground can shoot you upwards about 14 blocks, this gives you a small amount of slow fall at the peak!
@@ -299,14 +301,14 @@ _Each rod loses 7 durability when meleeing an entity._
 * Has a special interaction when right clicking the corresponding Sacred Flame
 * Can only be crafted via a Master Upgrade Template, Tornado Rod, and Refined Master Ore in a Smithing Table
 
-![hurricane rod](https://github.com/user-attachments/assets/3f484d50-072a-4c5f-99b1-d5e4088ca2bf)
+<img width="235" height="128" alt="hurricane rod&#39;" src="https://github.com/user-attachments/assets/d83d694d-6755-434a-b5bd-6d42ced9e6fa" />
 
 ## Sandstorm Rod ![rod_sandstorm](https://github.com/user-attachments/assets/20669004-08eb-457c-9a76-4a777c55c5e3)
 * An upgraded Sand Rod that has increased durability and mines sand type blocks much faster
 * Has a special interaction with Courage Flames
 * Can only be crafted via a Master Upgrade Template, Sand Rod, and Refined Master Ore in a Smithing Table
 
-![sandstorm rod](https://github.com/user-attachments/assets/a066a04c-6fa8-40c0-9090-6b822542e332)
+<img width="231" height="126" alt="sandstorm rod" src="https://github.com/user-attachments/assets/e879339a-6e5b-4611-9cfe-25d27f29b1d5" />
 
 # Bag Items
 _Convenient storage containers for all of your extra items. These can only be obtained via the Mysterious Trader. These items all come in Small, Medium, and Large Varieties._
@@ -333,18 +335,17 @@ _Convenient storage containers for all of your extra items. These can only be ob
 _These items all have a function when held in your hand or offhand_
 
 ## Roc's Feather Level 1 ![roc_feather](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/ba472d87-18c3-432a-b8a4-c240ace8f08d)
-* This handy feather allows you to a block higher when held!
-* Right click in the air to use a small double jump, this jump is only about a half block
+* This handy feather allows you to double jump and jump higher whilst held!
 * Hold whilst wearing the Pegasus Boots to jump even higher than before
 * Very rare drop from Chickens or found in Villager chests
 
 ## Roc's Feather Level 2 ![roc_feather_2](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/c3f37f87-533c-4a5e-86b2-43b1e5712f76)
-* An upgraded version of the Roc's Feather that gives you a floaty jump whilst being held
+* An upgraded version of the Roc's Feather that gives you a floaty jump whilst being held.
 * You can jump even higher whilst holding this in either hand
-* Right click to gain a double jump, if you time it with another feather you can almost fly
 * This can only be made by combining a Mini Mushroom, Roc's Feather, and a Master Upgrade Template at a Smithing Table
 
-![roc feather](https://github.com/user-attachments/assets/2f07bcd8-5dd9-4fa9-9823-a147cb38a444)
+<img width="231" height="130" alt="roc feather" src="https://github.com/user-attachments/assets/05305288-cb9f-44fa-96fa-d110220efa50" />
+
 
 ## Silver Scale ![scale_silver](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/c36a0ff7-1fe0-47ee-840b-5b07db80a5f7)
 * A silvery scale that when held above the water's surface gives you 3 seconds of water breathing
@@ -465,16 +466,16 @@ _These items are all about directly helping you in combat_
 ## Tempered Master Sword ![sword_tempered](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/5aa012d3-d945-4394-9d08-487c3559f4f9)
 * Can only be obtained via upgrading the Master Sword, Master Ore, and a Master Upgrade Template with a Smithing Table (8 Damage)
 
-![tempered master sword](https://github.com/user-attachments/assets/87eb97e1-2698-43f6-9942-056e95be4a3c)
+<img width="230" height="133" alt="tempered master sword" src="https://github.com/user-attachments/assets/66436a51-27e6-4a2b-89d8-afb41b2d5c47" />
 
 ## Golden Master Sword ![sword_gold](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/de34577a-c1a9-4690-85c4-7aebbf055062)
 * Can only be obtained via upgrading the Tempered Master Sword, Refined Master Ore, and a Master Upgrade Template with a Smithing Table (9 Damage)
 
-![golden master sword](https://github.com/user-attachments/assets/441ac750-85ce-4b85-8d71-b2376e1127ea)
+<img width="227" height="124" alt="golden master sword" src="https://github.com/user-attachments/assets/67e980d1-d76b-4786-b075-69c091c1b1fa" />
 
 ## True Master Sword ![full_sword](https://github.com/Kamtheman56/Zelda_Mod/assets/117371553/37fdb446-1dff-46dd-b8f1-626290398ccc)
 * The true form of the Master Sword! It's power shines and is completely unbreakable. (12 Damage)
-* This can only be obtained via going on an epic quest! See the spoilers section for details.
+* This can only be obtained via going on an epic quest! See the [spoilers section](https://github.com/Kamtheman56/Zelda_Mod/wiki/Spoilers) for details.
 * Sword beams deal four hearts of damage instead of two.
 
 ## Fierce Deity Sword ![sword_fierce_deity](https://github.com/user-attachments/assets/14b072d2-4d94-4c62-b718-25215b9c5901)
