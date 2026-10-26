@@ -1,4 +1,4 @@
-_These are all the blocks you can find in the mod._
+_All of the blocks you can find in the mod!_
 
 ## Mask Block ![mask_block_active](https://github.com/user-attachments/assets/4e841137-4a7a-4dfa-9847-b5a802ab4160)
 * Work station for the Mask Trader Villager.
@@ -175,6 +175,16 @@ By default this tag includes all variants of the Master Sword.
 
 ![Jar](https://github.com/user-attachments/assets/545e419b-2355-4c11-8f45-f0ac50b8b561)
 
+## Phantom Ganon Shrine Block <img width="16" height="16" alt="phantom_ganon_shrine" src="https://github.com/user-attachments/assets/0378b40e-67c4-423f-83d0-a52bbb09bfdd" />
+* A dark altar that is used to summon a visage of Ganondorf himself!
+* Altar must be Right Clicked with Rotten Flesh, Bones, Gloom Clumps, or Blaze Rods to fuel it. 
+* Once fueled 4 times, the shrine will be destroyed summoning Phantom Ganondorf.
+
+## Bomb Barrel <img width="16" height="16" alt="bomb_barrel_side" src="https://github.com/user-attachments/assets/e42d0ca7-5de9-4b07-931f-e4f6ba2bde4c" />
+* An explosive barrel that detonates when struck.
+* Commonly found in Bokoblin Camps.
+
+
 ## Locked Door ![locked_door](https://github.com/user-attachments/assets/c1f4ba01-2b6b-4384-8be5-e9541e622fdd)
 * An Iron Door with a large lock chaining it.
 * Can not be opened or interacted with except for a Small Key.
@@ -259,7 +269,7 @@ _Blocks that don't quite have a category._
 
 ## Deku Flower
 * Can be crouched on with the Deku Mask to leap great distances!
-* Negates fall damage when fallen on.
+* Negates fall damage when fallen on and a bit bouncy.
 * Comes in all 16 colors! Can be combined with any dye for the corresponding color.
 * Gold Deku Flowers allow the Deku Mask to jump much higher when crouched over.
 * Blue Deku Flowers always grant the user a Jump Boost. Functioning more like a jump pad.
@@ -274,6 +284,12 @@ _Blocks that don't quite have a category._
 
 ## Pork Block ![pork_block](https://github.com/user-attachments/assets/6a06ec0c-fd7d-4ddf-8e4d-e164e9976703)
 * Seems to oink when interacted with!
+
+## Chu Block
+* A block of condensed Chu Jelly. Functions just like a slime block.
+* Can be crafted with 9 of any respective Chu Jelly.
+<img width="259" height="133" alt="chu block" src="https://github.com/user-attachments/assets/e7f8fdf3-f9b6-4eba-9db9-7e681689f2f2" />
+
 
 ## Carmine Froglight <img width="16" height="16" alt="carmine_froglight_top" src="https://github.com/user-attachments/assets/7dc1e6af-2d30-4b60-a236-a0bcc137db88" />
 * A red type of Froglight.
@@ -314,6 +330,11 @@ _Blocks that don't quite have a category._
 * Variants are made the exact same way as Vanilla Stone Bricks are handled.
 
 ![Time Bricks](https://github.com/user-attachments/assets/09b5a857-7a5a-4451-a558-99e9af36b7d1)
+
+## Sky Stone <img width="16" height="16" alt="sky_stone_mural_active" src="https://github.com/user-attachments/assets/a4707803-55a0-4b13-b07a-a73bddd53c97" />
+* A unique variety of chiseled stone that only generates in Chasm structures.
+* Can be right clicked to toggle between illuminated or off variants.
+
 
 
 ## Gloom Vein
